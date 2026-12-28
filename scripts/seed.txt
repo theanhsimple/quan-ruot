@@ -1,0 +1,97 @@
+Akuna|r|Sáng tạo|Tầng 9, Le Méridien, 3C Tôn Đức Thắng|10.779793,106.707526|4|Thực đơn nếm món, đặt cọc 1.000.000đ/người|T3-T7 18:00-22:00|hen,khach||Thực đơn thay đổi thường xuyên, nhận khách cuối lúc 20:30.|1 sao Michelin|MV
+Ănăn Saigon|r|Việt đương đại|89 Tôn Thất Đạm|10.771758,106.702942|3|Thực đơn nếm món từ 115 USD|T3-CN 17:30-22:30|hen,khach||Món đường phố Việt làm theo cách mới, có bánh xèo taco.|1 sao Michelin|MV
+Long Triều|r|Quảng Đông|Tầng 4, The Reverie Saigon, 22-36 Nguyễn Huệ|10.773921,106.705009|4|Set trưa 2.388.000đ/người|11:00-14:00,18:00-22:00|khach,giadinh||Dimsum và món Quảng Đông trong khách sạn.|1 sao Michelin|MV
+Coco Dining|r|Sáng tạo|143 Nam Kỳ Khởi Nghĩa|10.780785,106.693466|4||17:30-23:00|hen,khach||Thực đơn nếm món kể chuyện nguyên liệu Việt.|1 sao Michelin|MV
+CieL|r|Sáng tạo|6/3 Đường số 50, Thảo Điền|10.80514,106.74171|4|Từ 2.900.000đ/người|T3-CN 17:30-23:00|hen,khach||Thực đơn nếm món có hàu và tôm hùm Nha Trang, nhận khách cuối lúc 20:30.|1 sao Michelin|MV
+Upstairs|r|Việt đương đại|Lầu 1, 36 Nguyễn Bá Huân, Thảo Điền|10.804255,106.729172|4|||hen,khach||Món Việt đương đại, mới nhận sao năm 2026.|1 sao Michelin|MV
+Phở Minh|r|Phở|63/6 Pasteur|10.774854,106.700369|1|||nhanh||Quán phở nhỏ trong hẻm trung tâm.|Bib Gourmand|M
+Phở Phượng|r|Phở|25 Hoàng Sa|10.791927,106.70451|1|||nhanh||Phở bình dân bên bờ kênh.|Bib Gourmand|M
+Tiệm Cơm Thố Chuyên Ký|r|Quảng Đông|67 Tôn Thất Đạm|10.771414,106.703116|1||10:00-14:00,17:00-21:00|nhanh,giadinh||Cơm thố và canh gà ác tiềm thuốc bắc.|Bib Gourmand|MG
+Bếp Mẹ Ỉn|r|Món Việt|136/9 Lê Thánh Tôn|10.773828,106.698082|1||10:30-22:30|banbe,giadinh||Bánh xèo và cơm chiên trong trái dừa, nằm trong hẻm.|Bib Gourmand|MVG
+La Lola|r|Địa Trung Hải|82 Lý Tự Trọng|10.774453,106.697628|2|||hen,banbe||Món Địa Trung Hải ở mức giá vừa phải.|Bib Gourmand|M
+Sol Kitchen & Bar|r|Mỹ Latin|Lầu 1, 110-112 Lý Tự Trọng|10.774147,106.697269|2|Ceviche Roja 270.000đ|11:00-14:00,17:00-23:00|banbe,hen||Món Mỹ Latin, có ceviche và quầy bar.|Bib Gourmand|MV
+Bánh Cuốn Tây Hồ 127|r|Bánh cuốn|127 Đinh Tiên Hoàng|10.790707,106.696954|1||05:30-21:30|nhanh,giadinh||Bánh cuốn bán từ sáng sớm, có cả phần chay.|Bib Gourmand|MG
+Bánh Xèo 46A|r|Bánh xèo|46A Đinh Công Tráng|10.789554,106.691364|1||10:00-13:50,16:00-20:50|banbe,giadinh||Bánh xèo miền Nam cỡ lớn. Chỉ nhận tiền mặt.|Bib Gourmand|MG
+Cục Gạch Quán|r|Món Việt|10 Đặng Tất|10.792969,106.688884|2|Món chính khoảng 150.000-390.000đ (giá 2024)|09:00-23:30|giadinh,khach,hen||Cơm nhà kiểu Việt xưa, có đậu hũ trứng và thịt kho.|Bib Gourmand|MVG
+Chay Garden|r|Món chay|52 Võ Văn Tần|10.778244,106.69064|1||10:30-21:00|giadinh,banbe||Thực đơn hoàn toàn chay.|Bib Gourmand|MG
+Nhà Tú|r|Món Việt|129/4 Võ Văn Tần|10.775285,106.689392|1|200.000-300.000đ/người|11:00-23:00|giadinh,banbe||Lẩu hàu, ốc nhồi thịt. Nên đặt bàn trước.|Bib Gourmand|MVG
+Phở Hương Bình|r|Phở|148 Võ Thị Sáu|10.787076,106.691065|1|||nhanh||Có cả phở bò và phở gà.|Bib Gourmand|M
+Phở Miến Gà Kỳ Đồng|r|Phở và miến gà|Hẻm 14 Kỳ Đồng|10.783927,106.681981|1|||nhanh||Phở gà, miến gà bình dân.|Bib Gourmand|M
+Hủ Tiếu Hồng Phát|r|Hủ tiếu|389-391 Võ Văn Tần|10.770561,106.684773|1||06:30-22:30|nhanh,giadinh||Hủ tiếu Nam Vang và chả giò tôm cua.|Bib Gourmand|MG
+Hum Garden|r|Món chay|32 Đường số 10, Thảo Điền|10.804155,106.744052|2||10:00-22:00|hen,giadinh,khach|cay|Nhà hàng chay sân vườn, có lẩu nấm.|Bib Gourmand|MVG
+Phở Lệ|r|Phở|413-415 Nguyễn Trãi|10.755334,106.673505|1|Khoảng 100.000đ/tô|06:00-24:00|nhanh||Phở kiểu miền Nam, mở tới khuya.|Bib Gourmand|MG
+Bánh Canh Cua Bà Ba|r|Bánh canh|84/6 Nguyễn Biểu|10.755337,106.684493|1||T3-CN 08:00-20:00|nhanh||Bánh canh cua ăn tô hoặc nồi đất. Nghỉ thứ hai.|Bib Gourmand|MG
+Bò Kho Gánh|r|Bò kho|H/029 chung cư Ngô Gia Tự, Sư Vạn Hạnh|10.761763,106.672974|1|70.000-160.000đ/tô|10:00-22:00|nhanh||Bò kho trong thố đá nóng.|Bib Gourmand|MVG
+Phở Hoàng|r|Phở|460 Nguyễn Tri Phương|10.765965,106.667649|1||06:00-14:00|nhanh||Nước dùng bò trong, chỉ bán tới đầu giờ chiều.|Bib Gourmand|MG
+Cơm Tấm Ba Ghiền|r|Cơm tấm|84 Đặng Văn Ngữ|10.794445,106.669367|1||09:00-21:30|nhanh,banbe||Cơm tấm sườn miếng lớn.|Bib Gourmand|MG
+Bún Riêu Yến|r|Bún riêu|1346 Trường Sa|10.79168,106.664037|1||T2-T7 06:00-18:00,CN 06:00-11:00|nhanh||Bún riêu cua, ốc và thịt.|Bib Gourmand|MG
+Phở Chào|r|Phở|52 Nguyễn Công Trứ, Bình Thạnh|10.791197,106.71|1|||nhanh||Quán phở bình dân ở Bình Thạnh.|Bib Gourmand|M
+Vị Quê Kitchen|r|Món Việt|110 Sương Nguyệt Anh|10.771617,106.688548|2|||giadinh,banbe||Món Việt, có trong danh sách Bib Gourmand 2026.|Bib Gourmand|E
+Xôi Gà Number One|r|Xôi|15 Nguyễn Trung Trực|10.773792,106.699236|1|||nhanh||Xôi gà bình dân ngay trung tâm.|Michelin tuyển chọn|M
+Phở Hùng|r|Phở|241-243 Nguyễn Trãi|10.764894,106.68767|1|||nhanh,giadinh||Phở bò kiểu miền Nam.|Michelin tuyển chọn|M
+Ốc Đào|r|Ốc và hải sản|212B/D48 Nguyễn Trãi|10.765226,106.684646|1|||banbe||Quán ốc trong hẻm, hợp đi nhóm.|Michelin tuyển chọn|M
+Ốc Oanh|r|Ốc và hải sản|534 Vĩnh Khánh|10.760897,106.703263|2|Khoảng 100.000đ/đĩa|14:00-02:00|banbe||Nằm trên phố ốc Vĩnh Khánh, mở tới khuya.|Michelin tuyển chọn|MG
+Cô Liêng|r|Bò lá lốt|321 Võ Văn Tần|10.771618,106.685764|1|||nhanh,banbe||Bò lá lốt cuốn bánh tráng.|Michelin tuyển chọn|M
+Bếp Người Hội An|r|Món Hội An|Khu Võ Thị Sáu, Trần Quốc Toản|10.788548,106.688889|1|||nhanh,giadinh||Món miền Trung kiểu Hội An.|Michelin tuyển chọn|M
+Phở Bò Phú Gia|r|Phở|146E Lý Chính Thắng|10.786411,106.684517|1|||nhanh||Phở bò bình dân.|Michelin tuyển chọn|M
+Quán ăn Ngự Bình|r|Món Việt|82 cư xá Nguyễn Văn Trỗi|10.792431,106.682072|1|||giadinh,banbe||Quán món Việt trong khu cư xá.|Michelin tuyển chọn|M
+Bún Thịt Nướng Hoàng Văn|r|Bún thịt nướng|137 Chấn Hưng|10.785282,106.66244|1|||nhanh||Bún thịt nướng bình dân ở Tân Bình.|Michelin tuyển chọn|M
+Tales by Chapter|r|Món chay|10 Nguyễn Thành Ý|10.789006,106.696955|4|||hen||Ẩm thực thực vật, có sao xanh Michelin về phát triển bền vững.|Sao xanh Michelin|ME
+NÔM Dining|r|Việt đương đại|53 Trần Nhật Duật|10.794048,106.689625|4|||hen,khach||Có trong danh sách Michelin tuyển chọn 2026.|Michelin tuyển chọn|ME
+The Monkey Gallery Dining|r|Sáng tạo|91 Mạc Thị Bưởi|10.774426,106.703972|4|||hen||Có trong danh sách Michelin tuyển chọn 2026.|Michelin tuyển chọn|ME
+Sóno|r|Sáng tạo|215B37 Nguyễn Văn Hưởng, Thảo Điền|10.810552,106.731923|4|||hen,khach||Có trong danh sách Michelin tuyển chọn 2026.|Michelin tuyển chọn|ME
+Rice Field|r|Món Việt|75-77 Hồ Tùng Mậu|10.772019,106.703739|2|200.000-700.000đ/người|10:00-24:00|khach,giadinh||Món Việt ba miền, tiện tiếp khách ở trung tâm.|Michelin tuyển chọn|VE
+Vietnam House|r|Món Việt|93-97 Đồng Khởi|10.774922,106.704149|3|Set trưa từ 168.000đ|11:30-15:00,17:00-22:00|khach,hen||Nhà hàng Việt trên đường Đồng Khởi.|Michelin tuyển chọn|VE
+Hoa Túc|r|Món Việt|74/7 Hai Bà Trưng|10.778304,106.703843|2|150.000-250.000đ/người|11:00-22:00|khach,hen,giadinh|cay|Có bánh tôm Hồ Tây, nằm trong khu sân cũ.|Michelin tuyển chọn|VE
+Hoi An Sense|r|Món Hội An|12 Phan Kế Bính|10.790473,106.698763|2||11:30-14:00,17:00-23:00|khach,giadinh||Cao lầu và món miền Trung.|Michelin tuyển chọn|VE
+Madame Lam|r|Món Việt|10 Trần Ngọc Diện, Thảo Điền|10.803103,106.738939|2|250.000-500.000đ/người|07:30-22:00|hen,khach,giadinh||Món Việt cách tân, có bào ngư nướng mỡ hành.|Michelin tuyển chọn|VE
+Quince Saigon|r|Địa Trung Hải|37bis Ký Con|10.766199,106.699276|4|Món khai vị khoảng 390.000đ|17:30-22:30|hen,banbe||Món nướng lò củi.|Michelin tuyển chọn|VE
+Lüne|r|Món Pháp|17/14 Lê Thánh Tôn|10.779871,106.704198|4|Pithivier vịt 2.300.000đ (2-4 người)|T2-T7 11:30-22:30|hen,khach||Món Pháp trong hẻm Lê Thánh Tôn.|Michelin tuyển chọn|VE
+Nephele|r|Nướng củi|125/12 Nguyễn Cửu Vân|10.795829,106.705424|4|3.600.000đ/người|T2-T7 18:00-23:00|hen||Một thực đơn nếm món nướng củi duy nhất.|Michelin tuyển chọn|VE
+La Fontaine|r|Món Pháp|River Garden, 170 Nguyễn Văn Hưởng|10.815086,106.727095|3|Súp hành 340.000đ|T2 16:00-22:30,T3-CN 07:30-22:30|hen,giadinh|view|Bistro Pháp ở Thảo Điền.|Michelin tuyển chọn|VE
+An's Saigon|r|Việt đương đại|5A Tống Hữu Định, Thảo Điền|10.806016,106.732268|3|Món nhỏ từ 150.000đ|T3-CN 11:00-15:00,17:30-23:00|hen,banbe||Có viên đùi ếch đồng chiên giòn.|Michelin tuyển chọn|VE
+Okra FoodBar|r|Sáng tạo|2 Lê Văn Miến, Thảo Điền|10.804529,106.731939|3|Món nhỏ từ 160.000đ|T4-T7 17:30-23:00,T2 17:30-22:00,CN 17:30-22:00|banbe,hen||Đậu bắp nướng kiểu Thái và đồ uống. Nghỉ thứ ba.|Michelin tuyển chọn|VE
+La Villa|r|Món Pháp|14 Ngô Quang Huy, Thảo Điền|10.80399,106.732902|4|4.990.000đ/người (8 món)||hen,khach||Thực đơn nếm món Pháp. Tối mở từ 18:00 thứ ba đến chủ nhật, trưa từ thứ năm, nghỉ thứ hai.|Michelin tuyển chọn|VE
+Bếp Cuốn Sài Gòn|r|Món cuốn|76 Võ Văn Tần|10.7766,106.690054|1|50.000-150.000đ/món|10:30-21:00|giadinh,banbe||Gỏi cuốn và các món cuốn.||V
+Hủ Tiếu Hồng Phát Thảo Điền|r|Hủ tiếu|102A Xuân Thủy, Thảo Điền|10.803826,106.73557|1|45.000-300.000đ/người|07:00-22:00|nhanh,giadinh||Hủ tiếu Nam Vang phía Thảo Điền.||V
+A Taste of Saigon Old Market|r|Món Việt|42/6B Tôn Thất Thiệp|10.773847,106.702174|2|150.000-400.000đ/người|09:30-22:00|giadinh,khach||Bánh xèo và món Việt, có nhiều món chay.||V
+Bánh Mì Huỳnh Hoa|r|Bánh mì|26 Lê Thị Riêng|10.771474,106.692387|1|Khoảng 78.000đ/ổ||nhanh||Ổ bánh mì thịt rất đầy, thường mua mang đi.||G
+The Workshop|c|Specialty|Lầu 2, 27 Ngô Đức Kế|10.773496,106.705582|2|50.000-120.000đ|08:00-20:30|lam,banbe,chup|hiendai|Trần cao, cửa sổ lớn, bàn dài. Không phải quán giữ im lặng.||WPT
+Okkio Caffe Lê Lợi|c|Specialty|120-122 Lê Lợi|10.77251,106.698962|2|45.000-95.000đ|07:30-20:00|lam,banbe|yen,hiendai|Phòng trên lầu, gần chợ Bến Thành.||WP
+Lacàph|c|Phin và hạt rang|220 Nguyễn Công Trứ|10.767955,106.700461|2||07:30-19:30|banbe|hiendai|Hạt trồng ở Việt Nam, hợp để mua cà phê mang về.||W
+The Vintage Emporium Đa Kao|c|Cafe và brunch|95B Nguyễn Văn Thủ|10.790123,106.699244|2|||hen,banbe|hoaico|Thực đơn brunch dài, trang trí kiểu cổ điển.||W
+Maison Marou|c|Chocolate|167-169 Calmette|10.769579,106.697842|2|50.000-200.000đ|09:00-22:00|hen,giadinh|hiendai|Đồ uống chocolate Việt và bánh ngọt.||W
+Bosgaurus Saigon Pearl|c|Specialty|Biệt thự 1D5, 92 Nguyễn Hữu Cảnh|10.788948,106.720636|2|50.000-100.000đ|07:00-21:00|lam,khach|view,hiendai|Nhà rang trong biệt thự ven sông.||W
+Bosgaurus Opera House|c|Specialty|12 Nguyễn Siêu|10.779481,106.705907|2||07:00-21:00|banbe,khach|hiendai|Gần Nhà hát Thành phố, có lúc khá đông.||P
+Little Hanoi Egg Coffee|c|Cà phê trứng|119/5 Yersin|10.769494,106.696122|1|25.000-65.000đ||banbe|hoaico|Quán nhỏ chuyên cà phê trứng kiểu Hà Nội.||W
+Cà phê Đỗ Phủ|c|Cà phê truyền thống|113A Đặng Dung|10.792297,106.688416|1|Khoảng 50.000đ|07:00-22:00|banbe,giadinh|hoaico|Quán gắn với lịch sử biệt động Sài Gòn, có cơm tấm.||W
+L'Usine Lê Thánh Tôn|c|Cafe và brunch|19 Lê Thánh Tôn|10.779661,106.704039|3|Bữa sáng kèm nước khoảng 300.000đ|07:30-18:00|khach,banbe|hiendai|Không gian sáng, hợp hẹn ăn sáng.||W
+Cô Ba Đồng Khởi|c|Cà phê truyền thống|2-4-6 Đồng Khởi|10.77353,106.705928|2|75.000-110.000đ|07:30-23:00|hen,chup|hoaico,view|Ban công dài nhìn về Bitexco.||W
+Cheo Leo|c|Cà phê vợt|109/36 Nguyễn Thiện Thuật|10.766997,106.679853|1||06:00-18:00|banbe|hoaico|Cà phê vợt lâu đời, mở từ năm 1938.||W
+Blank Lounge|c|Cafe và cocktail|Tầng 75-76, Landmark 81|10.794868,106.722061|3|80.000-200.000đ|09:30-24:00|hen,chup,khach|view|Nhìn toàn cảnh thành phố, đẹp lúc hoàng hôn.||WT
+S'mores Saigon|c|Cafe|25A Nguyễn Bỉnh Khiêm|10.788244,106.703742|2|||chup,banbe|hiendai,cay|Tường gạch thô, gạch kính và cây xanh.||T
+Dabao Concept Cố Đô|c|Cafe|18A Tú Xương|10.781511,106.686895|2|||chup,hen|hoaico,yen|Nhà tường vàng, gỗ chạm, nằm trong hẻm.||T
+Bonjour Cafe The Art|c|Cafe|42 Thảo Điền|10.808332,106.73325|2|||chup,hen|hiendai|Kiểu tiệm hoa Paris, tông đỏ, nhiều hoa.||T
+The Deck Saigon|c|Cafe và nhà hàng|38 Nguyễn Ư Dĩ, Thảo Điền|10.807055,106.744447|3|||hen,khach|view|Sàn gỗ sát sông Sài Gòn, hợp ngắm hoàng hôn.||T
+Noọng Ơi|c|Cafe|283/2 Linh Đông|10.855966,106.74898|1|||chup,banbe|cay|Tre nứa, mái lá, có nhạc acoustic một số tối.||T
+Silentium Coffee|c|Specialty|83 Trần Quang Khải|10.792081,106.693328|2||06:30-18:30|lam|yen|Quán theo hướng yên tĩnh, hợp làm việc và học bài.||P
+Bibli Library Café|c|Cafe sách|42/5 Hồ Hảo Hớn|10.761983,106.692303|2||08:00-22:00|lam|yen,hoaico|Phong cách thư viện, có khu sách trên lầu.||P
+Beanthere Hồ Hảo Hớn|c|Cafe làm việc|42/7 Hồ Hảo Hớn|10.761962,106.692416|2||T2-T6 07:00-21:00,T7-CN 08:00-22:00|lam,banbe|hiendai|Vừa cafe vừa chỗ làm việc, có lúc hơi ồn.||P
+Hoff Coffee Brewers|c|Specialty|42bis Lý Tự Trọng|10.777142,106.700203|2||07:30-21:00|lam,hen|yen,hoaico|Ẩn trong chung cư cũ, có gác lửng.||PF
+Hoff Specialty Võ Thị Sáu|c|Specialty|170A Võ Thị Sáu|10.78629,106.690196|2|||lam|hiendai|Quán tối giản ở Quận 3.||B
+Soo Kafe|c|Cafe|35 Phan Chu Trinh|10.772454,106.697285|2||08:00-23:00|lam,hen|yen|Nội thất gỗ, có góc đọc sách, mở tới 23 giờ.||P
+Oromia Coffee & Lounge|c|Cafe sân vườn|85 Phan Kế Bính|10.790682,106.698384|2||07:00-23:00|hen,banbe,khach|cay|Nhiều cây xanh, hợp thư giãn hơn làm việc.||P
+Là Việt Coffee Hai Bà Trưng|c|Specialty|193/7 Hai Bà Trưng|10.785794,106.693611|2|||lam,banbe|hiendai|Cà phê Đà Lạt, tự rang.||B
+Café Slow|c|Cafe làm việc|27/63A Huỳnh Tịnh Của|10.788101,106.687565|1|||lam|yen|Không khí thong thả, dân làm việc từ xa hay ngồi.||B
+Every Half Tú Xương|c|Specialty|6E Tú Xương|10.782502,106.688088|2|||lam,banbe|hiendai|Có khu rang cà phê nhìn thấy từ chỗ ngồi.||B
+The Hummingbird|c|Specialty|103bis Võ Thị Sáu|10.786444,106.690923|2|||lam|hiendai|Nhà rang kiêm quán, chú trọng kỹ thuật pha.||B
+Soul Specialty Coffee|c|Specialty|386/11 Lê Văn Sỹ|10.78902,106.677361|2|||banbe|hiendai|Phục vụ cả phin và espresso.||B
+Purus Roastery|c|Specialty|2B Nguyễn Thiện Thuật|10.766362,106.68218|2|||banbe|hiendai|Hạt Việt Nam rang nhạt, từng vùng trồng riêng.||B
+Mew in Saigon|c|Specialty|47/25 Trần Quốc Toản|10.78819,106.689325|2|||hen|yen|Chi nhánh nhỏ của nhà rang Đà Lạt, rất riêng tư.||BF
+Small Espresso Bar|c|Specialty|27/10 Nguyễn Thái Bình|10.769641,106.700843|2|||banbe|hiendai|Quầy espresso nhỏ, có bạc xỉu Chợ Lớn.||F
+Grandmum Cafe|c|Specialty|82/86B1 Võ Thị Sáu|10.7891,106.691669|2|||lam,hen|yen,hoaico|Như ngồi ở nhà, chuyên pour-over, nhạc cổ điển.||F
+Ten.coffee|c|Specialty|214/19/56 Nguyễn Văn Nguyễn|10.794018,106.686473|3|||banbe|cay|Quán tí hon của người Nhật, chủ yếu ngồi ngoài trời.||F
+Rollin' Bean|c|Specialty|71 Trần Hưng Đạo|10.768148,106.696385|2|||banbe,hen|hoaico|Quán gác mái có mèo, xưởng rang ở dưới.||F
+Bâng Khuâng Café|c|Cafe|9 Thái Văn Lung|10.778733,106.705101|2|40.000-110.000đ|07:00-22:30|hen,banbe|hoaico|Căn hộ cũ cải tạo, nội thất gỗ tái sử dụng.||N
+Màu Của Gió|c|Cafe sân vườn|545/2 Đường 3 Tháng 2|10.76766,106.666885|1|30.000-55.000đ|07:00-22:00|lam,banbe,giadinh|cay|Sân vườn nhiều cây, có cả món ăn.||N
+Work Saigon|c|Cafe làm việc|267/2 Điện Biên Phủ|10.78061,106.68805|2|40.000-110.000đ|08:00-20:00|lam,khach|hoaico,cay|Biệt thự kiểu Pháp, có phòng họp và máy in.||N

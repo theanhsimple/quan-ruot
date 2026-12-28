@@ -1,0 +1,61 @@
+La Maison 1888|r|Pháp đương đại|InterContinental Danang Sun Peninsula, bán đảo Sơn Trà|16.122093,108.306289|4||18:30-21:30|hen,khach|view|Thực đơn 5 hoặc 8 món trong khu nghỉ dưỡng, nên đặt bàn trước.|1 sao Michelin|AD
+Nén Danang|r|Việt đương đại|16 Mỹ Đa Tây 2|16.034548,108.239574|4|||hen,khach||Thực đơn nếm món theo mùa, kể chuyện nguyên liệu Việt.|Sao xanh Michelin|AD
+Bún Mắm Bà Đông|r|Bún mắm|141-145 Huỳnh Thúc Kháng|16.058987,108.217975|1|||nhanh||Bún trộn mắm gia truyền.|Bib Gourmand|AD
+Bà Vui|r|Bún gà, xôi gà|55 Lê Hồng Phong|16.064059,108.220689|1|||nhanh||Thực đơn gọn, bán hơn 40 năm.|Bib Gourmand|AD
+Bánh Bèo Bánh Đập|r|Bánh miền Trung|251 Phan Châu Trinh|16.060496,108.219536|1|||nhanh,banbe||Gọi bánh đập trước, ăn kèm bánh bèo.|Bib Gourmand|AD
+Bánh Xèo 76|r|Bánh xèo|85A Lê Văn Hưu|16.041647,108.240083|1|||banbe,giadinh||Bánh xèo và thịt nướng than.|Bib Gourmand|AD
+Bánh Xèo Tôm Nhảy Cô Ba|r|Bánh xèo|248 Trưng Nữ Vương|16.054489,108.219796|1|||banbe,giadinh||Bánh mỏng kiểu Bình Định, nhân tôm tươi.|Bib Gourmand|AD
+Bé Ni 2|r|Hải sản|228 Võ Nguyên Giáp|16.066800,108.245090|2||00:00-24:00|banbe,giadinh||Ban ngày bán cơm, tối bán ốc và hải sản, mở suốt ngày đêm.|Bib Gourmand|AD
+Bún Bò Bà Rơi|r|Bún bò Huế|5 Phan Thành Tài|16.053718,108.221433|1|||nhanh||Bún bò nấu theo kiểu Huế.|Bib Gourmand|AD
+Bún Bò Huế Bà Thương|r|Bún bò Huế|23 Trần Quốc Toản|16.066129,108.223062|1|||nhanh||Quán ở ngay trung tâm, tiện ăn sáng.|Bib Gourmand|AD
+Bún Chả Cá 109|r|Bún chả cá|109 Nguyễn Chí Thanh|16.074206,108.220694|1|||nhanh||Bún chả cá kiểu Đà Nẵng.|Bib Gourmand|AD
+Bún Chả Cá Hờn|r|Bún chả cá|113/3 Nguyễn Chí Thanh|16.074080,108.220820|1|||nhanh||Tô đặc biệt có thịt cua và hai loại chả cá.|Bib Gourmand|AD
+Cô Chủ Nhỏ|r|Cháo vịt|36 Phan Tứ|16.046200,108.245200|1|||nhanh,giadinh||Cháo vịt và vịt luộc.|Bib Gourmand|AD
+Indian Aroma|r|Ấn Độ|69 Hoài Thanh|16.048664,108.237049|2|||banbe,giadinh||Món Bắc Ấn, có saag gosht ăn cùng naan tỏi.|Bib Gourmand|AD
+Mỳ Quảng Sứa Hồng Vân|r|Mì Quảng|59 Lê Hồng Phong|16.063900,108.220500|1||06:00-13:00|nhanh||Mì Quảng ăn với sứa, chỉ bán tới đầu giờ chiều.|Bib Gourmand|AD
+Năm Hiền|r|Bánh xèo|46 Phan Thanh|16.064682,108.207963|1|||banbe,giadinh||Bánh xèo giòn, chọn nhân bò, mực hoặc tôm.|Bib Gourmand|AD
+Quán Chay Ngọc Chi|r|Chay|202 Hoàng Diệu|16.061842,108.217525|1|Món từ khoảng 2,3 USD||giadinh|yen|Món Việt nấu chay.|Bib Gourmand|AD
+Phú Hồng|r|Bún thịt nướng|19 Yên Bái|16.069574,108.222914|1|||nhanh||Quán chuyên bún thịt nướng.|Bib Gourmand|AD
+Quê Xưa|r|Mì Quảng, bánh tráng cuốn|165-167 Núi Thành|16.046854,108.221193|1|||giadinh,banbe||Quán hai tầng, đông khách địa phương.|Bib Gourmand|AD
+Rang|r|Ấn Độ|384 Võ Nguyên Giáp|16.043003,108.247962|2|||banbe,hen||Món Ấn Độ gần biển Mỹ Khê, có biryani.|Bib Gourmand|AD
+Shamballa|r|Chay|277 Trần Hưng Đạo|16.075866,108.228995|2|||giadinh,hen|yen|Nhà hàng chay bên bờ đông sông Hàn.|Bib Gourmand|AD
+Thìa Gỗ|r|Món Việt|53 Phan Thúc Duyện|16.052664,108.241640|2|||banbe,giadinh||Món Việt gần khu An Thượng, có phở nam.|Bib Gourmand|AD
+Ăn Thôi|r|Cơm Việt|114 Bạch Đằng|16.068246,108.224888|2|||giadinh,banbe||Món nhà kiểu Việt trên đường ven sông Hàn.|Bib Gourmand|AD
+Bánh Canh Yến|r|Bánh canh|253 Nguyễn Hoàng|16.057500,108.213300|1|||nhanh||Bánh canh sợi dày, nước dùng sánh.|Michelin tuyển chọn|AD
+Bánh Xèo Bà Dưỡng|r|Bánh xèo|280/23 Hoàng Diệu|16.058860,108.216219|1|||banbe,giadinh||Quán trong hẻm, tự cuốn bánh với rau.|Michelin tuyển chọn|AD
+Bé Mặn|r|Hải sản|Lô 9 Võ Nguyên Giáp|16.080205,108.246516|2|||banbe,giadinh|view|Quán hải sản đối diện biển.|Michelin tuyển chọn|AD
+Bếp Cuốn|r|Món cuốn|31-33 Trần Bạch Đằng|16.057965,108.245160|2|||banbe,giadinh||Các món cuốn, hợp đi nhóm.|Michelin tuyển chọn|AD
+Bếp Hên|r|Cơm Việt|47 Lê Hồng Phong|16.063962,108.221043|2|||giadinh,banbe||Cơm nhà kiểu gia đình.|Michelin tuyển chọn|AD
+Bún Bò Bà Diệu|r|Bún bò Huế|17 Trần Tống|16.058712,108.210992|1|||nhanh||Bún bò với nhiều phần thịt để chọn.|Michelin tuyển chọn|AD
+Bún Chả Cá Bà Hoa|r|Bún chả cá|27 Lê Hồng Phong|16.063909,108.221516|1|||nhanh||Bún chả cá trên phố Lê Hồng Phong.|Michelin tuyển chọn|AD
+Bún Riêu Cua 39|r|Bún riêu|39 Lê Hồng Phong|16.063931,108.221266|1|||nhanh||Tô đặc biệt có riêu cua và ba loại chả cá.|Michelin tuyển chọn|AD
+Cơm Gà Lan|r|Cơm gà|520 Trưng Nữ Vương|16.048692,108.213246|1|||nhanh,giadinh||Quán chuyên cơm gà.|Michelin tuyển chọn|AD
+Bánh Tráng Kẹp Dì Hoa|r|Bánh tráng kẹp|62/2A Núi Thành|16.052663,108.220056|1|||banbe,nhanh||Các món ăn vặt từ bánh tráng.|Michelin tuyển chọn|AD
+Le Comptoir|r|Pháp|16 Chế Lan Viên|16.042682,108.245452|4|||hen,khach||Quán ăn Pháp cổ điển.|Michelin tuyển chọn|AD
+Luk Lak|r|Món Việt|28 Bạch Đằng|16.078707,108.223788|2|||giadinh,khach|view|Món Việt quen thuộc, gần sông Hàn.|Michelin tuyển chọn|AD
+Madame Lân|r|Món Việt|4 Bạch Đằng|16.081455,108.223323|2|||giadinh,khach||Thực đơn dài, có món của cả ba miền.|Michelin tuyển chọn|AD
+Mì Quảng 1A|r|Mì Quảng|1A Hải Phòng|16.072425,108.219138|1|||nhanh||Tô đặc biệt có tôm, thịt và gà.|Michelin tuyển chọn|AD
+Mỳ Quảng Cô Sáu|r|Mì Quảng|397 Trần Hưng Đạo|16.066167,108.229624|1|||nhanh||Mì Quảng với thịt ba chỉ cuộn.|Michelin tuyển chọn|AD
+Mộc Quán Seafood|r|Hải sản|26 Tô Hiến Thành|16.064026,108.241584|2|||banbe,giadinh||Có tôm hùm sốt bơ tỏi.|Michelin tuyển chọn|AD
+Mỹ Hạnh Seafood|r|Hải sản|3-5 Võ Nguyên Giáp|16.065447,108.245958|3|||giadinh,khach|view|Chọn hải sản sống, ngồi sát biển.|Michelin tuyển chọn|AD
+Hải Sản Năm Đảnh|r|Hải sản|139/59/38 Trần Quang Khải|16.102255,108.253438|2|||banbe,giadinh||Quán trong hẻm, chọn hải sản từ bể.|Michelin tuyển chọn|AD
+Nu Đồ Kitchen|r|Mì Quảng|11/1 Lưu Quang Thuận|16.040980,108.245357|1|||banbe,giadinh||Bốn kiểu mì Quảng dọn trong mẹt tre.|Michelin tuyển chọn|AD
+Olivia's Prime|r|Bò nướng|Indochina Riverside, 74 Bạch Đằng|16.070208,108.224226|4|||hen,khach||Nhà hàng bò bít tết trong trung tâm thương mại ven sông.|Michelin tuyển chọn|AD
+Si Dining|r|Ý đương đại|1 Giang Châu 2|16.030219,108.238003|4|||hen,khach||Món Ý theo cách mới, có cá đánh bắt trong ngày.|Michelin tuyển chọn|AD
+The Temptation|r|Pháp đương đại|125 Hồ Nghinh|16.073512,108.243144|4|||hen,khach||Món tráng miệng tổ yến sông Hàn được nhắc tới nhiều.|Michelin tuyển chọn|AD
+XLIII Specialty Coffee|c|Cà phê đặc sản|422 Ngô Thì Sĩ|16.048003,108.246054|2|35.000-60.000đ|06:30-22:30|lam,chup|hiendai,yen|Trước đây là 43 Factory, có pha thủ công và flat white.||OR
+NAM House|c|Cà phê hoài cổ|15/1 Lê Hồng Phong|16.063300,108.222212|1|25.000-40.000đ|06:00-23:00|banbe,chup|hoaico|Nhà cũ trong hẻm, bày nhiều đồ xưa.||OR
+Wonderlust|c|Cà phê và bánh|96 Trần Phú|16.069144,108.223876|2||08:00-21:00|lam,chup|hiendai|Cà phê và bánh ngọt giữa trung tâm.||R
+Trình Cà Phê|c|Cà phê bơ|25 Phạm Hồng Thái|16.067383,108.221740|1|||banbe,chup|cay,hoaico|Nổi tiếng với cà phê bơ, mở tới khoảng 1:30 sáng.||H
+Sleeping Wood Café|c|Cà phê nhạc sống|372 Hùng Vương|16.066888,108.212006|2|30.000-100.000đ|07:30-22:00|banbe,hen|view|Ở tầng 4, nhìn ra thành phố, có đêm nhạc.||C
+The 59 Cafe|c|Cà phê sân thượng|59 Hải Phòng|16.071929,108.217394|1|27.000-49.000đ|06:00-22:00|lam,banbe|yen,view|Có sân thượng, không gian mộc.||C
+43 Mét Vuông|c|Cà phê nhỏ|727 Trần Cao Vân|16.068686,108.183587|1|15.000-60.000đ|06:00-22:00|lam|yen|Quán nhỏ, đơn giản, yên.||C
+96 Coffee and Apartment|c|Cà phê sân thượng|28 Bạch Đằng|16.078712,108.223772|2|25.000-65.000đ|07:00-23:00|chup,hen|view,hiendai|Sân thượng nhìn ra sông Hàn.||C
+OM Tea and Coffee|c|Trà thảo mộc|116 Thích Thiện Chiếu|16.107526,108.257109|1|12.000-25.000đ|07:00-22:00|banbe|cay,yen|Uống trà thảo mộc dưới chân Sơn Trà.||C
+Nhà Koi|c|Cà phê sân vườn|529 Trần Hưng Đạo|16.056360,108.232450|1|20.000-50.000đ|07:00-22:00|giadinh,chup|cay|Sân vườn có hồ cá koi.||C
+Nia Coffee|c|Cà phê sân vườn|3/12 Phan Thành Tài|16.053136,108.221455|1|20.000-50.000đ|07:00-23:00|lam,banbe|cay|Hồ cá koi nằm giữa quán.||C
+Le Petit Café|c|Cà phê kiểu Âu|140-142 Châu Thị Vĩnh Tế|16.049270,108.240700|2|35.000-155.000đ|07:00-22:30|chup,hen|cay|Kiểu Âu, nhiều cây xanh.||C
+Cộng Cà Phê Bạch Đằng|c|Cà phê cốt dừa|96-98 Bạch Đằng|16.069047,108.224925|2|||banbe,chup|hoaico|Cốt dừa cà phê, chỗ ngồi gần sông Hàn.||R
+Sơn Trà Marina|c|Cà phê ngắm biển|Hồ Xanh, Sơn Trà|16.096962,108.267309|2|||chup,hen|view|Ngồi sát biển ở bán đảo Sơn Trà.||R
+Gozar Coffee & Kitchen|c|Cà phê và brunch|Hoàng Kế Viêm|16.049497,108.245819|2|||banbe,lam|hiendai|Bán brunch cả ngày.||H
+Ikigai Garden Cafe|c|Cà phê sân vườn|60 Nguyễn Chí Thanh|16.074022,108.220639|2|||lam,banbe|cay,yen|Không gian vườn, nên gọi hỏi giờ trước khi đi.||R

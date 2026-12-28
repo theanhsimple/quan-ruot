@@ -1,0 +1,54 @@
+Lạc Cảnh|r|Bò nướng|44 Nguyễn Bỉnh Khiêm|12.256625,109.194630|2|Từ khoảng 4 USD|10:00-22:00|banbe,giadinh||Bò ướp mật ong nướng than tại bàn.||BS
+Nem Nướng Đặng Văn Quyên|r|Nem nướng|2-4 Phan Bội Châu|12.253678,109.193911|1||15:00-22:00|giadinh,banbe||Nem nướng cuốn bánh tráng. Các nguồn ghi giờ mở cửa khác nhau.||SL
+Nem Nướng Ngọc Tiên|r|Nem nướng|59 Lê Thành Phương|12.248062,109.188842|1||10:00-22:00|giadinh,banbe||Nem lụi và nem nướng cuốn rau.||W
+Bún Cá Mịn|r|Bún cá|170 Bạch Đằng|12.239848,109.192970|1|35.000-50.000đ|06:00-14:00|nhanh||Bún chả cá, bán từ sáng tới đầu giờ chiều.||L
+Bún Sứa Song Ngư|r|Bún sứa|5A Phan Chu Trinh|12.253236,109.194066|1||06:00-10:00,16:00-20:30|nhanh||Bún sứa, nghỉ giữa trưa.||S
+Bún Cá Năm Beo|r|Bún cá|Chung cư chợ Đầm, Phan Bội Châu|12.255000,109.191968|1||06:00-18:00|nhanh||Quán cạnh chợ Đầm.||L
+Nguyên Loan|r|Bún cá, bánh canh|123 Ngô Gia Tự|12.241061,109.188324|1|20.000-40.000đ||nhanh||Bánh canh và bún chả cá.||L
+Bún Cá Cô Ba|r|Bún cá|105 Hoàng Hoa Thám|12.246040,109.194060|1||06:00-14:00,16:30-20:30|nhanh||Quán gần biển, nghỉ giữa chiều.||W
+Bánh Canh Bà Thừa|r|Bánh canh|55 Yersin|12.249390,109.189631|1|25.000-45.000đ||nhanh||Bánh canh chả cá. Quán có vài địa điểm, nên xem lại địa chỉ trước khi đi.||LW
+Bánh Căn 51|r|Bánh căn|51 Tô Hiến Thành|12.239278,109.192093|1|20.000-50.000đ|15:00-21:00|banbe||Bánh căn mực, bán từ chiều.||L
+Bánh Căn Mực Cô Loan|r|Bánh căn|227 Võ Thị Sáu|12.203190,109.202410|1||16:00-19:00|banbe||Bánh căn mực, chỉ bán buổi chiều.||SW
+Bánh Xèo Chảo|r|Bánh xèo|85 Tô Hiến Thành|12.238563,109.192386|1|25.000-50.000đ|10:00-22:00|banbe||Bánh xèo hải sản đổ chảo nóng.||S
+Bánh Bèo Bé Tư|r|Bánh bèo|15 Huỳnh Thúc Kháng|12.244901,109.188576|1|Dưới 30.000đ||nhanh||Bán từ chiều tới đầu tối.||L
+Cơm Gà Trâm Anh|r|Cơm gà|8 Tô Vĩnh Diện|12.251245,109.186112|1|Từ 30.000đ|07:00-21:00|nhanh,giadinh||Cơm gà kiểu Hải Nam. Một nguồn ghi địa chỉ 10 Bà Triệu.||L
+Costa Seafood|r|Hải sản|32-34 Trần Phú|12.245079,109.196115|3|Khoảng 500.000-700.000đ/người|10:30-22:00|khach,giadinh,hen|view|Tôm hùm và hải sản nướng, đối diện biển.||YL
+Hải Sản Thanh Sương|r|Hải sản|15 Trần Phú|12.212924,109.211612|2||10:00-23:00|giadinh,banbe|view|Cua rang me, tôm tít cháy tỏi.||YW
+Bờ Kè Nha Trang|r|Hải sản|52 Cù Huân|12.264503,109.197804|2||08:00-23:00|banbe,giadinh|view|Hải sản bình dân ngồi ven sông Cái.||WS
+Ốc Xuân Anh|r|Ốc|23-25 Tháp Bà|12.265473,109.198911|1||11:30-23:00|banbe||Ốc và các món hải sản xào.||W
+Ốc Long Vũ|r|Ốc|28 Tháp Bà|12.265511,109.200052|1||16:00-23:00|banbe||Ốc hấp, ốc xào. Các nguồn ghi số nhà khác nhau.||LW
+Làng Ngon|r|Món Việt|83 Nguyễn Thị Minh Khai|12.236074,109.189541|2|Khoảng 100.000đ/người|10:30-22:30|giadinh,khach|cay|Gần 300 món của ba miền.||Y
+Yến's Restaurant|r|Món Việt|3/13 Trần Quang Khải|12.232787,109.195530|2||11:00-22:00|giadinh,khach||Món Việt gần khu phố Tây.||L
+Lanterns|r|Món Việt|30A Nguyễn Thiện Thuật|12.236012,109.194075|2||07:00-22:00|banbe,giadinh||Món miền Trung, hợp gọi ăn chung.||L
+Nha Trang Xưa|r|Món Việt|Thái Thông, Vĩnh Thái|12.246903,109.155984|2|180.000-350.000đ|09:00-21:00|giadinh,khach|hoaico,cay|Nhà cổ giữa làng quê, có món dân dã Khánh Hòa.||YLB
+Galangal|r|Món Việt|1A Biệt Thự|12.235820,109.196772|2|Từ khoảng 6 USD|10:00-22:00|banbe,giadinh||Món đường phố Việt làm tại quầy.||B
+Champa Garden|r|Hải sản, món Việt|304 đường 2 Tháng 4|12.264084,109.192230|2||10:00-22:00|khach,giadinh|view,cay|Nhà hàng sân vườn bên sông Cái.||YB
+Louisiane Brewhouse|r|Bia thủ công, món Âu|29 Trần Phú|12.233842,109.197874|3||07:00-24:00|banbe,hen|view|Nấu bia tại chỗ, ngồi sát bãi biển.||YB
+Sailing Club|r|Món Âu và Á|72-74 Trần Phú|12.233975,109.197855|3|Món chính 250.000-350.000đ|07:00-02:00|hen,banbe|view|Nhà hàng trên bãi biển, tối có nhạc.||YLB
+Sam Lor Thai|r|Thái|76 Đống Đa|12.239080,109.192118|2|100.000-300.000đ/người||banbe||Lẩu Tom Kha Gai và gỏi đu đủ.||S
+Pizza 4P's Nha Trang|r|Pizza|Sheraton, 26-28 Trần Phú|12.246308,109.196248|3||11:00-22:30|hen,giadinh|hiendai|Pizza kiểu Nhật và Ý, có pizza sashimi cá hồi.||L
+La Cala|r|Ý|172/16A Bạch Đằng|12.238758,109.192768|2|Từ 240.000đ|11:00-22:00|hen,banbe||Pizza bột chua và món miền nam nước Ý.||L
+Bồ Đề Sao|r|Chay|11 Huỳnh Thúc Kháng|12.244956,109.188504|1|||giadinh|yen|Món thuần chay, có lẩu nấm ba tầng.||S
+Sen Thiền Quán|r|Chay|Thái Thông, Vĩnh Thái|12.247488,109.156616|1|10.000-130.000đ|07:30-19:30|giadinh|yen,cay|Quán chay giữa làng, có lẩu sen.||L
+AN Cafe|c|Cà phê sân vườn|40 Lê Đại Hành|12.240299,109.188058|1|20.000-50.000đ|06:30-22:00|lam,banbe|cay,yen|Có cà phê muối, nhiều cây xanh.||K
+Jungle Coffee|c|Cà phê yên tĩnh|8 Lê Quý Đôn|12.245080,109.189770|2|50.000-115.000đ|06:30-22:00|lam|yen,cay|Yên, hợp ngồi làm việc, cà phê muối được khen.||KQ
+Nhà Hè|c|Cà phê trong hẻm|120/8 Nguyễn Thiện Thuật|12.232949,109.194420|2||07:00-22:00|lam|yen|Ở trong hẻm, yên và hợp làm việc.||K
+Cafe Hòn Kiến|c|Cà phê và piano|56 Đống Đa|12.240112,109.191004|1|18.000-50.000đ|06:30-22:00|banbe,hen|yen|Trang trí vỏ sò, có đàn piano, có matcha dừa.||K
+KaFe Mokuzo|c|Cà phê trên đồi|112 Phong Châu|12.232069,109.158612|1|30.000-50.000đ|07:00-18:00|chup,hen|view,cay|Nằm trên đồi, đóng cửa sớm.||KQ
+Cà Phê Đường Tàu|c|Cà phê đường tàu|66A Nguyễn Trãi|12.244689,109.187546|1|35.000-60.000đ|06:00-22:30|chup,banbe||Ngồi gần đường ray, nhớ giữ khoảng cách khi tàu qua.||K
+K Cafe|c|Bạc xỉu|11 Phan Chu Trinh|12.252921,109.193794|1||06:30-18:00|nhanh|yen,hoaico|Quán kiểu cũ, bạc xỉu được nhắc nhiều.||K
+Cộng Cà Phê Nguyễn Thiện Thuật|c|Cà phê cốt dừa|97 Nguyễn Thiện Thuật|12.238264,109.193745|2|30.000-60.000đ|07:00-22:30|banbe,chup|hoaico|Cốt dừa cà phê, trang trí thời bao cấp.||K
+Ola Cafe|c|Cà phê dừa|31 Nguyễn Hữu Huân|12.240141,109.186716|1||07:30-22:00|chup,banbe|hiendai|Cà phê dừa, nhiều góc chụp ảnh.||K
+Coffee Baka Hòn Chồng|c|Cà phê ngắm biển|Danh thắng Hòn Chồng|12.271867,109.205947|2||06:00-22:00|chup,hen|view|Nhìn ra biển và bãi đá Hòn Chồng.||K
+Trốn Cafe|c|Cà phê biệt thự|Villa 23, hẻm 86C Trần Phú|12.229637,109.198034|1|20.000-35.000đ|07:00-22:00|lam,banbe|yen,hoaico|Nhỏ và ấm, pha đồ cũ với mới.||P
+Rainforest|c|Cà phê rừng nhiệt đới|146 Võ Trứ|12.240846,109.191969|2|45.000-70.000đ|07:00-22:30|chup,giadinh|cay|Trang trí như khu rừng, cuối tuần đông.||P
+Alpaca Homestyle Cafe|c|Cà phê và bữa sáng|10/1B Nguyễn Thiện Thuật|12.241111,109.193295|2|15.000-50.000đ|08:00-13:30,18:00-21:00|banbe|yen|Quán nhỏ tông trắng, bán đồ ăn sáng kiểu Mỹ và Đông Âu.||PL
+Sol Coffee & Desserts|c|Cà phê và bánh|124 Nhị Hà|12.236117,109.181436|2||07:00-22:00|lam|hiendai,yen|Tối giản, có bánh nướng, hợp ngồi học.||Q
+YEN Coffee n More|c|Cà phê và trà sữa|8 Đống Đa|12.241623,109.189208|1||06:30-22:30|chup,lam|hiendai|Tông nâu vàng và trắng.||Q
+Gu Coffee & More|c|Cà phê|52-54 Nguyễn Hữu Huân|12.239960,109.186760|1||06:15-22:15|lam,khach|yen|Không khói thuốc, có phòng riêng cho nhóm.||Q
+RiO Cafe|c|Cà phê và board game|26A Đồng Nai|12.245220,109.180516|1||06:15-21:45|banbe,lam||Hai tầng, tầng trên có board game.||Q
+Numbersix Kohi|c|Cà phê kiểu Nhật|19B Hai Bà Trưng|12.252119,109.193537|2||07:00-22:00|lam,chup|hiendai,yen|Kiểu Nhật, có sân vườn, cappuccino và bánh quy.||Q
+Iced Coffee Simply Original|c|Cà phê|38 Trần Phú|12.243562,109.195835|1|15.000-50.000đ|06:30-22:00|lam,banbe|hiendai|Gần biển, thiết kế kiểu Ý. Địa chỉ lấy theo dữ liệu bản đồ.||P
+Artisan Cafe & Eatery|c|Brunch|17/35A Hoàng Diệu|12.219439,109.200490|2||T3-CN 07:00-22:00|banbe,hen|hiendai|Bò né và croissant cá hồi, nghỉ thứ Hai.||L
+Cafe Culture Brunch Club|c|Brunch|120/25-26 Nguyễn Thiện Thuật|12.233268,109.193927|2||T3-CN 09:00-16:00|banbe|hiendai|Brunch kiểu Tây, nghỉ thứ Hai.||L
+Red Gate Bakery Cafe|c|Bánh và cà phê|120/3 Nguyễn Thiện Thuật|12.232754,109.194422|2||08:30-15:30|banbe|yen|Bánh ngàn lớp và bagel, đóng cửa giữa chiều.||L

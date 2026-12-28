@@ -1,0 +1,82 @@
+Gia|r|Việt đương đại|61 Văn Miếu|21.028650,105.836900|4|Thực đơn tối khoảng 3.500.000đ/người||hen,khach|yen|Thực đơn nếm món theo mùa của bếp trưởng Sam Trần, nên đặt trước một đến hai tuần.|1 sao Michelin|MG
+Hibana by Koki|r|Nhật, teppanyaki|Tầng hầm Capella Hanoi, 11 Lê Phụng Hiểu|21.025889,105.856640|4|Set khoảng 5.500.000-8.500.000đ/người||hen,khach|yen|Quầy teppanyaki 14 chỗ, cần đặt trước.|1 sao Michelin|MG
+Tầm Vị|r|Cơm Bắc truyền thống|4B Yên Thế|21.028998,105.839499|2|||giadinh,khach,hen|hoaico|Mâm cơm miền Bắc trong không gian xưa, giờ cao điểm nên đặt bàn.|1 sao Michelin|MG
+ONVIT|r|Hàn và Việt đương đại|Tầng 3 Grand Plaza Hanoi, 117 Trần Duy Hưng|21.007696,105.796833|4|||hen,khach|yen|Thực đơn nếm món Hàn dùng nguyên liệu Việt, phòng nhỏ nên cần đặt trước.|1 sao Michelin|MG
+Lamai Garden|r|Việt đương đại|36B Đê Quai, Tứ Liên|21.066236,105.835673|4|||hen,khach|cay,yen|Nhà vườn 14 chỗ, tự trồng phần lớn rau, mở tối từ thứ ba đến thứ bảy.|Sao xanh Michelin|G
+Mammom|r|Cơm nhà Hà Nội|23B Phan Đình Phùng|21.040041,105.844828|2||11:00-14:00,17:30-22:00|giadinh,banbe||Thực đơn dài các món cơm nhà, có canh ngao nấu dứa cà chua.|Bib Gourmand|OFMT
+Phở Gà Hà Hàng Hòm|r|Phở gà|15P Hàng Hòm|21.032001,105.848691|1|50.000-80.000đ|06:00-23:30|nhanh||Có phở gà, phở trộn và xôi gà, đông nhất trưa và tối.|Bib Gourmand|OFMN
+Bánh Cuốn Gia Truyền Thanh Vân|r|Bánh cuốn|14 Hàng Gà|21.035886,105.846855|1||07:00-13:30,17:00-21:00|nhanh,giadinh||Bánh tráng mỏng nhân thịt, tôm hoặc gà.|Bib Gourmand|OFMT
+Phở Gà Nguyệt|r|Phở gà|5B Phủ Doãn|21.030200,105.847700|1|55.000-120.000đ|06:30-13:00,17:00-23:30|nhanh||Phở nước và phở trộn đều được khen, quán đã nới thêm chỗ ngồi.|Bib Gourmand|OFNE
+Phở Bò Lâm|r|Phở bò|48 Hàng Vải|21.035620,105.846380|1|40.000-70.000đ|05:30-10:00|nhanh||Quán phở bò bán buổi sáng, nên đi sớm.|Bib Gourmand|FE
+Bún Chả Chan|r|Bún chả|114 Mai Hắc Đế|21.011430,105.850690|1||11:00-16:00|nhanh,banbe||Bún chả ba chỉ nướng và chả cuốn lá lốt.|Bib Gourmand|OFT
+Miến Lươn Đông Thịnh|r|Miến lươn|87 Hàng Điếu|21.031930,105.846836|1||06:30-22:00|nhanh||Chuyên miến lươn, có cả cháo lươn.|Bib Gourmand|OFT
+Mr Bảy Miền Tây|r|Bánh xèo|79 Hàng Điếu|21.032087,105.846872|1||11:00-23:00|banbe,giadinh||Món miền Nam giữa phố cổ, nổi tiếng với bánh xèo cuốn bánh tráng.|Bib Gourmand|OFT
+Phở Khôi Hói|r|Phở bò|50 Hàng Vải|21.035738,105.846187|1|40.000-90.000đ|06:00-21:00|nhanh||Phở bò phố cổ, mở từ sáng đến tối.|Bib Gourmand|OFE
+Phở Gia Truyền Bát Đàn|r|Phở bò|49 Bát Đàn|21.033688,105.846413|1||06:00-11:00,17:00-21:30|nhanh||Quán lâu đời, thường phải xếp hàng và tự bưng.|Bib Gourmand|OFP
+Phở 10 Lý Quốc Sư|r|Phở bò|10 Lý Quốc Sư|21.030493,105.848799|1|50.000-77.000đ|06:00-22:00|nhanh,giadinh||Phở bò gần Nhà thờ Lớn, dễ tìm.|Bib Gourmand|OFW
+Tuyết Bún Chả 34|r|Bún chả|34 Hàng Than|21.041267,105.847303|1|35.000-55.000đ|08:30-17:30|nhanh||Bún chả nướng than, nghỉ sớm buổi chiều.|Bib Gourmand|OFW
+Ưu Đàm Chay|r|Chay|55 Nguyễn Du|21.018900,105.848100|2|60.000-285.000đ/người|10:00-22:00|khach,hen,giadinh|yen|Nhà hàng chay không gian tĩnh, hợp bữa tối chậm rãi.|Bib Gourmand|OF
+Hà Thành Mansion|r|Món Việt|14 Ngô Văn Sở|21.020894,105.849066|2|Khoảng 300.000-500.000đ/người|10:00-14:00,17:00-22:00|khach,giadinh|hoaico|Món Việt trong biệt thự cũ.|Bib Gourmand|OF
+Miến Lươn Chân Cầm|r|Miến lươn|1 Chân Cầm|21.030465,105.848677|1||06:00-22:00|nhanh||Miến lươn khô giòn và miến nước.|Bib Gourmand|OF
+Chả Cá Thăng Long|r|Chả cá|6B Đường Thành|21.033016,105.846101|2||10:30-21:00|giadinh,khach,banbe||Chả cá lăng làm nóng tại bàn, ăn kèm bún.|Bib Gourmand|OF
+1946 Cửa Bắc|r|Cơm nhà, món Bắc|3 ngõ Yên Thành, 61 Cửa Bắc|21.042942,105.842847|2||10:30-22:30|giadinh,banbe|hoaico|Nhà trong ngõ, bàn gỗ và ảnh cũ. Có lẩu cháo cua và nộm hoa chuối, nên đặt trước.|Bib Gourmand|OI
+Luk Lak|r|Món Việt|4A Lê Thánh Tông|21.022480,105.857535|2||07:30-22:00|giadinh,khach||Món Việt gần Nhà hát Lớn, mở cả ngày.|Bib Gourmand|OF
+Xới Cơm|r|Cơm nhà Hà Nội|36 Láng Hạ|21.014287,105.813225|2||10:30-14:00,17:30-21:00|giadinh,banbe||Cơm nhà với món quen như sườn xào chua ngọt, su su xào.|Bib Gourmand|OF
+The East|r|Món Việt|5B Tống Duy Tân|21.029505,105.843920|2||11:00-14:30,17:30-22:00|giadinh,khach||Món Việt trên phố ẩm thực Tống Duy Tân.|Bib Gourmand|OF
+Habakuk|r|Âu, cà phê|4 ngõ Phan Huy Chú|21.020260,105.857667|2||08:00-22:30|banbe,hen,lam||Vừa là quán cà phê vừa là bistro trong ngõ.|Bib Gourmand|OF
+Bún Chả Ta|r|Bún chả|21 Nguyễn Hữu Huân|21.034343,105.854432|1||08:00-22:00|nhanh,banbe||Bún chả phố cổ, mở từ sáng đến tối.|Bib Gourmand|OF
+Phở Gà Huyền Hương|r|Phở gà|20 Bảo Khánh|21.030117,105.850452|2|90.000-160.000đ|06:00-21:00|nhanh,giadinh||Nhà ba tầng có phòng riêng, gần hồ Hoàn Kiếm.|Michelin Selected|MN
+Phở Tiến|r|Phở gà|103 Nguyễn Trường Tộ|21.043180,105.843560|1|60.000-100.000đ||nhanh||Hơn 60 chỗ, có điều hòa, đông nhất lúc 7:00 đến 8:30.|Michelin Selected|ONE
+Bún Chả Hương Liên|r|Bún chả|24 Lê Văn Hưu|21.018048,105.853906|1|40.000-60.000đ|08:00-20:00|nhanh,banbe||Quán bún chả từng đón Tổng thống Obama năm 2016.|Michelin Selected|OW
+Bánh Cuốn Bà Hoành|r|Bánh cuốn|66 Tô Hiến Thành|21.013496,105.849578|1||06:00-21:00|nhanh,giadinh||Bánh cuốn lâu năm, mở cả ngày.|Michelin Selected|OP
+La Badiane|r|Pháp|10 Nam Ngư|21.026549,105.843132|3|||hen,khach|yen|Món Pháp trong ngôi nhà cũ có sân.|Michelin Selected|OB
+Phở Thìn Lò Đúc|r|Phở bò|13 Lò Đúc|21.017930,105.855350|1|40.000-65.000đ|06:00-20:30|nhanh||Phở bò tái lăn, nhiều hành.||W
+Phở Thìn Bờ Hồ|r|Phở bò|61 Đinh Tiên Hoàng|21.030165,105.854032|1||06:00-13:00,17:00-22:00|nhanh||Quán phở nằm sát hồ Hoàn Kiếm.||P
+Phở Cuốn Hương Mai|r|Phở cuốn|25 Ngũ Xã|21.045959,105.841100|1|30.000-44.000đ|09:00-22:00|banbe,giadinh||Phở cuốn ở khu Ngũ Xã, gần hồ Trúc Bạch.||W
+Bún Chả Đắc Kim|r|Bún chả|1 Hàng Mành|21.032256,105.848180|1|50.000-60.000đ|09:00-21:00|nhanh,banbe||Quán lâu năm trong phố cổ, có thêm nem cua bể.||P
+Bún Chả 74 Hàng Quạt|r|Bún chả|74 Hàng Quạt|21.032678,105.848822|1|Khoảng 40.000đ|10:00-14:00|nhanh||Quán trong ngõ, chỉ bán buổi trưa.||P
+Bánh Cuốn Bà Xuân|r|Bánh cuốn|16 Hòe Nhai|21.042184,105.847739|1|15.000-30.000đ|07:00-12:00,16:00-00:30|nhanh||Quán bình dân, buổi tối bán tới khuya.||W
+Chả Cá Lã Vọng|r|Chả cá|14 Chả Cá|21.036000,105.849060|3||11:00-14:00,17:00-21:00|khach,giadinh|hoaico|Cá rán trên bếp nhỏ tại bàn với thì là và hành.||W
+Xôi Yến|r|Xôi|35B Nguyễn Hữu Huân|21.033723,105.854470|1|35.000-40.000đ|06:30-23:00|nhanh,banbe||Xôi xéo và xôi mặn nhiều loại đồ ăn kèm.||W
+Bún Ốc Cô Huệ|r|Bún ốc|43 Nguyễn Siêu|21.036400,105.851300|1|20.000-50.000đ|06:30-14:00|nhanh||Bún ốc phố cổ, chỉ bán đến đầu giờ chiều.||W
+Bún Thang Bà Đức|r|Bún thang|48 Cầu Gỗ|21.032343,105.852839|1|30.000-50.000đ|07:00-23:00|nhanh||Bún thang Hà Nội ngay gần Bờ Hồ.||W
+Bún Ngan Nhàn|r|Bún ngan|Ngõ Trung Yên|21.033418,105.852558|1|30.000-50.000đ|06:30-13:30|nhanh||Quán trong ngõ nhỏ, bán sáng và trưa.||W
+Cháo Gà Bà Mỹ|r|Cháo gà|47 Lý Quốc Sư|21.029260,105.849442|1|20.000-55.000đ|07:00-22:00|nhanh||Cháo gà nóng gần Nhà thờ Lớn.||W
+Bánh Đúc Nóng Lê Ngọc Hân|r|Bánh đúc, miến trộn|8 Lê Ngọc Hân|21.016862,105.855038|1|25.000-30.000đ|08:00-21:00|nhanh,banbe||Bánh đúc nóng chan nước dùng, hợp ngày lạnh.||W
+Mỳ Vằn Thắn Bình Tây|r|Mì vằn thắn|54 Hàng Chiếu|21.037078,105.850863|1|45.000-50.000đ|07:00-13:00,17:00-23:00|nhanh||Mì vằn thắn phố cổ, tối bán tới khuya.||W
+Ốc Chị Lệ|r|Ốc luộc|88 Cửa Bắc|21.041890,105.842492|1|30.000-80.000đ|13:00-23:00|banbe||Ốc luộc và đồ ăn vặt buổi chiều tối.||P
+Bánh Tôm Hồ Tây|r|Bánh tôm|1 Thanh Niên|21.047480,105.837664|2||09:00-21:00|giadinh,banbe|view|Bánh tôm giòn bên hồ Tây và hồ Trúc Bạch.||P
+Bún Đậu Hàng Khay|r|Bún đậu mắm tôm|31 Hàng Khay|21.025600,105.852050|1||07:00-21:00|banbe,nhanh||Bún đậu mắm tôm ngay cạnh hồ Hoàn Kiếm.||W
+Home Hanoi|r|Món Việt|34 Châu Long|21.045462,105.842494|3|||khach,giadinh,hen|hoaico|Món Việt trong biệt thự gần hồ Trúc Bạch.||B
+Press Club|r|Âu|59A Lý Thái Tổ|21.025296,105.856964|4|||hen,khach|yen|Nhà hàng Âu lâu năm gần Nhà hát Lớn.||B
+S&L's Diner|r|Âu Mỹ|22 Bảo Khánh|21.030080,105.850350|2|70.000-250.000đ|09:00-24:00|banbe||Burger và đồ Mỹ gần Bờ Hồ.||W
+Tim Ho Wan|r|Quảng Đông|Lotte Hanoi, 54 Liễu Giai|21.032062,105.812597|3||11:30-22:00|giadinh,khach|view|Dimsum Hồng Kông trong tòa Lotte.||W
+Cafe Giảng|c|Cà phê trứng|39 Nguyễn Hữu Huân|21.033724,105.854480|1|25.000-50.000đ|07:00-22:30|banbe,khach|hoaico|Quán cà phê trứng lâu đời, lối vào nhỏ.||R
+Cafe Đinh|c|Cà phê trứng|13 Đinh Tiên Hoàng|21.032000,105.852300|1|17.000-25.000đ|07:00-22:00|banbe|hoaico,view|Căn gác cũ nhìn ra hồ Hoàn Kiếm.||R
+Cà Phê Phố Cổ|c|Cà phê trứng|11 Hàng Gai|21.032237,105.851078|1|40.000-55.000đ|08:00-23:00|chup,khach|view,hoaico|Đi xuyên cửa hàng vào nhà cổ, tầng trên nhìn ra hồ.||R
+Loading T|c|Cà phê trứng, hoài cổ|8 Chân Cầm|21.030474,105.848524|1|25.000-60.000đ|08:00-18:00|chup,lam|hoaico,yen|Phòng nhỏ trong biệt thự Pháp cũ.||R
+Blackbird Coffee|c|Cà phê đặc sản|5 Chân Cầm|21.030344,105.848509|2|||lam,banbe|hiendai|Tự rang hạt, hợp người thích cà phê đậm vị.||SX
+Là Việt Coffee|c|Cà phê đặc sản|7 Vọng Đức|21.022010,105.853090|2|||lam,banbe|hiendai|Cà phê Đà Lạt, có nhiều cách pha thủ công.||SX
+Refined|c|Cà phê đặc sản|17 Nhà Thờ|21.028822,105.849861|2|||banbe,lam|hiendai|Quầy cà phê đặc sản gần Nhà thờ Lớn.||X
+Aramour Coffee Roasters|c|Cà phê đặc sản|9 ngõ 45 Hàng Bún|21.041792,105.845358|2|||lam|yen|Xưởng rang nhỏ trong ngõ.||X
+C.O.C Legacy|c|Cà phê đặc sản|84 Hàng Bạc|21.034043,105.851802|2|60.000-70.000đ|08:30-19:30|khach,lam|hoaico|Cà phê đặc sản giữa phố cổ.||SX
+Hidden Gem Coffee|c|Cà phê hoài cổ|1 Hàng Mắm|21.033682,105.855062|1|25.000-50.000đ|07:00-22:00|chup,banbe|hoaico|Quán trong ngõ, trang trí bằng đồ tái chế.||S
+Hỏa Xa Cafe|c|Cà phê đường tàu|Ga Long Biên, Trần Nhật Duật|21.039989,105.850195|1|35.000-60.000đ|07:00-23:00|chup,banbe|view|Ngồi ngay ga Long Biên xem tàu qua.||S
+Serein|c|Cà phê sân thượng|16 Tập thể ga Long Biên|21.040013,105.850491|1|35.000-60.000đ|08:00-23:00|chup,hen|view|Sân thượng nhìn thẳng ra cầu Long Biên.||V
+Cộng Cà Phê Nhà Thờ|c|Cà phê cốt dừa|27 Nhà Thờ|21.028856,105.849626|1|29.000-65.000đ|07:30-23:30|banbe,chup|hoaico|Quán ở ngay trước khu Nhà thờ Lớn.||S
+The Note Coffee|c|Cà phê|64 Lương Văn Can|21.031582,105.850924|1|30.000-60.000đ|08:00-22:30|chup,khach||Tường dán kín giấy nhớ của khách.||S
+Cà Phê Duy Trí|c|Cà phê truyền thống|43A Yên Phụ|21.051431,105.838795|1|25.000-40.000đ|06:00-22:00|banbe|hoaico|Quán lâu đời gần hồ Tây, có cà phê sữa chua.||S
+Tranquil Books & Coffee|c|Cà phê sách|5 Nguyễn Quang Bích|21.032444,105.845644|1|40.000-65.000đ|08:00-22:00|lam|yen|Nhiều sách, giữ yên lặng, hợp đọc và làm việc.||Y
+Tổ Chim Xanh|c|Cà phê sách|27 Đặng Dung|21.041925,105.841398|1|30.000-50.000đ|08:00-23:00|lam|yen|Quán sách nhỏ trong ngõ.||Y
+The Wiselands|c|Cà phê yên tĩnh|17 Xóm Hà Hồi|21.021133,105.847658|1|40.000-79.000đ|07:00-23:00|lam|yen|Ngõ Hà Hồi yên, ngồi làm việc được lâu.||Y
+Lermalermer|c|Cà phê yên tĩnh|16 ngõ Yên Thế|21.028669,105.840209|1|40.000-55.000đ|08:00-23:00|lam,chup|yen|Quán nhỏ trong ngõ gần Văn Miếu.||Y
+Hoa 10 Giờ|c|Cà phê yên tĩnh|26 Hàng Vôi|21.030533,105.856225|1|35.000-65.000đ|07:30-22:30|lam,hen|yen,hoaico|Không gian nhẹ nhàng gần Bờ Hồ.||Y
+InFact Coffee|c|Cà phê yên tĩnh|342 Bà Triệu|21.009027,105.848915|1|30.000-60.000đ||lam|hiendai|Được gợi ý cho người cần chỗ yên để làm việc.||Y
+All Day Coffee|c|Cà phê và bữa sáng|37 Quang Trung|21.020707,105.848312|1|40.000-70.000đ|07:00-23:00|lam,banbe|hiendai|Mở từ sáng tới khuya, tiện hẹn gặp.||Y
+Xofa Café & Bistro|c|Cà phê và bữa sáng|14 Tống Duy Tân|21.029360,105.843587|1|35.000-50.000đ||lam,banbe,khach||Theo bài giới thiệu thì quán mở cả ngày, có đồ ăn.||V
+Lò Xo Coffee|c|Cà phê và bánh|10 Dã Tượng|21.023549,105.846533|1|20.000-60.000đ|08:00-23:00|lam|yen|Quán nhỏ hợp ngồi làm việc.||L
+Ashtray Bespoke|c|Cà phê|18 ngõ 170 Hoàng Ngân|21.010448,105.805937|1|35.000-85.000đ|07:00-01:00|lam,banbe|hiendai|Mở tới 1 giờ sáng, hợp chạy việc khuya.||L
+Nhã Nam Books n' Coffee|c|Cà phê sách|3 Nguyễn Quý Đức|20.990715,105.800571|1|35.000-55.000đ|07:30-23:00|lam|yen|Hiệu sách kiêm cà phê, chỗ ngồi yên.||L
+La Paix Coffee|c|Cà phê yên tĩnh|364 Khâm Thiên|21.019357,105.831766|1|Khoảng 55.000đ|08:00-23:00|lam|yen|Được gợi ý để ngồi làm việc tập trung.||K
+Hanoi Roastery|c|Cà phê ven hồ|179 Trích Sài|21.052421,105.812550|1|20.000-50.000đ|07:30-23:00|banbe,chup|view|Ngồi nhìn hồ Tây, đẹp nhất lúc chiều.||V
+Bancông|c|Cà phê nhà hàng|2 Đinh Liệt|21.033729,105.851994|2|40.000-100.000đ|08:00-23:00|banbe,khach|view,hoaico|Ban công nhìn xuống phố cổ, có cả đồ ăn.||V
