@@ -1,0 +1,59 @@
+@https://wanderlog.com/list/geoCategory/738/best-coffee-shops-and-best-cafes-in-ho-chi-minh-city
+g-the-workshop|4.4|4150|Khách thích cà phê đặc sản và không gian rộng kiểu công nghiệp. Lối vào hơi khó tìm, giá cao.
+g-bosgaurus-saigon-pearl|4.5|1397|Cà phê ngon, nhân viên thân thiện. Vài người chê đắt, đồ ăn và chỗ ngồi không đều.
+g-l-usine-le-thanh-ton|4.6|3424|Được khen món brunch kiểu Âu và phục vụ thân thiện. Giá cao, đôi lúc ra món chậm.
+g-maison-marou|4.6|3492|Đồ uống và bánh chocolate đậm vị, chỗ ngồi ấm cúng. Vài người thấy đắt.
+g-co-ba-dong-khoi|4.3|1701|Không gian trên cao thoải mái, đồ ăn uống giá dễ chịu.
+g-bosgaurus-opera-house|4.7|1072|Cà phê đậm, nhân viên dễ mến, thiết kế hiện đại. Đôi khi phục vụ chậm.
+g-the-vintage-emporium-da-kao|4.4|1444|Bữa sáng kiểu Âu no bụng, không gian hoài cổ. Vài người thấy giá cao.
+@https://wanderlog.com/place/details/2357874/the-running-bean-hồ-tùng-mậu-coffee-and-brunch
+g-the-running-bean|4.7|6019|Khách khen không gian rộng, mát, nhân viên thân thiện, cà phê trứng và tiramisu. Lúc đông khá ồn, vài món bị chê đắt hoặc khô.
+@https://wanderlog.com/list/geoCategory/1533040/best-spots-for-pho-in-ho-chi-minh-city
+g-pho-le|4.2|6098|Phở kiểu Nam được nhiều người chuộng, đông từ sáng đến khuya.
+g-pho-hung|4.3|4333|Phở kiểu Nam, phục vụ tốt, giá hợp lý.
+g-pho-minh|4.4|827|Quán lâu năm nép trong hẻm, hợp ăn sáng.
+g-pho-mien-ga-ky-dong|4.2|5954|Quán rộng, tô đầy đặn, bán miến gà và phở gà từ lâu.
+g-pho-bo-phu-gia|4.2|359|Đông nhưng ra món nhanh. Nước dùng khá béo.
+g-pho-phuong|4.2|1131|Tô đầy đặn. Vài người thấy giá cao.
+g-anan-saigon|4.1|2368|Món đường phố làm theo kiểu cao cấp.
+g-cuc-gach-quan|4.3|4254|Món Việt kiểu nhà nấu trong căn biệt thự cũ.
+g-vietnam-house|4.3|1520|Món Việt quen thuộc được làm theo hướng sang trọng.
+g-bep-me-in|4.5|11932|Đồ ăn và phục vụ đều được khen. Vài người thấy hơi đắt, đông nên cần đặt bàn trước.
+g-co-lieng|4.1|883|Bò lá lốt mềm, là món được gọi nhiều. Có người thấy chưa đúng như kỳ vọng.
+@https://wanderlog.com/list/geoCategory/74003/where-to-eat-best-restaurants-in-da-nang
+g-dn-thia-go|4.7|7693|Món Việt đúng vị được khen nhiều. Đôi khi phục vụ chậm, bánh xèo hơi ít nhân.
+g-dn-banh-xeo-ba-duong|4.3|10930|Bánh giòn và nước chấm được yêu thích. Quán đông, khá lộn xộn.
+g-dn-madame-lan|4.3|14208|Chỗ ngồi ven sông, nhân viên chu đáo. Có người gặp món nguội, phục vụ không đều.
+g-dn-olivia-s-prime|4.6|1921|Bít tết và phục vụ được khen. Món phụ nhỏ, giá cao.
+g-dn-bep-hen|4.4|1083|Cơm nhà trong không gian xưa. Vài món không đều tay hoặc hơi nhiều dầu.
+g-dn-si-dining|4.8|817|Các món Ý pha Việt sáng tạo, phục vụ tốt. Vài món vị chưa đều.
+@https://wanderlog.com/list/geoCategory/16884/best-coffee-shops-and-best-cafes-in-da-nang
+g-dn-wonderlust|4.5|1578|Không gian nhiều tầng đẹp, đồ uống ngon, nhân viên thân thiện. Ít ổ cắm, bánh bình thường.
+g-dn-nam-house|4.7|1946|Không gian xưa, cà phê trứng và cà phê đậu phộng được thích. Chỉ nhận tiền mặt, không có điều hòa.
+g-dn-nia-coffee|4.3|2551|Khách thích hồ cá koi và khu vườn. Cà phê ở mức bình thường, ghế thấp.
+g-dn-cong-ca-phe-bach-dang|4.1|10260|Cà phê cốt dừa và chỗ ngồi nhìn sông được thích. Giờ cao điểm đông và chậm.
+@https://wanderlog.com/list/geoCategory/359/best-coffee-shops-and-best-cafes-in-hanoi
+g-hn-cafe-giang|4.4|17724|Cà phê trứng và nhân viên được khen. Quán đông và ồn.
+g-hn-cafe-dinh|4.6|4958|Cà phê trứng ngon, nhìn ra hồ. Chỗ ngồi chật và ồn.
+g-hn-loading-t|4.7|1859|Không gian xưa, đồ uống sáng tạo. Vài người thấy cà phê nhạt, bánh chưa giòn.
+g-hn-the-note-coffee|4.3|7122|Tường dán đầy giấy nhớ là điểm vui nhất. Đồ ăn bình thường, tầng trên hơi tối.
+g-hn-blackbird-coffee|4.7|1232|Cà phê đặc sản và đồ uống cốt dừa được khen. Quán nhỏ, phải leo cầu thang.
+g-hn-ca-phe-pho-co|4.3|3243|Tầng trên cùng nhìn hồ rất thích. Khá ồn, pha đồ uống chậm.
+g-hn-hidden-gem-coffee|4.8|4846|Trang trí bằng đồ tái chế, nhân viên thân thiện. Lối vào khó tìm.
+g-hn-xofa-cafe-bistro|4.6|7686|Mở suốt ngày đêm, sân ngồi thoải mái. Khẩu phần nhỏ, vài món kết hợp hơi lạ.
+@https://wanderlog.com/list/geoCategory/354/where-to-eat-best-restaurants-in-hanoi
+g-hn-la-badiane|4.5|2112|Nhân viên chu đáo, không gian riêng. Vài người thấy món bình thường so với giá, tráng miệng quá ngọt.
+g-hn-tam-vi|4.0|4306|Cơm nhà kiểu Bắc và không gian được thích. Có người thấy phục vụ vội.
+g-hn-pho-gia-truyen-bat-dan|4.3|5698|Nước dùng đậm, giá mềm, ra món nhanh. Phải xếp hàng, nhân viên ít niềm nở.
+g-hn-bun-cha-ta|4.4|5333|Thịt nướng nhiều, nem ngon. Vài người thấy nước chấm ngọt, chỗ ngồi chưa sạch.
+g-hn-luk-lak|4.3|1807|Không gian nghệ thuật, món nấu kỹ. Giá cao, vài món chưa ấn tượng.
+g-hn-bun-cha-huong-lien|4.1|12436|Bún chả nổi tiếng, thịt nướng ngon, giá mềm. Đông khách du lịch, có người thấy bình thường.
+g-hn-press-club|4.4|1046|Món chính đậm vị, nhân viên thân thiện. Một khách gần đây thấy chất lượng giảm.
+@https://wanderlog.com/list/geoCategory/74039/where-to-eat-best-restaurants-in-nha-trang
+g-nt-lac-canh|3.7|4280|Bò nướng than tại bàn được thích. Khói nhiều, thông gió kém, chưa sạch.
+g-nt-nha-trang-xua|4.6|4483|Khách thích hồ sen, tiết mục văn nghệ và giá hợp lý. Đồ ăn bị chê bình thường.
+g-nt-sailing-club|4.2|11089|Sát biển, sôi động, cocktail ngon. Đồ uống đắt, đông và phục vụ chậm.
+g-nt-champa-garden|4.4|466|Không gian ven sông hợp gia đình. Giá cao hơn mặt bằng, vài món chưa tốt.
+g-nt-oc-xuan-anh|3.9|273|Hải sản tươi, đúng chất địa phương. Có người chê giá cao và vệ sinh.
+g-nt-alpaca-homestyle-cafe|4.8|6982|Không gian ấm cúng, cà phê và brunch ngon. Vài món hơi nhạt.
+g-nt-costa-seafood|4.1|1308|Hải sản tươi, nhìn ra biển. Giá cao, phục vụ không đều.

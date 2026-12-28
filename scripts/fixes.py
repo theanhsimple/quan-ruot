@@ -1,3 +1,4 @@
+import re
 # Bổ sung sau khi rà lại từng quán (28/12/2026). id: (giờ, nguồn, thêm)
 MH='https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/'
 MN='https://guide.michelin.com/kr/ko/ha-noi/ha-noi_2974158/restaurant/'
@@ -75,3 +76,15 @@ def apply(A):
 EXTRA=[
 dict(id='g-the-running-bean',name='The Running Bean',kind='c',cuisine='Cafe và brunch',addr='115 Hồ Tùng Mậu',ward='Sài Gòn',area='Quận 1',lat=10.772886,lng=106.703302,price=2,priceText='',hours='07:30-22:00',use=['banbe','khach'],style=['hiendai'],note='Cà phê và brunch ở trung tâm. Có thêm chi nhánh ở Mạc Thị Bưởi.',award='',src=[['Funliday','https://www.funliday.com/pois/27772937'],['Toplist','https://toplist.vn/top-list/quan-ca-phe-co-menu-brunch-sang-chanh-tai-sai-gon-40656.htm']],city='hcm',img=[164,127,167]),
 dict(id='g-hn-the-running-bean',city='hn',name='The Running Bean',kind='c',cuisine='Cafe và brunch',addr='13 Ngô Thì Nhậm',ward='',area='',lat=21.017641,lng=105.853053,price=2,priceText='',hours='08:00-22:00',use=['banbe','khach'],style=['hoaico'],note='Brunch và cà phê trong nhà kiểu biệt thự Pháp.',award='',src=[['Trvlogue','https://www.trvlogue.com/en/hanoi-the-running-bean-brunch']],img=[164,127,167])]
+# Google ghi đã đóng cửa hẳn (xem qua Wanderlog, bản lưu 11-12/2026)
+CLOSED={'g-okkio-caffe-le-loi','g-dn-ikigai-garden-cafe','g-nt-lanterns'}
+def feedback(A):
+    B={x['id']:x for x in A};u=''
+    for l in open('/root/work/feedback.txt',encoding='utf8'):
+        l=l.strip()
+        if l.startswith('@'): u=l[1:]
+        elif l:
+            i,r,n,t=l.split('|')
+            if i in B: a=re.split(r'(?<=\.) ',t,maxsplit=1);B[i]['fb']=[float(r),int(n),a[0],a[1] if len(a)>1 else '',u]
+    if 'g-nt-costa-seafood' in B: B['g-nt-costa-seafood']['note']+=' Google đang ghi tạm đóng cửa, nên gọi trước.'
+    A[:]=[x for x in A if x['id'] not in CLOSED]

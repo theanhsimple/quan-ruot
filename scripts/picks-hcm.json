@@ -1,0 +1,3609 @@
+[
+{
+"id": "g-the-workshop",
+"name": "The Workshop",
+"kind": "c",
+"cuisine": "Specialty",
+"addr": "Lầu 2, 27 Ngô Đức Kế",
+"ward": "Sài Gòn",
+"area": "Quận 1",
+"lat": 10.773496,
+"lng": 106.705582,
+"price": 2,
+"priceText": "50.000-120.000đ",
+"hours": "08:00-20:30",
+"use": [
+"lam",
+"banbe",
+"chup"
+],
+"style": [
+"hiendai"
+],
+"note": "Trần cao, cửa sổ lớn, bàn dài. Không phải quán giữ im lặng.",
+"award": "",
+"src": [
+[
+"VietnamTour",
+"https://vietnamtour.in/coffee-shops-in-ho-chi-minh-city/"
+],
+[
+"MyPL",
+"https://hochiminh-vi.mypl.net/article/saigon-food-guide-vi/111527"
+],
+[
+"Thông Tin Địa Điểm",
+"https://thongtindiadiem.com/top-10-quan-ca-phe-dep-nhat-tp-hcm-de-song-ao-cuoi-tuan/"
+]
+],
+"city": "hcm",
+"img": [
+126,
+149,
+167
+]
+},
+{
+"id": "g-pho-minh",
+"name": "Phở Minh",
+"kind": "r",
+"cuisine": "Phở",
+"addr": "63/6 Pasteur",
+"ward": "Sài Gòn",
+"area": "Quận 1",
+"lat": 10.774854,
+"lng": 106.700369,
+"price": 1,
+"priceText": "",
+"hours": "06:30-10:30",
+"use": [
+"nhanh"
+],
+"style": [],
+"note": "Quán phở nhỏ trong hẻm trung tâm.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-minh"
+]
+],
+"city": "hcm",
+"img": [
+1,
+2,
+3
+]
+},
+{
+"id": "g-okkio-caffe-le-loi",
+"name": "Okkio Caffe Lê Lợi",
+"kind": "c",
+"cuisine": "Specialty",
+"addr": "120-122 Lê Lợi",
+"ward": "Bến Thành",
+"area": "Quận 1",
+"lat": 10.77251,
+"lng": 106.698962,
+"price": 2,
+"priceText": "45.000-95.000đ",
+"hours": "07:30-20:00",
+"use": [
+"lam",
+"banbe"
+],
+"style": [
+"yen",
+"hiendai"
+],
+"note": "Phòng trên lầu, gần chợ Bến Thành.",
+"award": "",
+"src": [
+[
+"VietnamTour",
+"https://vietnamtour.in/coffee-shops-in-ho-chi-minh-city/"
+],
+[
+"MyPL",
+"https://hochiminh-vi.mypl.net/article/saigon-food-guide-vi/111527"
+]
+],
+"city": "hcm",
+"img": [
+127,
+152,
+168
+]
+},
+{
+"id": "g-pho-phuong",
+"name": "Phở Phượng",
+"kind": "r",
+"cuisine": "Phở",
+"addr": "25 Hoàng Sa",
+"ward": "Sài Gòn",
+"area": "Quận 1",
+"lat": 10.791927,
+"lng": 106.70451,
+"price": 1,
+"priceText": "",
+"hours": "T2 05:30-14:00,T3-CN 05:30-20:30",
+"use": [
+"nhanh"
+],
+"style": [],
+"note": "Phở bình dân bên bờ kênh.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-phuong"
+]
+],
+"city": "hcm",
+"img": [
+2,
+3,
+4
+]
+},
+{
+"id": "g-lacaph",
+"name": "Lacàph",
+"kind": "c",
+"cuisine": "Phin và hạt rang",
+"addr": "220 Nguyễn Công Trứ",
+"ward": "Bến Thành",
+"area": "Quận 1",
+"lat": 10.767955,
+"lng": 106.700461,
+"price": 2,
+"priceText": "",
+"hours": "07:30-19:30",
+"use": [
+"banbe"
+],
+"style": [
+"hiendai"
+],
+"note": "Hạt trồng ở Việt Nam, hợp để mua cà phê mang về.",
+"award": "",
+"src": [
+[
+"VietnamTour",
+"https://vietnamtour.in/coffee-shops-in-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+148,
+127,
+167
+]
+},
+{
+"id": "g-tiem-com-tho-chuyen-ky",
+"name": "Tiệm Cơm Thố Chuyên Ký",
+"kind": "r",
+"cuisine": "Quảng Đông",
+"addr": "67 Tôn Thất Đạm",
+"ward": "Sài Gòn",
+"area": "Quận 1",
+"lat": 10.771414,
+"lng": 106.703116,
+"price": 1,
+"priceText": "",
+"hours": "10:00-14:00,17:00-21:00",
+"use": [
+"nhanh",
+"giadinh"
+],
+"style": [],
+"note": "Cơm thố và canh gà ác tiềm thuốc bắc.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Saigon Go Where",
+"https://saigongowhere.com/en/what-to-eat-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+123,
+124,
+125
+]
+},
+{
+"id": "g-the-vintage-emporium-da-kao",
+"name": "The Vintage Emporium Đa Kao",
+"kind": "c",
+"cuisine": "Cafe và brunch",
+"addr": "95B Nguyễn Văn Thủ",
+"ward": "Tân Định",
+"area": "Quận 1",
+"lat": 10.790123,
+"lng": 106.699244,
+"price": 2,
+"priceText": "",
+"hours": "CN 07:00-21:00,T2 07:00-18:00,T3-T6 07:00-21:00,T7 07:00-18:00",
+"use": [
+"hen",
+"banbe"
+],
+"style": [
+"hoaico"
+],
+"note": "Thực đơn brunch dài, trang trí kiểu cổ điển.",
+"award": "",
+"src": [
+[
+"VietnamTour",
+"https://vietnamtour.in/coffee-shops-in-ho-chi-minh-city/"
+],
+[
+"Wanderlog",
+"https://wanderlog.com/place/details/410079/the-vintage-emporium-a-kao"
+]
+],
+"city": "hcm",
+"img": [
+164,
+127,
+167
+]
+},
+{
+"id": "g-bep-me-in",
+"name": "Bếp Mẹ Ỉn",
+"kind": "r",
+"cuisine": "Món Việt",
+"addr": "136/9 Lê Thánh Tôn",
+"ward": "Bến Thành",
+"area": "Quận 1",
+"lat": 10.773828,
+"lng": 106.698082,
+"price": 1,
+"priceText": "",
+"hours": "10:30-22:30",
+"use": [
+"banbe",
+"giadinh"
+],
+"style": [],
+"note": "Bánh xèo và cơm chiên trong trái dừa, nằm trong hẻm.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-vietnamese-restaurants/"
+],
+[
+"Saigon Go Where",
+"https://saigongowhere.com/en/what-to-eat-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+88,
+89,
+90
+]
+},
+{
+"id": "g-maison-marou",
+"name": "Maison Marou",
+"kind": "c",
+"cuisine": "Chocolate",
+"addr": "167-169 Calmette",
+"ward": "Bến Thành",
+"area": "Quận 1",
+"lat": 10.769579,
+"lng": 106.697842,
+"price": 2,
+"priceText": "50.000-200.000đ",
+"hours": "09:00-22:00",
+"use": [
+"hen",
+"giadinh"
+],
+"style": [
+"hiendai"
+],
+"note": "Đồ uống chocolate Việt và bánh ngọt.",
+"award": "",
+"src": [
+[
+"VietnamTour",
+"https://vietnamtour.in/coffee-shops-in-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+159,
+127,
+167
+]
+},
+{
+"id": "g-la-lola",
+"name": "La Lola",
+"kind": "r",
+"cuisine": "Địa Trung Hải",
+"addr": "82 Lý Tự Trọng",
+"ward": "Bến Thành",
+"area": "Quận 1",
+"lat": 10.774453,
+"lng": 106.697628,
+"price": 2,
+"priceText": "",
+"hours": "10:30-23:00",
+"use": [
+"hen",
+"banbe"
+],
+"style": [],
+"note": "Món Địa Trung Hải ở mức giá vừa phải.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Foodle",
+"https://foodle.pro/restaurants/ho-chi-minh-city/la-lola-saigon"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/la-lola"
+]
+],
+"city": "hcm",
+"img": [
+108,
+109,
+110
+]
+},
+{
+"id": "g-bosgaurus-saigon-pearl",
+"name": "Bosgaurus Saigon Pearl",
+"kind": "c",
+"cuisine": "Specialty",
+"addr": "Biệt thự 1D5, 92 Nguyễn Hữu Cảnh",
+"ward": "Thạnh Mỹ Tây",
+"area": "Bình Thạnh",
+"lat": 10.788948,
+"lng": 106.720636,
+"price": 2,
+"priceText": "50.000-100.000đ",
+"hours": "07:00-21:00",
+"use": [
+"lam",
+"khach"
+],
+"style": [
+"view",
+"hiendai"
+],
+"note": "Nhà rang trong biệt thự ven sông.",
+"award": "",
+"src": [
+[
+"VietnamTour",
+"https://vietnamtour.in/coffee-shops-in-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+128,
+155,
+169
+]
+},
+{
+"id": "g-sol-kitchen-bar",
+"name": "Sol Kitchen & Bar",
+"kind": "r",
+"cuisine": "Mỹ Latin",
+"addr": "Lầu 1, 110-112 Lý Tự Trọng",
+"ward": "Bến Thành",
+"area": "Quận 1",
+"lat": 10.774147,
+"lng": 106.697269,
+"price": 2,
+"priceText": "Ceviche Roja 270.000đ",
+"hours": "11:00-14:00,17:00-23:00",
+"use": [
+"banbe",
+"hen"
+],
+"style": [],
+"note": "Món Mỹ Latin, có ceviche và quầy bar.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-michelin-restaurants/"
+]
+],
+"city": "hcm",
+"img": [
+109,
+110,
+111
+]
+},
+{
+"id": "g-bosgaurus-opera-house",
+"name": "Bosgaurus Opera House",
+"kind": "c",
+"cuisine": "Specialty",
+"addr": "12 Nguyễn Siêu",
+"ward": "Sài Gòn",
+"area": "Quận 1",
+"lat": 10.779481,
+"lng": 106.705907,
+"price": 2,
+"priceText": "",
+"hours": "07:00-21:00",
+"use": [
+"banbe",
+"khach"
+],
+"style": [
+"hiendai"
+],
+"note": "Gần Nhà hát Thành phố, có lúc khá đông.",
+"award": "",
+"src": [
+[
+"MyPL",
+"https://hochiminh-vi.mypl.net/article/saigon-food-guide-vi/111527"
+]
+],
+"city": "hcm",
+"img": [
+129,
+148,
+170
+]
+},
+{
+"id": "g-banh-cuon-tay-ho-127",
+"name": "Bánh Cuốn Tây Hồ 127",
+"kind": "r",
+"cuisine": "Bánh cuốn",
+"addr": "127 Đinh Tiên Hoàng",
+"ward": "Tân Định",
+"area": "Quận 1",
+"lat": 10.790707,
+"lng": 106.696954,
+"price": 1,
+"priceText": "",
+"hours": "05:30-21:30",
+"use": [
+"nhanh",
+"giadinh"
+],
+"style": [],
+"note": "Bánh cuốn bán từ sáng sớm, có cả phần chay.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Saigon Go Where",
+"https://saigongowhere.com/en/what-to-eat-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+60,
+61
+]
+},
+{
+"id": "g-little-hanoi-egg-coffee",
+"name": "Little Hanoi Egg Coffee",
+"kind": "c",
+"cuisine": "Cà phê trứng",
+"addr": "119/5 Yersin",
+"ward": "Bến Thành",
+"area": "Quận 1",
+"lat": 10.769494,
+"lng": 106.696122,
+"price": 1,
+"priceText": "25.000-65.000đ",
+"hours": "07:00-21:30",
+"use": [
+"banbe"
+],
+"style": [
+"hoaico"
+],
+"note": "Quán nhỏ chuyên cà phê trứng kiểu Hà Nội.",
+"award": "",
+"src": [
+[
+"VietnamTour",
+"https://vietnamtour.in/coffee-shops-in-ho-chi-minh-city/"
+],
+[
+"Wanderlog",
+"https://wanderlog.com/place/details/1082374/little-hanoi-egg-coffee-yersin"
+]
+],
+"city": "hcm",
+"img": [
+158,
+127,
+167
+]
+},
+{
+"id": "g-banh-xeo-46a",
+"name": "Bánh Xèo 46A",
+"kind": "r",
+"cuisine": "Bánh xèo",
+"addr": "46A Đinh Công Tráng",
+"ward": "Tân Định",
+"area": "Quận 1",
+"lat": 10.789554,
+"lng": 106.691364,
+"price": 1,
+"priceText": "",
+"hours": "10:00-13:50,16:00-20:50",
+"use": [
+"banbe",
+"giadinh"
+],
+"style": [],
+"note": "Bánh xèo miền Nam cỡ lớn. Chỉ nhận tiền mặt.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Saigon Go Where",
+"https://saigongowhere.com/en/what-to-eat-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+22,
+23
+]
+},
+{
+"id": "g-ca-phe-do-phu",
+"name": "Cà phê Đỗ Phủ",
+"kind": "c",
+"cuisine": "Cà phê truyền thống",
+"addr": "113A Đặng Dung",
+"ward": "Tân Định",
+"area": "Quận 1",
+"lat": 10.792297,
+"lng": 106.688416,
+"price": 1,
+"priceText": "Khoảng 50.000đ",
+"hours": "07:00-22:00",
+"use": [
+"banbe",
+"giadinh"
+],
+"style": [
+"hoaico"
+],
+"note": "Quán gắn với lịch sử biệt động Sài Gòn, có cơm tấm.",
+"award": "",
+"src": [
+[
+"VietnamTour",
+"https://vietnamtour.in/coffee-shops-in-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+149,
+130,
+168
+]
+},
+{
+"id": "g-cuc-gach-quan",
+"name": "Cục Gạch Quán",
+"kind": "r",
+"cuisine": "Món Việt",
+"addr": "10 Đặng Tất",
+"ward": "Tân Định",
+"area": "Quận 1",
+"lat": 10.792969,
+"lng": 106.688884,
+"price": 2,
+"priceText": "Món chính khoảng 150.000-390.000đ (giá 2024)",
+"hours": "09:00-23:30",
+"use": [
+"giadinh",
+"khach",
+"hen"
+],
+"style": [],
+"note": "Cơm nhà kiểu Việt xưa, có đậu hũ trứng và thịt kho.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-vietnamese-restaurants/"
+],
+[
+"Saigon Go Where",
+"https://saigongowhere.com/en/what-to-eat-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+89,
+90,
+91
+]
+},
+{
+"id": "g-l-usine-le-thanh-ton",
+"name": "L'Usine Lê Thánh Tôn",
+"kind": "c",
+"cuisine": "Cafe và brunch",
+"addr": "19 Lê Thánh Tôn",
+"ward": "Sài Gòn",
+"area": "Quận 1",
+"lat": 10.779661,
+"lng": 106.704039,
+"price": 3,
+"priceText": "Bữa sáng kèm nước khoảng 300.000đ",
+"hours": "07:30-18:00",
+"use": [
+"khach",
+"banbe"
+],
+"style": [
+"hiendai"
+],
+"note": "Không gian sáng, hợp hẹn ăn sáng.",
+"award": "",
+"src": [
+[
+"VietnamTour",
+"https://vietnamtour.in/coffee-shops-in-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+165,
+130,
+168
+]
+},
+{
+"id": "g-chay-garden",
+"name": "Chay Garden",
+"kind": "r",
+"cuisine": "Món chay",
+"addr": "52 Võ Văn Tần",
+"ward": "Xuân Hòa",
+"area": "Quận 3",
+"lat": 10.778244,
+"lng": 106.69064,
+"price": 1,
+"priceText": "",
+"hours": "10:30-21:00",
+"use": [
+"giadinh",
+"banbe"
+],
+"style": [],
+"note": "Thực đơn hoàn toàn chay.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Saigon Go Where",
+"https://saigongowhere.com/en/what-to-eat-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+97,
+98,
+99
+]
+},
+{
+"id": "g-co-ba-dong-khoi",
+"name": "Cô Ba Đồng Khởi",
+"kind": "c",
+"cuisine": "Cà phê truyền thống",
+"addr": "2-4-6 Đồng Khởi",
+"ward": "Sài Gòn",
+"area": "Quận 1",
+"lat": 10.77353,
+"lng": 106.705928,
+"price": 2,
+"priceText": "75.000-110.000đ",
+"hours": "07:30-23:00",
+"use": [
+"hen",
+"chup"
+],
+"style": [
+"hoaico",
+"view"
+],
+"note": "Ban công dài nhìn về Bitexco.",
+"award": "",
+"src": [
+[
+"VietnamTour",
+"https://vietnamtour.in/coffee-shops-in-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+150,
+133,
+169
+]
+},
+{
+"id": "g-nha-tu",
+"name": "Nhà Tú",
+"kind": "r",
+"cuisine": "Món Việt",
+"addr": "129/4 Võ Văn Tần",
+"ward": "Xuân Hòa",
+"area": "Quận 3",
+"lat": 10.775285,
+"lng": 106.689392,
+"price": 1,
+"priceText": "200.000-300.000đ/người",
+"hours": "11:00-23:00",
+"use": [
+"giadinh",
+"banbe"
+],
+"style": [],
+"note": "Lẩu hàu, ốc nhồi thịt. Nên đặt bàn trước.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-vietnamese-restaurants/"
+],
+[
+"Saigon Go Where",
+"https://saigongowhere.com/en/what-to-eat-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+90,
+91,
+92
+]
+},
+{
+"id": "g-cheo-leo",
+"name": "Cheo Leo",
+"kind": "c",
+"cuisine": "Cà phê vợt",
+"addr": "109/36 Nguyễn Thiện Thuật",
+"ward": "Bàn Cờ",
+"area": "Quận 3",
+"lat": 10.766997,
+"lng": 106.679853,
+"price": 1,
+"priceText": "",
+"hours": "06:00-18:00",
+"use": [
+"banbe"
+],
+"style": [
+"hoaico"
+],
+"note": "Cà phê vợt lâu đời, mở từ năm 1938.",
+"award": "",
+"src": [
+[
+"VietnamTour",
+"https://vietnamtour.in/coffee-shops-in-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+151,
+136,
+170
+]
+},
+{
+"id": "g-pho-huong-binh",
+"name": "Phở Hương Bình",
+"kind": "r",
+"cuisine": "Phở",
+"addr": "148 Võ Thị Sáu",
+"ward": "Xuân Hòa",
+"area": "Quận 3",
+"lat": 10.787076,
+"lng": 106.691065,
+"price": 1,
+"priceText": "",
+"hours": "06:30-21:00",
+"use": [
+"nhanh"
+],
+"style": [],
+"note": "Có cả phở bò và phở gà.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-huong-binh"
+]
+],
+"city": "hcm",
+"img": [
+3,
+4,
+5
+]
+},
+{
+"id": "g-blank-lounge",
+"name": "Blank Lounge",
+"kind": "c",
+"cuisine": "Cafe và cocktail",
+"addr": "Tầng 75-76, Landmark 81",
+"ward": "Thạnh Mỹ Tây",
+"area": "Bình Thạnh",
+"lat": 10.794868,
+"lng": 106.722061,
+"price": 3,
+"priceText": "80.000-200.000đ",
+"hours": "09:30-24:00",
+"use": [
+"hen",
+"chup",
+"khach"
+],
+"style": [
+"view"
+],
+"note": "Nhìn toàn cảnh thành phố, đẹp lúc hoàng hôn.",
+"award": "",
+"src": [
+[
+"VietnamTour",
+"https://vietnamtour.in/coffee-shops-in-ho-chi-minh-city/"
+],
+[
+"Thông Tin Địa Điểm",
+"https://thongtindiadiem.com/top-10-quan-ca-phe-dep-nhat-tp-hcm-de-song-ao-cuoi-tuan/"
+]
+],
+"city": "hcm",
+"img": [
+167,
+127
+]
+},
+{
+"id": "g-pho-mien-ga-ky-dong",
+"name": "Phở Miến Gà Kỳ Đồng",
+"kind": "r",
+"cuisine": "Phở và miến gà",
+"addr": "14/5 Bis Kỳ Đồng",
+"ward": "Nhiêu Lộc",
+"area": "Quận 3",
+"lat": 10.783927,
+"lng": 106.681981,
+"price": 1,
+"priceText": "",
+"hours": "05:30-22:30",
+"use": [
+"nhanh"
+],
+"style": [],
+"note": "Phở gà, miến gà bình dân.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-mien-ga-ky-%C4%91ong"
+]
+],
+"city": "hcm",
+"img": [
+4,
+5,
+6
+]
+},
+{
+"id": "g-s-mores-saigon",
+"name": "S'mores Saigon",
+"kind": "c",
+"cuisine": "Cafe",
+"addr": "25A Nguyễn Bỉnh Khiêm",
+"ward": "Sài Gòn",
+"area": "Quận 1",
+"lat": 10.788244,
+"lng": 106.703742,
+"price": 2,
+"priceText": "",
+"hours": "",
+"use": [
+"chup",
+"banbe"
+],
+"style": [
+"hiendai",
+"cay"
+],
+"note": "Tường gạch thô, gạch kính và cây xanh.",
+"award": "",
+"src": [
+[
+"Thông Tin Địa Điểm",
+"https://thongtindiadiem.com/top-10-quan-ca-phe-dep-nhat-tp-hcm-de-song-ao-cuoi-tuan/"
+]
+],
+"city": "hcm",
+"img": [
+130,
+151,
+171
+]
+},
+{
+"id": "g-hu-tieu-hong-phat",
+"name": "Hủ Tiếu Hồng Phát",
+"kind": "r",
+"cuisine": "Hủ tiếu",
+"addr": "389-391 Võ Văn Tần",
+"ward": "Bàn Cờ",
+"area": "Quận 3",
+"lat": 10.770561,
+"lng": 106.684773,
+"price": 1,
+"priceText": "",
+"hours": "06:30-22:30",
+"use": [
+"nhanh",
+"giadinh"
+],
+"style": [],
+"note": "Hủ tiếu Nam Vang và chả giò tôm cua.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Saigon Go Where",
+"https://saigongowhere.com/en/what-to-eat-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+34,
+35,
+36
+]
+},
+{
+"id": "g-dabao-concept-co-do",
+"name": "Dabao Concept Cố Đô",
+"kind": "c",
+"cuisine": "Cafe",
+"addr": "18A Tú Xương",
+"ward": "Xuân Hòa",
+"area": "Quận 3",
+"lat": 10.781511,
+"lng": 106.686895,
+"price": 2,
+"priceText": "40.000-105.000đ",
+"hours": "",
+"use": [
+"chup",
+"hen"
+],
+"style": [
+"hoaico",
+"yen"
+],
+"note": "Nhà tường vàng, gỗ chạm, nằm trong hẻm.",
+"award": "",
+"src": [
+[
+"Thông Tin Địa Điểm",
+"https://thongtindiadiem.com/top-10-quan-ca-phe-dep-nhat-tp-hcm-de-song-ao-cuoi-tuan/"
+],
+[
+"MIA.vn",
+"https://mia.vn/cam-nang-du-lich/da-bao-concept-co-gi-19884"
+]
+],
+"city": "hcm",
+"img": [
+131,
+154,
+172
+]
+},
+{
+"id": "g-hum-garden",
+"name": "Hum Garden",
+"kind": "r",
+"cuisine": "Món chay",
+"addr": "32 Đường số 10, Thảo Điền",
+"ward": "An Khánh",
+"area": "Quận 2",
+"lat": 10.804155,
+"lng": 106.744052,
+"price": 2,
+"priceText": "",
+"hours": "10:00-22:00",
+"use": [
+"hen",
+"giadinh",
+"khach"
+],
+"style": [
+"cay"
+],
+"note": "Nhà hàng chay sân vườn, có lẩu nấm.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-michelin-restaurants/"
+],
+[
+"Saigon Go Where",
+"https://saigongowhere.com/en/what-to-eat-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+98,
+99,
+100
+]
+},
+{
+"id": "g-bonjour-cafe-the-art",
+"name": "Bonjour Cafe The Art",
+"kind": "c",
+"cuisine": "Cafe",
+"addr": "42 Thảo Điền",
+"ward": "An Khánh",
+"area": "Quận 2",
+"lat": 10.808332,
+"lng": 106.73325,
+"price": 2,
+"priceText": "30.000-50.000đ",
+"hours": "T2-T6 07:00-22:00,T7-CN 07:00-22:30",
+"use": [
+"chup",
+"hen"
+],
+"style": [
+"hiendai"
+],
+"note": "Kiểu tiệm hoa Paris, tông đỏ, nhiều hoa.",
+"award": "",
+"src": [
+[
+"Thông Tin Địa Điểm",
+"https://thongtindiadiem.com/top-10-quan-ca-phe-dep-nhat-tp-hcm-de-song-ao-cuoi-tuan/"
+],
+[
+"Wanderlog",
+"https://wanderlog.com/place/details/4118325/bonjour-cafe-the-art"
+],
+[
+"MIA.vn",
+"https://mia.vn/cam-nang-du-lich/bonjour-cafe-the-art-21645"
+]
+],
+"city": "hcm",
+"img": [
+132,
+157,
+167
+]
+},
+{
+"id": "g-pho-le",
+"name": "Phở Lệ",
+"kind": "r",
+"cuisine": "Phở",
+"addr": "413-415 Nguyễn Trãi",
+"ward": "An Đông",
+"area": "Quận 5",
+"lat": 10.755334,
+"lng": 106.673505,
+"price": 1,
+"priceText": "Khoảng 100.000đ/tô",
+"hours": "06:00-24:00",
+"use": [
+"nhanh"
+],
+"style": [],
+"note": "Phở kiểu miền Nam, mở tới khuya.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Saigon Go Where",
+"https://saigongowhere.com/en/what-to-eat-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+5,
+6,
+7
+]
+},
+{
+"id": "g-the-deck-saigon",
+"name": "The Deck Saigon",
+"kind": "c",
+"cuisine": "Cafe và nhà hàng",
+"addr": "38 Nguyễn Ư Dĩ, Thảo Điền",
+"ward": "An Khánh",
+"area": "Quận 2",
+"lat": 10.807055,
+"lng": 106.744447,
+"price": 3,
+"priceText": "",
+"hours": "08:00-24:00",
+"use": [
+"hen",
+"khach"
+],
+"style": [
+"view"
+],
+"note": "Sàn gỗ sát sông Sài Gòn, hợp ngắm hoàng hôn.",
+"award": "",
+"src": [
+[
+"Thông Tin Địa Điểm",
+"https://thongtindiadiem.com/top-10-quan-ca-phe-dep-nhat-tp-hcm-de-song-ao-cuoi-tuan/"
+],
+[
+"Wanderlog",
+"https://wanderlog.com/place/details/1082289/the-deck-saigon"
+]
+],
+"city": "hcm",
+"img": [
+166,
+133,
+169
+]
+},
+{
+"id": "g-banh-canh-cua-ba-ba",
+"name": "Bánh Canh Cua Bà Ba",
+"kind": "r",
+"cuisine": "Bánh canh",
+"addr": "84/6 Nguyễn Biểu",
+"ward": "Chợ Quán",
+"area": "Quận 5",
+"lat": 10.755337,
+"lng": 106.684493,
+"price": 1,
+"priceText": "",
+"hours": "T3-CN 08:00-20:00",
+"use": [
+"nhanh"
+],
+"style": [],
+"note": "Bánh canh cua ăn tô hoặc nồi đất. Nghỉ thứ hai.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Saigon Go Where",
+"https://saigongowhere.com/en/what-to-eat-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+24,
+25,
+26
+]
+},
+{
+"id": "g-noong-oi",
+"name": "Noọng Ơi",
+"kind": "c",
+"cuisine": "Cafe",
+"addr": "283/2 Linh Đông",
+"ward": "Hiệp Bình",
+"area": "Thủ Đức và Quận 9",
+"lat": 10.855966,
+"lng": 106.74898,
+"price": 1,
+"priceText": "40.000-80.000đ",
+"hours": "",
+"use": [
+"chup",
+"banbe"
+],
+"style": [
+"cay"
+],
+"note": "Tre nứa, mái lá, có nhạc acoustic một số tối.",
+"award": "",
+"src": [
+[
+"Thông Tin Địa Điểm",
+"https://thongtindiadiem.com/top-10-quan-ca-phe-dep-nhat-tp-hcm-de-song-ao-cuoi-tuan/"
+],
+[
+"MIA.vn",
+"https://mia.vn/cam-nang-du-lich/tiem-ca-phe-noong-oi-sai-gon-21325"
+]
+],
+"city": "hcm",
+"img": [
+133,
+150,
+168
+]
+},
+{
+"id": "g-bo-kho-ganh",
+"name": "Bò Kho Gánh",
+"kind": "r",
+"cuisine": "Bò kho",
+"addr": "H/029 chung cư Ngô Gia Tự, Sư Vạn Hạnh",
+"ward": "Vườn Lài",
+"area": "Quận 10",
+"lat": 10.761763,
+"lng": 106.672974,
+"price": 1,
+"priceText": "70.000-160.000đ/tô",
+"hours": "10:00-22:00",
+"use": [
+"nhanh"
+],
+"style": [],
+"note": "Bò kho trong thố đá nóng.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-vietnamese-restaurants/"
+],
+[
+"Saigon Go Where",
+"https://saigongowhere.com/en/what-to-eat-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+38
+]
+},
+{
+"id": "g-silentium-coffee",
+"name": "Silentium Coffee",
+"kind": "c",
+"cuisine": "Specialty",
+"addr": "83 Trần Quang Khải",
+"ward": "Tân Định",
+"area": "Quận 1",
+"lat": 10.792081,
+"lng": 106.693328,
+"price": 2,
+"priceText": "",
+"hours": "06:30-18:30",
+"use": [
+"lam"
+],
+"style": [
+"yen"
+],
+"note": "Quán theo hướng yên tĩnh, hợp làm việc và học bài.",
+"award": "",
+"src": [
+[
+"MyPL",
+"https://hochiminh-vi.mypl.net/article/saigon-food-guide-vi/111527"
+]
+],
+"city": "hcm",
+"img": [
+134,
+153,
+169
+]
+},
+{
+"id": "g-pho-hoang",
+"name": "Phở Hoàng",
+"kind": "r",
+"cuisine": "Phở",
+"addr": "460 Nguyễn Tri Phương",
+"ward": "Vườn Lài",
+"area": "Quận 10",
+"lat": 10.765965,
+"lng": 106.667649,
+"price": 1,
+"priceText": "",
+"hours": "06:00-14:00",
+"use": [
+"nhanh"
+],
+"style": [],
+"note": "Nước dùng bò trong, chỉ bán tới đầu giờ chiều.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Saigon Go Where",
+"https://saigongowhere.com/en/what-to-eat-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+6,
+7,
+8
+]
+},
+{
+"id": "g-bibli-library-cafe",
+"name": "Bibli Library Café",
+"kind": "c",
+"cuisine": "Cafe sách",
+"addr": "42/5 Hồ Hảo Hớn",
+"ward": "Cầu Ông Lãnh",
+"area": "Quận 1",
+"lat": 10.761983,
+"lng": 106.692303,
+"price": 2,
+"priceText": "",
+"hours": "08:00-22:00",
+"use": [
+"lam"
+],
+"style": [
+"yen",
+"hoaico"
+],
+"note": "Phong cách thư viện, có khu sách trên lầu.",
+"award": "",
+"src": [
+[
+"MyPL",
+"https://hochiminh-vi.mypl.net/article/saigon-food-guide-vi/111527"
+]
+],
+"city": "hcm",
+"img": [
+160,
+130,
+168
+]
+},
+{
+"id": "g-com-tam-ba-ghien",
+"name": "Cơm Tấm Ba Ghiền",
+"kind": "r",
+"cuisine": "Cơm tấm",
+"addr": "84 Đặng Văn Ngữ",
+"ward": "Phú Nhuận",
+"area": "Phú Nhuận",
+"lat": 10.794445,
+"lng": 106.669367,
+"price": 1,
+"priceText": "",
+"hours": "09:00-21:30",
+"use": [
+"nhanh",
+"banbe"
+],
+"style": [],
+"note": "Cơm tấm sườn miếng lớn.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Saigon Go Where",
+"https://saigongowhere.com/en/what-to-eat-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+69,
+70
+]
+},
+{
+"id": "g-beanthere-ho-hao-hon",
+"name": "Beanthere Hồ Hảo Hớn",
+"kind": "c",
+"cuisine": "Cafe làm việc",
+"addr": "42/7 Hồ Hảo Hớn",
+"ward": "Cầu Ông Lãnh",
+"area": "Quận 1",
+"lat": 10.761962,
+"lng": 106.692416,
+"price": 2,
+"priceText": "",
+"hours": "T2-T6 07:00-21:00,T7-CN 08:00-22:00",
+"use": [
+"lam",
+"banbe"
+],
+"style": [
+"hiendai"
+],
+"note": "Vừa cafe vừa chỗ làm việc, có lúc hơi ồn.",
+"award": "",
+"src": [
+[
+"MyPL",
+"https://hochiminh-vi.mypl.net/article/saigon-food-guide-vi/111527"
+]
+],
+"city": "hcm",
+"img": [
+135,
+156,
+170
+]
+},
+{
+"id": "g-bun-rieu-yen",
+"name": "Bún Riêu Yến",
+"kind": "r",
+"cuisine": "Bún riêu",
+"addr": "1346 Trường Sa",
+"ward": "Tân Sơn Hòa",
+"area": "Tân Bình",
+"lat": 10.79168,
+"lng": 106.664037,
+"price": 1,
+"priceText": "",
+"hours": "T2-T7 06:00-18:00,CN 06:00-11:00",
+"use": [
+"nhanh"
+],
+"style": [],
+"note": "Bún riêu cua, ốc và thịt.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Saigon Go Where",
+"https://saigongowhere.com/en/what-to-eat-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+25,
+26,
+27
+]
+},
+{
+"id": "g-hoff-coffee-brewers",
+"name": "Hoff Coffee Brewers",
+"kind": "c",
+"cuisine": "Specialty",
+"addr": "42bis Lý Tự Trọng",
+"ward": "Sài Gòn",
+"area": "Quận 1",
+"lat": 10.777142,
+"lng": 106.700203,
+"price": 2,
+"priceText": "",
+"hours": "07:30-21:00",
+"use": [
+"lam",
+"hen"
+],
+"style": [
+"yen",
+"hoaico"
+],
+"note": "Ẩn trong chung cư cũ, có gác lửng.",
+"award": "",
+"src": [
+[
+"MyPL",
+"https://hochiminh-vi.mypl.net/article/saigon-food-guide-vi/111527"
+],
+[
+"Saucefish",
+"https://saucefish.com/7-best-specialty-cafe-ho-chi-minh-saigon-coffee/"
+]
+],
+"city": "hcm",
+"img": [
+136,
+149,
+171
+]
+},
+{
+"id": "g-pho-chao",
+"name": "Phở Chào",
+"kind": "r",
+"cuisine": "Phở",
+"addr": "52 Nguyễn Công Trứ, Bình Thạnh",
+"ward": "Thạnh Mỹ Tây",
+"area": "Bình Thạnh",
+"lat": 10.791197,
+"lng": 106.71,
+"price": 1,
+"priceText": "",
+"hours": "06:30-21:00",
+"use": [
+"nhanh"
+],
+"style": [],
+"note": "Quán phở bình dân ở Bình Thạnh.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-chao"
+]
+],
+"city": "hcm",
+"img": [
+7,
+8,
+9
+]
+},
+{
+"id": "g-hoff-specialty-vo-thi-sau",
+"name": "Hoff Specialty Võ Thị Sáu",
+"kind": "c",
+"cuisine": "Specialty",
+"addr": "170A Võ Thị Sáu",
+"ward": "Xuân Hòa",
+"area": "Quận 3",
+"lat": 10.78629,
+"lng": 106.690196,
+"price": 2,
+"priceText": "",
+"hours": "",
+"use": [
+"lam"
+],
+"style": [
+"hiendai"
+],
+"note": "Quán tối giản ở Quận 3.",
+"award": "",
+"src": [
+[
+"Brew Atlas",
+"https://brewatlas.co/ho-chi-minh-city/district-3"
+]
+],
+"city": "hcm",
+"img": [
+137,
+152,
+172
+]
+},
+{
+"id": "g-vi-que-kitchen",
+"name": "Vị Quê Kitchen",
+"kind": "r",
+"cuisine": "Món Việt",
+"addr": "110 Sương Nguyệt Anh",
+"ward": "Bến Thành",
+"area": "Quận 1",
+"lat": 10.771617,
+"lng": 106.688548,
+"price": 2,
+"priceText": "",
+"hours": "09:00-22:30",
+"use": [
+"giadinh",
+"banbe"
+],
+"style": [],
+"note": "Món Việt, có trong danh sách Bib Gourmand 2026.",
+"award": "",
+"src": [
+[
+"The Viet Media",
+"https://en.thevietmedia.net/vietnam-michelin-guide/"
+],
+[
+"MIA.vn",
+"https://mia.vn/cam-nang-du-lich/vi-que-kitchen-tphcm-16064"
+]
+],
+"city": "hcm",
+"img": [
+91,
+92,
+93
+]
+},
+{
+"id": "g-soo-kafe",
+"name": "Soo Kafe",
+"kind": "c",
+"cuisine": "Cafe",
+"addr": "35 Phan Chu Trinh",
+"ward": "Bến Thành",
+"area": "Quận 1",
+"lat": 10.772454,
+"lng": 106.697285,
+"price": 2,
+"priceText": "",
+"hours": "08:00-23:00",
+"use": [
+"lam",
+"hen"
+],
+"style": [
+"yen"
+],
+"note": "Nội thất gỗ, có góc đọc sách, mở tới 23 giờ.",
+"award": "",
+"src": [
+[
+"MyPL",
+"https://hochiminh-vi.mypl.net/article/saigon-food-guide-vi/111527"
+]
+],
+"city": "hcm",
+"img": [
+138,
+155,
+167
+]
+},
+{
+"id": "g-xoi-ga-number-one",
+"name": "Xôi Gà Number One",
+"kind": "r",
+"cuisine": "Xôi",
+"addr": "15 Nguyễn Trung Trực",
+"ward": "Bến Thành",
+"area": "Quận 1",
+"lat": 10.773792,
+"lng": 106.699236,
+"price": 1,
+"priceText": "",
+"hours": "06:30-20:30",
+"use": [
+"nhanh"
+],
+"style": [],
+"note": "Xôi gà bình dân ngay trung tâm.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/xoi-ga-number-one"
+]
+],
+"city": "hcm",
+"img": [
+66,
+67,
+68
+]
+},
+{
+"id": "g-oromia-coffee-lounge",
+"name": "Oromia Coffee & Lounge",
+"kind": "c",
+"cuisine": "Cafe sân vườn",
+"addr": "85 Phan Kế Bính",
+"ward": "Tân Định",
+"area": "Quận 1",
+"lat": 10.790682,
+"lng": 106.698384,
+"price": 2,
+"priceText": "",
+"hours": "07:00-23:00",
+"use": [
+"hen",
+"banbe",
+"khach"
+],
+"style": [
+"cay"
+],
+"note": "Nhiều cây xanh, hợp thư giãn hơn làm việc.",
+"award": "",
+"src": [
+[
+"MyPL",
+"https://hochiminh-vi.mypl.net/article/saigon-food-guide-vi/111527"
+]
+],
+"city": "hcm",
+"img": [
+154,
+127,
+167
+]
+},
+{
+"id": "g-pho-hung",
+"name": "Phở Hùng",
+"kind": "r",
+"cuisine": "Phở",
+"addr": "241-243 Nguyễn Trãi",
+"ward": "Cầu Ông Lãnh",
+"area": "Quận 1",
+"lat": 10.764894,
+"lng": 106.68767,
+"price": 1,
+"priceText": "",
+"hours": "06:00-01:00",
+"use": [
+"nhanh",
+"giadinh"
+],
+"style": [],
+"note": "Phở bò kiểu miền Nam.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-hung"
+]
+],
+"city": "hcm",
+"img": [
+8,
+9,
+10
+]
+},
+{
+"id": "g-la-viet-coffee-hai-ba-trung",
+"name": "Là Việt Coffee Hai Bà Trưng",
+"kind": "c",
+"cuisine": "Specialty",
+"addr": "193/7 Hai Bà Trưng",
+"ward": "Xuân Hòa",
+"area": "Quận 3",
+"lat": 10.785794,
+"lng": 106.693611,
+"price": 2,
+"priceText": "",
+"hours": "07:00-22:00",
+"use": [
+"lam",
+"banbe"
+],
+"style": [
+"hiendai"
+],
+"note": "Cà phê Đà Lạt, tự rang.",
+"award": "",
+"src": [
+[
+"Brew Atlas",
+"https://brewatlas.co/ho-chi-minh-city/district-3"
+],
+[
+"Laptop Friendly Cafe",
+"https://laptopfriendlycafe.com/cafes/ho-chi-minh-city/la-viet-coffee-saigon-hai-ba-trung"
+]
+],
+"city": "hcm",
+"img": [
+139,
+148,
+168
+]
+},
+{
+"id": "g-oc-dao",
+"name": "Ốc Đào",
+"kind": "r",
+"cuisine": "Ốc và hải sản",
+"addr": "212B/D48 Nguyễn Trãi",
+"ward": "Cầu Ông Lãnh",
+"area": "Quận 1",
+"lat": 10.765226,
+"lng": 106.684646,
+"price": 1,
+"priceText": "",
+"hours": "11:00-22:15",
+"use": [
+"banbe"
+],
+"style": [],
+"note": "Quán ốc trong hẻm, hợp đi nhóm.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/oc-%C4%91ao"
+]
+],
+"city": "hcm",
+"img": [
+85,
+86,
+87
+]
+},
+{
+"id": "g-cafe-slow",
+"name": "Café Slow",
+"kind": "c",
+"cuisine": "Cafe làm việc",
+"addr": "27/63A Huỳnh Tịnh Của",
+"ward": "Xuân Hòa",
+"area": "Quận 3",
+"lat": 10.788101,
+"lng": 106.687565,
+"price": 1,
+"priceText": "50.000-80.000đ",
+"hours": "T3-CN 07:00-19:00",
+"use": [
+"lam"
+],
+"style": [
+"yen"
+],
+"note": "Không khí thong thả, dân làm việc từ xa hay ngồi.",
+"award": "",
+"src": [
+[
+"Brew Atlas",
+"https://brewatlas.co/ho-chi-minh-city/district-3"
+],
+[
+"MIA.vn",
+"https://mia.vn/cam-nang-du-lich/ghe-cafe-slow-sai-gon-13171"
+]
+],
+"city": "hcm",
+"img": [
+140,
+151,
+169
+]
+},
+{
+"id": "g-oc-oanh",
+"name": "Ốc Oanh",
+"kind": "r",
+"cuisine": "Ốc và hải sản",
+"addr": "534 Vĩnh Khánh",
+"ward": "Khánh Hội",
+"area": "Quận 4",
+"lat": 10.760897,
+"lng": 106.703263,
+"price": 2,
+"priceText": "Khoảng 100.000đ/đĩa",
+"hours": "14:00-02:00",
+"use": [
+"banbe"
+],
+"style": [],
+"note": "Nằm trên phố ốc Vĩnh Khánh, mở tới khuya.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Saigon Go Where",
+"https://saigongowhere.com/en/what-to-eat-ho-chi-minh-city/"
+]
+],
+"city": "hcm",
+"img": [
+86,
+87,
+85
+]
+},
+{
+"id": "g-every-half-tu-xuong",
+"name": "Every Half Tú Xương",
+"kind": "c",
+"cuisine": "Specialty",
+"addr": "6E Tú Xương",
+"ward": "Xuân Hòa",
+"area": "Quận 3",
+"lat": 10.782502,
+"lng": 106.688088,
+"price": 2,
+"priceText": "",
+"hours": "",
+"use": [
+"lam",
+"banbe"
+],
+"style": [
+"hiendai"
+],
+"note": "Có khu rang cà phê nhìn thấy từ chỗ ngồi.",
+"award": "",
+"src": [
+[
+"Brew Atlas",
+"https://brewatlas.co/ho-chi-minh-city/district-3"
+]
+],
+"city": "hcm",
+"img": [
+141,
+154,
+170
+]
+},
+{
+"id": "g-co-lieng",
+"name": "Cô Liêng",
+"kind": "r",
+"cuisine": "Bò lá lốt",
+"addr": "321 Võ Văn Tần",
+"ward": "Bàn Cờ",
+"area": "Quận 3",
+"lat": 10.771618,
+"lng": 106.685764,
+"price": 1,
+"priceText": "",
+"hours": "09:30-21:30",
+"use": [
+"nhanh",
+"banbe"
+],
+"style": [],
+"note": "Bò lá lốt cuốn bánh tráng.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/co-lieng"
+]
+],
+"city": "hcm",
+"img": [
+58,
+59
+]
+},
+{
+"id": "g-the-hummingbird",
+"name": "The Hummingbird",
+"kind": "c",
+"cuisine": "Specialty",
+"addr": "103bis Võ Thị Sáu",
+"ward": "Xuân Hòa",
+"area": "Quận 3",
+"lat": 10.786444,
+"lng": 106.690923,
+"price": 2,
+"priceText": "",
+"hours": "08:00-19:00",
+"use": [
+"lam"
+],
+"style": [
+"hiendai"
+],
+"note": "Nhà rang kiêm quán, chú trọng kỹ thuật pha.",
+"award": "",
+"src": [
+[
+"Brew Atlas",
+"https://brewatlas.co/ho-chi-minh-city/district-3"
+],
+[
+"Wanderlog",
+"https://wanderlog.com/place/details/2335412/the-hummingbird-caf--roastery"
+],
+[
+"MIA.vn",
+"https://mia.vn/cam-nang-du-lich/hummingbird-cafe-saigon-17312"
+]
+],
+"city": "hcm",
+"img": [
+142,
+157,
+171
+]
+},
+{
+"id": "g-bep-nguoi-hoi-an",
+"name": "Bếp Người Hội An",
+"kind": "r",
+"cuisine": "Món Hội An",
+"addr": "22 Trần Quốc Toản",
+"ward": "Xuân Hòa",
+"area": "Quận 3",
+"lat": 10.788548,
+"lng": 106.688889,
+"price": 1,
+"priceText": "",
+"hours": "09:00-15:00,16:00-21:00",
+"use": [
+"nhanh",
+"giadinh"
+],
+"style": [],
+"note": "Món miền Trung kiểu Hội An.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/bep-nguoi-hoi-an"
+]
+],
+"city": "hcm",
+"img": [
+92,
+93,
+70
+]
+},
+{
+"id": "g-soul-specialty-coffee",
+"name": "Soul Specialty Coffee",
+"kind": "c",
+"cuisine": "Specialty",
+"addr": "386/11 Lê Văn Sỹ",
+"ward": "Nhiêu Lộc",
+"area": "Quận 3",
+"lat": 10.78902,
+"lng": 106.677361,
+"price": 2,
+"priceText": "",
+"hours": "",
+"use": [
+"banbe"
+],
+"style": [
+"hiendai"
+],
+"note": "Phục vụ cả phin và espresso.",
+"award": "",
+"src": [
+[
+"Brew Atlas",
+"https://brewatlas.co/ho-chi-minh-city/district-3"
+]
+],
+"city": "hcm",
+"img": [
+143,
+150,
+172
+]
+},
+{
+"id": "g-pho-bo-phu-gia",
+"name": "Phở Bò Phú Gia",
+"kind": "r",
+"cuisine": "Phở",
+"addr": "146E Lý Chính Thắng",
+"ward": "Xuân Hòa",
+"area": "Quận 3",
+"lat": 10.786411,
+"lng": 106.684517,
+"price": 1,
+"priceText": "",
+"hours": "06:00-11:00,17:00-21:00",
+"use": [
+"nhanh"
+],
+"style": [],
+"note": "Phở bò bình dân.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-bo-phu-gia"
+]
+],
+"city": "hcm",
+"img": [
+9,
+10,
+11
+]
+},
+{
+"id": "g-purus-roastery",
+"name": "Purus Roastery",
+"kind": "c",
+"cuisine": "Specialty",
+"addr": "2B Nguyễn Thiện Thuật",
+"ward": "Bàn Cờ",
+"area": "Quận 3",
+"lat": 10.766362,
+"lng": 106.68218,
+"price": 2,
+"priceText": "",
+"hours": "",
+"use": [
+"banbe"
+],
+"style": [
+"hiendai"
+],
+"note": "Hạt Việt Nam rang nhạt, từng vùng trồng riêng.",
+"award": "",
+"src": [
+[
+"Brew Atlas",
+"https://brewatlas.co/ho-chi-minh-city/district-3"
+]
+],
+"city": "hcm",
+"img": [
+144,
+153,
+167
+]
+},
+{
+"id": "g-quan-an-ngu-binh",
+"name": "Quán ăn Ngự Bình",
+"kind": "r",
+"cuisine": "Món Việt",
+"addr": "82 cư xá Nguyễn Văn Trỗi",
+"ward": "Phú Nhuận",
+"area": "Phú Nhuận",
+"lat": 10.792431,
+"lng": 106.682072,
+"price": 1,
+"priceText": "",
+"hours": "15:00-20:00",
+"use": [
+"giadinh",
+"banbe"
+],
+"style": [],
+"note": "Quán món Việt trong khu cư xá.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/quan-an-ngu-binh"
+]
+],
+"city": "hcm",
+"img": [
+93,
+70,
+94
+]
+},
+{
+"id": "g-mew-in-saigon",
+"name": "Mew in Saigon",
+"kind": "c",
+"cuisine": "Specialty",
+"addr": "47/25 Trần Quốc Toản",
+"ward": "Xuân Hòa",
+"area": "Quận 3",
+"lat": 10.78819,
+"lng": 106.689325,
+"price": 2,
+"priceText": "",
+"hours": "08:00-17:00",
+"use": [
+"hen"
+],
+"style": [
+"yen"
+],
+"note": "Chi nhánh nhỏ của nhà rang Đà Lạt, rất riêng tư.",
+"award": "",
+"src": [
+[
+"Brew Atlas",
+"https://brewatlas.co/ho-chi-minh-city/district-3"
+],
+[
+"Saucefish",
+"https://saucefish.com/7-best-specialty-cafe-ho-chi-minh-saigon-coffee/"
+],
+[
+"Saigon Hot Takes",
+"https://saigonhottakes.substack.com/p/cafes-for-coffee-nerds"
+]
+],
+"city": "hcm",
+"img": [
+145,
+156,
+168
+]
+},
+{
+"id": "g-bun-thit-nuong-hoang-van",
+"name": "Bún Thịt Nướng Hoàng Văn",
+"kind": "r",
+"cuisine": "Bún thịt nướng",
+"addr": "137 Chấn Hưng",
+"ward": "Tân Hòa",
+"area": "Tân Bình",
+"lat": 10.785282,
+"lng": 106.66244,
+"price": 1,
+"priceText": "",
+"hours": "07:00-20:30",
+"use": [
+"nhanh"
+],
+"style": [],
+"note": "Bún thịt nướng bình dân ở Tân Bình.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/bun-thit-nuong-hoang-van"
+]
+],
+"city": "hcm",
+"img": [
+39,
+40,
+41
+]
+},
+{
+"id": "g-small-espresso-bar",
+"name": "Small Espresso Bar",
+"kind": "c",
+"cuisine": "Specialty",
+"addr": "27/10 Nguyễn Thái Bình",
+"ward": "Bến Thành",
+"area": "Quận 1",
+"lat": 10.769641,
+"lng": 106.700843,
+"price": 2,
+"priceText": "",
+"hours": "08:00-16:00",
+"use": [
+"banbe"
+],
+"style": [
+"hiendai"
+],
+"note": "Quầy espresso nhỏ, có bạc xỉu Chợ Lớn.",
+"award": "",
+"src": [
+[
+"Saucefish",
+"https://saucefish.com/7-best-specialty-cafe-ho-chi-minh-saigon-coffee/"
+],
+[
+"Saigon Hot Takes",
+"https://saigonhottakes.substack.com/p/cafes-for-coffee-nerds"
+]
+],
+"city": "hcm",
+"img": [
+146,
+149,
+169
+]
+},
+{
+"id": "g-tales-by-chapter",
+"name": "Tales by Chapter",
+"kind": "r",
+"cuisine": "Món chay",
+"addr": "10 Nguyễn Thành Ý",
+"ward": "Tân Định",
+"area": "Quận 1",
+"lat": 10.789006,
+"lng": 106.696955,
+"price": 4,
+"priceText": "",
+"hours": "T4-T2 19:00-23:00",
+"use": [
+"hen"
+],
+"style": [],
+"note": "Ẩm thực thực vật, có sao xanh Michelin về phát triển bền vững.",
+"award": "Sao xanh Michelin",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"The Viet Media",
+"https://en.thevietmedia.net/vietnam-michelin-guide/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/tales-by-chapter"
+]
+],
+"city": "hcm",
+"img": [
+99,
+100,
+101
+]
+},
+{
+"id": "g-grandmum-cafe",
+"name": "Grandmum Cafe",
+"kind": "c",
+"cuisine": "Specialty",
+"addr": "82/86B1 Võ Thị Sáu",
+"ward": "Tân Định",
+"area": "Quận 1",
+"lat": 10.7891,
+"lng": 106.691669,
+"price": 2,
+"priceText": "",
+"hours": "T2 10:00-17:00,T3 10:00-16:00,T4-T6 10:00-17:00,T7-CN 08:30-17:00",
+"use": [
+"lam",
+"hen"
+],
+"style": [
+"yen",
+"hoaico"
+],
+"note": "Như ngồi ở nhà, chuyên pour-over, nhạc cổ điển.",
+"award": "",
+"src": [
+[
+"Saucefish",
+"https://saucefish.com/7-best-specialty-cafe-ho-chi-minh-saigon-coffee/"
+],
+[
+"Wanderlog",
+"https://wanderlog.com/place/details/4783915/grandmum-cafe"
+]
+],
+"city": "hcm",
+"img": [
+147,
+152,
+170
+]
+},
+{
+"id": "g-nom-dining",
+"name": "NÔM Dining",
+"kind": "r",
+"cuisine": "Việt đương đại",
+"addr": "53 Trần Nhật Duật",
+"ward": "Tân Định",
+"area": "Quận 1",
+"lat": 10.794048,
+"lng": 106.689625,
+"price": 4,
+"priceText": "",
+"hours": "",
+"use": [
+"hen",
+"khach"
+],
+"style": [],
+"note": "Có trong danh sách Michelin tuyển chọn 2026.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"The Viet Media",
+"https://en.thevietmedia.net/vietnam-michelin-guide/"
+]
+],
+"city": "hcm",
+"img": [
+110,
+111,
+112
+]
+},
+{
+"id": "g-ten-coffee",
+"name": "Ten.coffee",
+"kind": "c",
+"cuisine": "Specialty",
+"addr": "214/19/56 Nguyễn Văn Nguyễn",
+"ward": "Tân Định",
+"area": "Quận 1",
+"lat": 10.794018,
+"lng": 106.686473,
+"price": 3,
+"priceText": "",
+"hours": "",
+"use": [
+"banbe"
+],
+"style": [
+"cay"
+],
+"note": "Quán tí hon của người Nhật, chủ yếu ngồi ngoài trời.",
+"award": "",
+"src": [
+[
+"Saucefish",
+"https://saucefish.com/7-best-specialty-cafe-ho-chi-minh-saigon-coffee/"
+]
+],
+"city": "hcm",
+"img": [
+126,
+155,
+171
+]
+},
+{
+"id": "g-the-monkey-gallery-dining",
+"name": "The Monkey Gallery Dining",
+"kind": "r",
+"cuisine": "Sáng tạo",
+"addr": "91 Mạc Thị Bưởi",
+"ward": "Sài Gòn",
+"area": "Quận 1",
+"lat": 10.774426,
+"lng": 106.703972,
+"price": 4,
+"priceText": "",
+"hours": "T5-T3 17:30-20:45,T7-CN 11:30-13:30",
+"use": [
+"hen"
+],
+"style": [],
+"note": "Có trong danh sách Michelin tuyển chọn 2026.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"The Viet Media",
+"https://en.thevietmedia.net/vietnam-michelin-guide/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/the-monkey-gallery-dining"
+]
+],
+"city": "hcm",
+"img": [
+111,
+112,
+113
+]
+},
+{
+"id": "g-rollin-bean",
+"name": "Rollin' Bean",
+"kind": "c",
+"cuisine": "Specialty",
+"addr": "71 Trần Hưng Đạo",
+"ward": "Bến Thành",
+"area": "Quận 1",
+"lat": 10.768148,
+"lng": 106.696385,
+"price": 2,
+"priceText": "",
+"hours": "",
+"use": [
+"banbe",
+"hen"
+],
+"style": [
+"hoaico"
+],
+"note": "Quán gác mái có mèo, xưởng rang ở dưới.",
+"award": "",
+"src": [
+[
+"Saucefish",
+"https://saucefish.com/7-best-specialty-cafe-ho-chi-minh-saigon-coffee/"
+]
+],
+"city": "hcm",
+"img": [
+127,
+148,
+172
+]
+},
+{
+"id": "g-sono",
+"name": "Sóno",
+"kind": "r",
+"cuisine": "Sáng tạo",
+"addr": "215B37 Nguyễn Văn Hưởng, Thảo Điền",
+"ward": "An Khánh",
+"area": "Quận 2",
+"lat": 10.810552,
+"lng": 106.731923,
+"price": 4,
+"priceText": "",
+"hours": "T3-CN 17:00-23:00",
+"use": [
+"hen",
+"khach"
+],
+"style": [],
+"note": "Có trong danh sách Michelin tuyển chọn 2026.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"The Viet Media",
+"https://en.thevietmedia.net/vietnam-michelin-guide/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/sono"
+]
+],
+"city": "hcm",
+"img": [
+112,
+113,
+102
+]
+},
+{
+"id": "g-bang-khuang-cafe",
+"name": "Bâng Khuâng Café",
+"kind": "c",
+"cuisine": "Cafe",
+"addr": "9 Thái Văn Lung",
+"ward": "Sài Gòn",
+"area": "Quận 1",
+"lat": 10.778733,
+"lng": 106.705101,
+"price": 2,
+"priceText": "40.000-110.000đ",
+"hours": "07:00-22:30",
+"use": [
+"hen",
+"banbe"
+],
+"style": [
+"hoaico"
+],
+"note": "Căn hộ cũ cải tạo, nội thất gỗ tái sử dụng.",
+"award": "",
+"src": [
+[
+"Nhân Víp Coffee",
+"https://nhanvipcoffee.com.vn/quan-ca-phe-lam-viec/"
+]
+],
+"city": "hcm",
+"img": [
+128,
+151,
+167
+]
+},
+{
+"id": "g-rice-field",
+"name": "Rice Field",
+"kind": "r",
+"cuisine": "Món Việt",
+"addr": "75-77 Hồ Tùng Mậu",
+"ward": "Sài Gòn",
+"area": "Quận 1",
+"lat": 10.772019,
+"lng": 106.703739,
+"price": 2,
+"priceText": "200.000-700.000đ/người",
+"hours": "10:00-24:00",
+"use": [
+"khach",
+"giadinh"
+],
+"style": [],
+"note": "Món Việt ba miền, tiện tiếp khách ở trung tâm.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-vietnamese-restaurants/"
+],
+[
+"The Viet Media",
+"https://en.thevietmedia.net/vietnam-michelin-guide/"
+]
+],
+"city": "hcm",
+"img": [
+70,
+94,
+95
+]
+},
+{
+"id": "g-mau-cua-gio",
+"name": "Màu Của Gió",
+"kind": "c",
+"cuisine": "Cafe sân vườn",
+"addr": "545/2 Đường 3 Tháng 2",
+"ward": "Diên Hồng",
+"area": "Quận 10",
+"lat": 10.76766,
+"lng": 106.666885,
+"price": 1,
+"priceText": "30.000-55.000đ",
+"hours": "07:00-22:00",
+"use": [
+"lam",
+"banbe",
+"giadinh"
+],
+"style": [
+"cay"
+],
+"note": "Sân vườn nhiều cây, có cả món ăn.",
+"award": "",
+"src": [
+[
+"Nhân Víp Coffee",
+"https://nhanvipcoffee.com.vn/quan-ca-phe-lam-viec/"
+]
+],
+"city": "hcm",
+"img": [
+155,
+130,
+168
+]
+},
+{
+"id": "g-vietnam-house",
+"name": "Vietnam House",
+"kind": "r",
+"cuisine": "Món Việt",
+"addr": "93-97 Đồng Khởi",
+"ward": "Sài Gòn",
+"area": "Quận 1",
+"lat": 10.774922,
+"lng": 106.704149,
+"price": 3,
+"priceText": "Set trưa từ 168.000đ",
+"hours": "11:30-15:00,17:00-22:00",
+"use": [
+"khach",
+"hen"
+],
+"style": [],
+"note": "Nhà hàng Việt trên đường Đồng Khởi.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-vietnamese-restaurants/"
+],
+[
+"The Viet Media",
+"https://en.thevietmedia.net/vietnam-michelin-guide/"
+]
+],
+"city": "hcm",
+"img": [
+94,
+95,
+96
+]
+},
+{
+"id": "g-work-saigon",
+"name": "Work Saigon",
+"kind": "c",
+"cuisine": "Cafe làm việc",
+"addr": "267/2 Điện Biên Phủ",
+"ward": "Xuân Hòa",
+"area": "Quận 3",
+"lat": 10.78061,
+"lng": 106.68805,
+"price": 2,
+"priceText": "40.000-110.000đ",
+"hours": "08:00-20:00",
+"use": [
+"lam",
+"khach"
+],
+"style": [
+"hoaico",
+"cay"
+],
+"note": "Biệt thự kiểu Pháp, có phòng họp và máy in.",
+"award": "",
+"src": [
+[
+"Nhân Víp Coffee",
+"https://nhanvipcoffee.com.vn/quan-ca-phe-lam-viec/"
+]
+],
+"city": "hcm",
+"img": [
+129,
+154,
+168
+]
+},
+{
+"id": "g-hoa-tuc",
+"name": "Hoa Túc",
+"kind": "r",
+"cuisine": "Món Việt",
+"addr": "74/7 Hai Bà Trưng",
+"ward": "Sài Gòn",
+"area": "Quận 1",
+"lat": 10.778304,
+"lng": 106.703843,
+"price": 2,
+"priceText": "150.000-250.000đ/người",
+"hours": "11:00-22:00",
+"use": [
+"khach",
+"hen",
+"giadinh"
+],
+"style": [
+"cay"
+],
+"note": "Có bánh tôm Hồ Tây, nằm trong khu sân cũ.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-vietnamese-restaurants/"
+],
+[
+"The Viet Media",
+"https://en.thevietmedia.net/vietnam-michelin-guide/"
+]
+],
+"city": "hcm",
+"img": [
+95,
+96,
+88
+]
+},
+{
+"id": "g-hoi-an-sense",
+"name": "Hoi An Sense",
+"kind": "r",
+"cuisine": "Món Hội An",
+"addr": "12 Phan Kế Bính",
+"ward": "Tân Định",
+"area": "Quận 1",
+"lat": 10.790473,
+"lng": 106.698763,
+"price": 2,
+"priceText": "",
+"hours": "11:30-14:00,17:00-23:00",
+"use": [
+"khach",
+"giadinh"
+],
+"style": [],
+"note": "Cao lầu và món miền Trung.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-vietnamese-restaurants/"
+],
+[
+"The Viet Media",
+"https://en.thevietmedia.net/vietnam-michelin-guide/"
+]
+],
+"city": "hcm",
+"img": [
+96,
+88,
+89
+]
+},
+{
+"id": "g-madame-lam",
+"name": "Madame Lam",
+"kind": "r",
+"cuisine": "Món Việt",
+"addr": "10 Trần Ngọc Diện, Thảo Điền",
+"ward": "An Khánh",
+"area": "Quận 2",
+"lat": 10.803103,
+"lng": 106.738939,
+"price": 2,
+"priceText": "250.000-500.000đ/người",
+"hours": "07:30-22:00",
+"use": [
+"hen",
+"khach",
+"giadinh"
+],
+"style": [],
+"note": "Món Việt cách tân, có bào ngư nướng mỡ hành.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-vietnamese-restaurants/"
+],
+[
+"The Viet Media",
+"https://en.thevietmedia.net/vietnam-michelin-guide/"
+]
+],
+"city": "hcm",
+"img": [
+88,
+89,
+90
+]
+},
+{
+"id": "g-quince-saigon",
+"name": "Quince Saigon",
+"kind": "r",
+"cuisine": "Địa Trung Hải",
+"addr": "37bis Ký Con",
+"ward": "Bến Thành",
+"area": "Quận 1",
+"lat": 10.766199,
+"lng": 106.699276,
+"price": 4,
+"priceText": "Món khai vị khoảng 390.000đ",
+"hours": "17:30-22:30",
+"use": [
+"hen",
+"banbe"
+],
+"style": [],
+"note": "Món nướng lò củi.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-michelin-restaurants/"
+],
+[
+"The Viet Media",
+"https://en.thevietmedia.net/vietnam-michelin-guide/"
+]
+],
+"city": "hcm",
+"img": [
+113,
+102,
+103
+]
+},
+{
+"id": "g-lune",
+"name": "Lüne",
+"kind": "r",
+"cuisine": "Món Pháp",
+"addr": "17/14 Lê Thánh Tôn",
+"ward": "Sài Gòn",
+"area": "Quận 1",
+"lat": 10.779871,
+"lng": 106.704198,
+"price": 4,
+"priceText": "Pithivier vịt 2.300.000đ (2-4 người)",
+"hours": "T2-T7 11:30-22:30",
+"use": [
+"hen",
+"khach"
+],
+"style": [],
+"note": "Món Pháp trong hẻm Lê Thánh Tôn.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-michelin-restaurants/"
+],
+[
+"The Viet Media",
+"https://en.thevietmedia.net/vietnam-michelin-guide/"
+]
+],
+"city": "hcm",
+"img": [
+102,
+103,
+114
+]
+},
+{
+"id": "g-nephele",
+"name": "Nephele",
+"kind": "r",
+"cuisine": "Nướng củi",
+"addr": "125/12 Nguyễn Cửu Vân",
+"ward": "Gia Định",
+"area": "Bình Thạnh",
+"lat": 10.795829,
+"lng": 106.705424,
+"price": 4,
+"priceText": "3.600.000đ/người",
+"hours": "T2-T7 18:00-23:00",
+"use": [
+"hen"
+],
+"style": [],
+"note": "Một thực đơn nếm món nướng củi duy nhất.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-michelin-restaurants/"
+],
+[
+"The Viet Media",
+"https://en.thevietmedia.net/vietnam-michelin-guide/"
+]
+],
+"city": "hcm",
+"img": [
+102,
+103,
+104
+]
+},
+{
+"id": "g-la-fontaine",
+"name": "La Fontaine",
+"kind": "r",
+"cuisine": "Món Pháp",
+"addr": "River Garden, 170 Nguyễn Văn Hưởng",
+"ward": "An Khánh",
+"area": "Quận 2",
+"lat": 10.815086,
+"lng": 106.727095,
+"price": 3,
+"priceText": "Súp hành 340.000đ",
+"hours": "T2 16:00-22:30,T3-CN 07:30-22:30",
+"use": [
+"hen",
+"giadinh"
+],
+"style": [
+"view"
+],
+"note": "Bistro Pháp ở Thảo Điền.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-michelin-restaurants/"
+],
+[
+"The Viet Media",
+"https://en.thevietmedia.net/vietnam-michelin-guide/"
+]
+],
+"city": "hcm",
+"img": [
+103,
+114,
+108
+]
+},
+{
+"id": "g-an-s-saigon",
+"name": "An's Saigon",
+"kind": "r",
+"cuisine": "Việt đương đại",
+"addr": "5A Tống Hữu Định, Thảo Điền",
+"ward": "An Khánh",
+"area": "Quận 2",
+"lat": 10.806016,
+"lng": 106.732268,
+"price": 3,
+"priceText": "Món nhỏ từ 150.000đ",
+"hours": "T3-CN 11:00-15:00,17:30-23:00",
+"use": [
+"hen",
+"banbe"
+],
+"style": [],
+"note": "Có viên đùi ếch đồng chiên giòn.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-michelin-restaurants/"
+],
+[
+"The Viet Media",
+"https://en.thevietmedia.net/vietnam-michelin-guide/"
+]
+],
+"city": "hcm",
+"img": [
+114,
+108,
+109
+]
+},
+{
+"id": "g-okra-foodbar",
+"name": "Okra FoodBar",
+"kind": "r",
+"cuisine": "Sáng tạo",
+"addr": "2 Lê Văn Miến, Thảo Điền",
+"ward": "An Khánh",
+"area": "Quận 2",
+"lat": 10.804529,
+"lng": 106.731939,
+"price": 3,
+"priceText": "Món nhỏ từ 160.000đ",
+"hours": "T4-T7 17:30-23:00,T2 17:30-22:00,CN 17:30-22:00",
+"use": [
+"banbe",
+"hen"
+],
+"style": [],
+"note": "Đậu bắp nướng kiểu Thái và đồ uống. Nghỉ thứ ba.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-michelin-restaurants/"
+],
+[
+"The Viet Media",
+"https://en.thevietmedia.net/vietnam-michelin-guide/"
+]
+],
+"city": "hcm",
+"img": [
+108,
+109,
+110
+]
+},
+{
+"id": "g-la-villa",
+"name": "La Villa",
+"kind": "r",
+"cuisine": "Món Pháp",
+"addr": "14 Ngô Quang Huy, Thảo Điền",
+"ward": "An Khánh",
+"area": "Quận 2",
+"lat": 10.80399,
+"lng": 106.732902,
+"price": 4,
+"priceText": "4.990.000đ/người (8 món)",
+"hours": "T3-CN 18:00-21:00,T5-CN 11:45-13:00",
+"use": [
+"hen",
+"khach"
+],
+"style": [],
+"note": "Thực đơn nếm món Pháp. Tối mở từ 18:00 thứ ba đến chủ nhật, trưa từ thứ năm, nghỉ thứ hai.",
+"award": "Michelin tuyển chọn",
+"src": [
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-michelin-restaurants/"
+],
+[
+"The Viet Media",
+"https://en.thevietmedia.net/vietnam-michelin-guide/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/la-villa-1201811"
+]
+],
+"city": "hcm",
+"img": [
+109,
+110,
+111
+]
+},
+{
+"id": "g-bep-cuon-sai-gon",
+"name": "Bếp Cuốn Sài Gòn",
+"kind": "r",
+"cuisine": "Món cuốn",
+"addr": "76 Võ Văn Tần",
+"ward": "Xuân Hòa",
+"area": "Quận 3",
+"lat": 10.7766,
+"lng": 106.690054,
+"price": 1,
+"priceText": "50.000-150.000đ/món",
+"hours": "10:30-21:00",
+"use": [
+"giadinh",
+"banbe"
+],
+"style": [],
+"note": "Gỏi cuốn và các món cuốn.",
+"award": "",
+"src": [
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-vietnamese-restaurants/"
+]
+],
+"city": "hcm",
+"img": [
+46,
+47,
+48
+]
+},
+{
+"id": "g-hu-tieu-hong-phat-thao-dien",
+"name": "Hủ Tiếu Hồng Phát Thảo Điền",
+"kind": "r",
+"cuisine": "Hủ tiếu",
+"addr": "102A Xuân Thủy, Thảo Điền",
+"ward": "An Khánh",
+"area": "Quận 2",
+"lat": 10.803826,
+"lng": 106.73557,
+"price": 1,
+"priceText": "45.000-300.000đ/người",
+"hours": "07:00-22:00",
+"use": [
+"nhanh",
+"giadinh"
+],
+"style": [],
+"note": "Hủ tiếu Nam Vang phía Thảo Điền.",
+"award": "",
+"src": [
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-vietnamese-restaurants/"
+]
+],
+"city": "hcm",
+"img": [
+35,
+36,
+37
+]
+},
+{
+"id": "g-a-taste-of-saigon-old-market",
+"name": "A Taste of Saigon Old Market",
+"kind": "r",
+"cuisine": "Món Việt",
+"addr": "42/6B Tôn Thất Thiệp",
+"ward": "Sài Gòn",
+"area": "Quận 1",
+"lat": 10.773847,
+"lng": 106.702174,
+"price": 2,
+"priceText": "150.000-400.000đ/người",
+"hours": "09:30-22:00",
+"use": [
+"giadinh",
+"khach"
+],
+"style": [],
+"note": "Bánh xèo và món Việt, có nhiều món chay.",
+"award": "",
+"src": [
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-vietnamese-restaurants/"
+]
+],
+"city": "hcm",
+"img": [
+89,
+90,
+91
+]
+},
+{
+"id": "g-banh-mi-huynh-hoa",
+"name": "Bánh Mì Huỳnh Hoa",
+"kind": "r",
+"cuisine": "Bánh mì",
+"addr": "26 Lê Thị Riêng",
+"ward": "Bến Thành",
+"area": "Quận 1",
+"lat": 10.771474,
+"lng": 106.692387,
+"price": 1,
+"priceText": "38.000-78.000đ",
+"hours": "06:00-22:00",
+"use": [
+"nhanh"
+],
+"style": [],
+"note": "Ổ bánh mì thịt rất đầy, thường mua mang đi.",
+"award": "",
+"src": [
+[
+"Saigon Go Where",
+"https://saigongowhere.com/en/what-to-eat-ho-chi-minh-city/"
+],
+[
+"MIA.vn",
+"https://mia.vn/cam-nang-du-lich/banh-mi-huynh-hoa-20296"
+]
+],
+"city": "hcm",
+"img": [
+62,
+63,
+64
+]
+},
+{
+"id": "g-akuna",
+"name": "Akuna",
+"kind": "r",
+"cuisine": "Sáng tạo",
+"addr": "Tầng 9, Le Méridien, 3C Tôn Đức Thắng",
+"ward": "Sài Gòn",
+"area": "Quận 1",
+"lat": 10.779793,
+"lng": 106.707526,
+"price": 4,
+"priceText": "Thực đơn nếm món, đặt cọc 1.000.000đ/người",
+"hours": "T3-T7 18:00-22:00",
+"use": [
+"hen",
+"khach"
+],
+"style": [],
+"note": "Thực đơn thay đổi thường xuyên, nhận khách cuối lúc 20:30.",
+"award": "1 sao Michelin",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-michelin-restaurants/"
+]
+],
+"city": "hcm",
+"img": [
+110,
+111,
+112
+]
+},
+{
+"id": "g-anan-saigon",
+"name": "Ănăn Saigon",
+"kind": "r",
+"cuisine": "Việt đương đại",
+"addr": "89 Tôn Thất Đạm",
+"ward": "Sài Gòn",
+"area": "Quận 1",
+"lat": 10.771758,
+"lng": 106.702942,
+"price": 3,
+"priceText": "Thực đơn nếm món từ 115 USD",
+"hours": "T3-CN 17:30-22:30",
+"use": [
+"hen",
+"khach"
+],
+"style": [],
+"note": "Món đường phố Việt làm theo cách mới, có bánh xèo taco.",
+"award": "1 sao Michelin",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-vietnamese-restaurants/"
+]
+],
+"city": "hcm",
+"img": [
+111,
+112,
+113
+]
+},
+{
+"id": "g-long-trieu",
+"name": "Long Triều",
+"kind": "r",
+"cuisine": "Quảng Đông",
+"addr": "Tầng 4, The Reverie Saigon, 22-36 Nguyễn Huệ",
+"ward": "Sài Gòn",
+"area": "Quận 1",
+"lat": 10.773921,
+"lng": 106.705009,
+"price": 4,
+"priceText": "Set trưa 2.388.000đ/người",
+"hours": "11:00-14:00,18:00-22:00",
+"use": [
+"khach",
+"giadinh"
+],
+"style": [],
+"note": "Dimsum và món Quảng Đông trong khách sạn.",
+"award": "1 sao Michelin",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-michelin-restaurants/"
+]
+],
+"city": "hcm",
+"img": [
+124,
+125,
+123
+]
+},
+{
+"id": "g-coco-dining",
+"name": "Coco Dining",
+"kind": "r",
+"cuisine": "Sáng tạo",
+"addr": "143 Nam Kỳ Khởi Nghĩa",
+"ward": "Xuân Hòa",
+"area": "Quận 3",
+"lat": 10.780785,
+"lng": 106.693466,
+"price": 4,
+"priceText": "",
+"hours": "17:30-23:00",
+"use": [
+"hen",
+"khach"
+],
+"style": [],
+"note": "Thực đơn nếm món kể chuyện nguyên liệu Việt.",
+"award": "1 sao Michelin",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-michelin-restaurants/"
+]
+],
+"city": "hcm",
+"img": [
+112,
+113,
+102
+]
+},
+{
+"id": "g-ciel",
+"name": "CieL",
+"kind": "r",
+"cuisine": "Sáng tạo",
+"addr": "6/3 Đường số 50, Thảo Điền",
+"ward": "An Khánh",
+"area": "Quận 2",
+"lat": 10.80514,
+"lng": 106.74171,
+"price": 4,
+"priceText": "Từ 2.900.000đ/người",
+"hours": "T3-CN 17:30-23:00",
+"use": [
+"hen",
+"khach"
+],
+"style": [],
+"note": "Thực đơn nếm món có hàu và tôm hùm Nha Trang, nhận khách cuối lúc 20:30.",
+"award": "1 sao Michelin",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-michelin-restaurants/"
+]
+],
+"city": "hcm",
+"img": [
+113,
+102,
+103
+]
+},
+{
+"id": "g-upstairs",
+"name": "Upstairs",
+"kind": "r",
+"cuisine": "Việt đương đại",
+"addr": "Lầu 1, 36 Nguyễn Bá Huân, Thảo Điền",
+"ward": "An Khánh",
+"area": "Quận 2",
+"lat": 10.804255,
+"lng": 106.729172,
+"price": 4,
+"priceText": "",
+"hours": "T6-T3 18:00-23:00,CN-T2 12:00-15:00",
+"use": [
+"hen",
+"khach"
+],
+"style": [],
+"note": "Món Việt đương đại, mới nhận sao năm 2026.",
+"award": "1 sao Michelin",
+"src": [
+[
+"Miss Saigon Tours",
+"https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Vietnam Gift",
+"https://vietnam-gift.com/en/travel-guide/hcm-michelin-restaurants/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/upstairs"
+]
+],
+"city": "hcm",
+"img": [
+102,
+103,
+114
+]
+}
+]

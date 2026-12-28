@@ -21,7 +21,7 @@ const STI = {yen:'quiet', hoaico:'old', cay:'leaf', hiendai:'build', view:'eye'}
 
 let picks = [], credits = [], mine = new Map(), db = null, dbState = 'wait', opens = {};
 let map = null, mapReady = false, picking = false, draft = null, toastT = 0, shown = [], limit = 24, screen = 'browse';
-const S = {tab:'picks', city:'hcm', view:'list', q:'', kind:'', st:'', who:'', area:'', use:[], price:[], style:[], time:[], open:false, award:false, sort:'', sel:null};
+const S = {tab:'picks', city:'hcm', view:'list', q:'', kind:'', st:'', who:'', area:'', use:[], price:[], style:[], time:[], stars:[], open:false, award:false, sort:'', sel:null};
 let me = 'o', canWrite = true; // 'o' là chủ trang, 'g' là người được mời
 const other = () => me === 'o' ? 'g' : 'o';
 let extra = null; // quán đang xem lấy từ dữ liệu mở
@@ -47,8 +47,8 @@ function isOpen(p) {
 
 /* ---------- dữ liệu ---------- */
 const cityOf = p => p.city ?? ((p.lat != null && Object.keys(CITY).find(k => { const b = CITY[k].in; return p.lng > b[0] && p.lng < b[2] && p.lat > b[1] && p.lat < b[3]; })) || (p.lat == null ? 'hcm' : ''));
-const all = () => S.tab === 'mine' ? [...mine.keys()].map(find).filter(p => inList(p) && (S.view === 'list' || cityOf(p) === S.city)) : picks.filter(p => p.city === S.city).map(p => mine.has(p.id) ? {...p, ...mine.get(p.id)} : p);
-const find = id => { const m = mine.get(id), p = picks.find(x => x.id === id); return m ? {...p, ...m} : p || (extra && extra.id === id ? extra : null); };
+const all = () => S.tab === 'mine' ? [...mine.keys()].map(find).filter(p => inList(p) && (S.view === 'list' || cityOf(p) === S.city)) : picks.filter(p => p.city === S.city).map(p => mine.has(p.id) ? {...p, ...plain(mine.get(p.id))} : p);
+const find = id => { const m = mine.get(id), p = picks.find(x => x.id === id); return m ? {...p, ...(p ? plain(m) : m)} : p || (extra && extra.id === id ? extra : null); };
 const dist = p => { const c = map && mapReady ? map.getCenter() : {lng:CITY[S.city].at[0], lat:CITY[S.city].at[1]}; return p.lat == null ? 1e9 : Math.hypot((p.lng - c.lng) * 107, (p.lat - c.lat) * 110.6); };
 // điểm và ghi chú tách theo từng người; bản cũ chỉ có một người nên tính là của chủ trang
 const rateOf = (p, w) => p.ratings?.[w] ?? (w === 'o' ? p.rating : 0) ?? 0;
@@ -69,8 +69,9 @@ const some = (list, vals) => !list.length || list.some(v => vals.includes(v));
 function filtered() {
   const q = fold(S.q).split(/\s+/).filter(Boolean);
   const a = all().filter(p => (!S.kind || p.kind === S.kind) && (!S.area || p.area === S.area || S.tab === 'mine' && S.view === 'list') && some(S.use, p.use || []) && some(S.price, [String(p.price)]) && some(S.style, p.style || [])
-    && (!S.time.length || S.time.some(t => timeOk(p, t))) && (!S.open || isOpen(p)) && (!S.award || p.award) && (S.tab !== 'mine' || (!S.st || stOf(p, S.who === 'them' ? other() : me) === S.st)) && q.every(w => hay(p).includes(w)));
+    && (!S.time.length || S.time.some(t => timeOk(p, t))) && (!S.stars.length || p.fb && p.fb[0] >= Math.min(...S.stars)) && (!S.open || isOpen(p)) && (!S.award || p.award) && (S.tab !== 'mine' || (!S.st || stOf(p, S.who === 'them' ? other() : me) === S.st)) && q.every(w => hay(p).includes(w)));
   if (S.sort === 'cheap') a.sort((x, y) => (x.price || 9) - (y.price || 9));
+  if (S.sort === 'fb') a.sort((x, y) => (y.fb?.[0] || 0) - (x.fb?.[0] || 0) || (y.fb?.[1] || 0) - (x.fb?.[1] || 0));
   if (S.sort === 'name') a.sort((x, y) => x.name.localeCompare(y.name, 'vi'));
   if (S.sort === 'rate') a.sort((x, y) => score(y) - score(x));
   if (!S.sort && S.tab === 'mine') a.sort((x, y) => atOf(y, S.who === 'them' ? other() : me) - atOf(x, S.who === 'them' ? other() : me));
@@ -119,7 +120,7 @@ function card(p) {
   <button type="button" class="bm${st === 'been' ? ' been' : ''}" data-bm="${h(p.id)}" aria-pressed="${!!st}" aria-label="${st ? (st === 'been' ? 'Đã đến ' : 'Bỏ lưu ') : 'Lưu '}${h(p.name)}">${ic(st === 'been' ? 'check' : 'mark')}</button></li>`;
 }
 const row = p => `<li><button type="button" class="row" data-id="${h(p.id)}"><b>${h(p.name)}</b><span>${h([p.addr, p.area].filter(Boolean).join(', ') || KIND[p.kind])}</span></button></li>`;
-const nFilter = () => S.use.length + S.price.length + S.style.length + S.time.length + (S.award ? 1 : 0);
+const nFilter = () => S.use.length + S.price.length + S.style.length + S.time.length + S.stars.length + (S.award ? 1 : 0);
 const press = (sel, k, v) => document.querySelectorAll(sel).forEach(b => b.setAttribute('aria-pressed', b.dataset[k] === v));
 function refresh() {
   const mineTab = S.tab === 'mine', isMap = S.view === 'map';
@@ -137,6 +138,7 @@ function refresh() {
   document.querySelectorAll('#quick [data-v],#panel [data-v]').forEach(b => b.setAttribute('aria-pressed', b.dataset.g === 'award' ? S.award : S[b.dataset.g].includes(b.dataset.v)));
   shown = filtered(); $('count').innerHTML = `<b>${shown.length}</b> quán`; if ($('pn')) $('pn').textContent = shown.length;
   const miss = S.open || S.time.length ? all().filter(p => !p.hours || isOpen(p) == null).length : 0; $('hint').hidden = !miss; $('hint').textContent = miss + ' quán chưa rõ giờ mở cửa nên không hiện ở đây.';
+  if (!miss && S.stars.length) { const k = all().filter(p => !p.fb).length; $('hint').hidden = !k; $('hint').textContent = k + ' quán chưa có điểm của khách nên không hiện ở đây.'; }
   const none = mineTab && ![...mine.values()].some(inList);
   $('list').innerHTML = shown.length ? shown.slice(0, limit).map(card).join('') : none
     ? (dbState === 'wait' ? '<li class="empty">Đang mở danh sách đã lưu</li>' : S.who === 'them' ? '<li class="empty"><h2>Bạn mình chưa lưu quán nào</h2>Khi bạn ấy lưu quán, quán sẽ hiện ở đây.</li>' : S.who === 'both' ? '<li class="empty"><h2>Chưa có quán nào cả hai cùng lưu</h2>Mở playlist của bạn mình và lưu quán bạn cũng thích.</li>' : '<li class="empty"><h2>Chưa lưu quán nào</h2>Bấm dấu lưu trên thẻ quán, hoặc tự thêm quán bạn hay ghé.<br><button type="button" class="btn" data-nav="home">Xem gợi ý</button><button type="button" class="btn pri" data-nav="add">Thêm quán</button></li>')
@@ -192,6 +194,13 @@ let seen = '';
 const friend = m => { const r = rateOf(m, other()), n = noteOf(m, other()); return r || n ? `<div class="theirs">${r ? `<b>Bạn mình chấm ${r}/5</b>` : '<b>Bạn mình ghi</b>'}${n ? `<p>${h(n)}</p>` : ''}</div>` : ''; };
 const key = id => { const m = mine.get(id); return id + '|' + (m ? [stOf(m, 'o'), stOf(m, 'g'), rateOf(m, 'o'), rateOf(m, 'g'), noteOf(m, other()), m.dishes, visitOf(m, me), m.hours, m.addr, m.name].join('|') : ''); };
 const picBig = n => `<img src="img/${n}.webp" alt="${h(credits[n - 1][3])}, ảnh minh họa"><small>Ảnh minh họa, không chụp tại quán. Ảnh: ${h(credits[n - 1][1])}</small>`;
+const plain = m => { const o = {}; for (const k in m) if (!['src', 'award', 'fb', 'img'].includes(k) && !(['hours', 'priceText', 'note'].includes(k) && !m[k])) o[k] = m[k]; return o; };
+function fbBox([r, n, good, bad, u]) {
+  return `<div class="box fb"><h2>Khách nói gì</h2><p><span class="rate">${STAR}${h(r.toFixed(1).replace('.', ','))}/5</span> từ ${n.toLocaleString('vi-VN')} đánh giá trên Google</p>
+  ${bad ? `<div class="seg" role="group" aria-label="Lọc phản hồi"><button type="button" data-fb="" aria-pressed="true">Tất cả</button><button type="button" data-fb="good" aria-pressed="false">Khen</button><button type="button" data-fb="bad" aria-pressed="false">Chê</button></div>` : ''}
+  <div class="say2" data-say="good"><b>Khen</b><p>${h(good)}</p></div>${bad ? `<div class="say2 bad" data-say="bad"><b>Chê</b><p>${h(bad)}</p></div>` : ''}
+  <small>Tóm tắt từ nhận xét công khai, xem qua <a target="_blank" rel="noopener" href="${h(u)}">Wanderlog</a>.</small></div>`;
+}
 function showDetail(id) {
   const p = find(id); if (!p) { back(); return; } seen = key(id);
   const m = mine.get(id), st = m ? stOf(m, me) : '', o = isOpen(p), g = imgs(p), city = CITY[cityOf(p)], hoursT = p.hours ? p.hours.replace(/,/g, ', ').replace(/-(?=\d)/g, ' - ').replace('00:00 - 24:00', 'Cả ngày') : '';
@@ -207,6 +216,7 @@ function showDetail(id) {
   <div class="acts">${dir ? `<a class="btn pri" target="_blank" rel="noopener" href="${h(dir)}">${ic('nav')}Chỉ đường</a>` : ''}<button type="button" class="btn" data-act="want" aria-pressed="${st === 'want'}">${ic('mark')}Muốn thử</button><button type="button" class="btn" data-act="been" aria-pressed="${st === 'been'}">${ic('check')}Đã đến</button><a class="btn" target="_blank" rel="noopener" href="${h(gm)}">${ic('ext')}Google Maps</a><a class="btn" target="_blank" rel="noopener" href="${h(real)}">${ic('pic')}Xem ảnh thật</a></div>
   ${vibe.length ? `<dl class="vibe">${vibe.map(r => `<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl>` : ''}
   ${p.note ? `<div class="box"><h2>Đôi nét về quán</h2><p>${h(p.note)}</p></div>` : ''}
+  ${p.fb ? fbBox(p.fb) : ''}
   ${p.cuisine ? `<div class="box sig">${ic(p.kind === 'c' ? 'cup' : 'bowl')}<div><small>${p.kind === 'c' ? 'Kiểu quán' : 'Món chính'}</small><b>${h(p.cuisine)}</b></div></div>` : ''}
   ${st ? `<div class="box"><h2>Ghi chép</h2><div class="f">
     ${st === 'been' ? `<div><b class="lb">Điểm của mình</b><div class="stars" role="group" aria-label="Điểm của mình, trên 5">${[1,2,3,4,5].map(i => `<button type="button" class="star" data-rate="${i}" aria-pressed="${rateOf(m, me) >= i}" aria-label="${i} điểm">${STAR}</button>`).join('')}</div></div>
@@ -242,6 +252,7 @@ $('detail').addEventListener('click', async e => {
   const b = e.target.closest('button'); if (!b) return; flush(); const act = b.dataset.act, p = find(S.sel);
   if (act === 'back') return back();
   if (b.dataset.pic) { $('big').innerHTML = picBig(+b.dataset.pic); document.querySelectorAll('.th button').forEach(x => x.setAttribute('aria-current', x === b)); return; }
+  if ('fb' in b.dataset) { const v = b.dataset.fb, x = b.closest('.fb'); x.querySelectorAll('[data-fb]').forEach(y => y.setAttribute('aria-pressed', y === b)); x.querySelectorAll('[data-say]').forEach(y => { y.hidden = !!v && y.dataset.say !== v; }); return; }
   if (b.dataset.rate) { const id = S.sel, m = mine.get(id), r = +b.dataset.rate, no = blocked(); if (no) return toast(no); if (!m || !stOf(m, me)) return; await save(id, {ratings:{[me]:rateOf(m, me) === r ? 0 : r}}).catch(() => {}); if (S.sel === id && screen === 'detail') showDetail(id); return; }
   if (act === 'want' || act === 'been') { const id = await mark(S.sel, act); if (id) { S.sel = id; setTimeout(() => { if (S.sel === id && screen === 'detail' && find(id)) { showDetail(id); refresh(); } }, 60); } }
   if (act === 'edit') showForm({...p, status:stOf(p, me) || 'want'});
@@ -410,12 +421,12 @@ function areas() {
   const l = [...new Set(picks.filter(p => p.city === S.city).map(p => p.area))].sort((a, b) => a.localeCompare(b, 'vi', {numeric:true}));
   $('area').innerHTML = `<option value="">${S.city === 'hcm' || S.city === 'hn' ? 'Tất cả quận' : 'Mọi khu vực'}</option>` + l.map(a => `<option value="${h(a)}"${a === S.area ? ' selected' : ''}>${h(a)}</option>`).join(''); $('city').value = S.city;
 }
-function clear() { Object.assign(S, {q:'', kind:'', st:'', who:'', area:'', use:[], price:[], style:[], time:[], open:false, award:false}); $('q').value = ''; areas(); limit = 24; refresh(); }
+function clear() { Object.assign(S, {q:'', kind:'', st:'', who:'', area:'', use:[], price:[], style:[], time:[], stars:[], open:false, award:false}); $('q').value = ''; areas(); limit = 24; refresh(); }
 const chip = (g, v, t, i) => `<button type="button" class="pill" data-g="${g}" data-v="${v}" aria-pressed="false">${i ? ic(i) : ''}${t}</button>`;
 const group = (i, t, g, o, m) => `<h3>${ic(i)}${t}</h3><div class="opts">${Object.entries(o).map(([k, x]) => chip(g, k, x, m?.[k])).join('')}</div>`;
 function panel(open) {
   const p = $('panel'); if (open === !p.hidden) return; p.hidden = !open; $('fold').setAttribute('aria-expanded', open); document.body.classList.toggle('filter', open);
-  if (open) { p.innerHTML = `<div class="ph"><h2>Lọc chi tiết</h2><button type="button" data-close>Thu gọn</button></div><div class="pb"><div>${group('coin', 'Giá', 'price', PRICE)}</div><div>${group('clock', 'Giờ mở cửa', 'time', TIME)}${group('award', 'Giải thưởng', 'award', {1:'Có trong Michelin'})}</div><div>${group('bowl', 'Hợp cho', 'use', USE)}</div><div>${group('leaf', 'Không gian', 'style', STYLE, STI)}</div></div><div class="pf"><span><b id="pn"></b> quán phù hợp</span><button type="button" class="link" data-clear>Xóa lựa chọn</button><button type="button" class="amber" data-close>Xem quán</button></div>`; refresh(); p.querySelector('[data-close]').focus({preventScroll:true}); }
+  if (open) { p.innerHTML = `<div class="ph"><h2>Lọc chi tiết</h2><button type="button" data-close>Thu gọn</button></div><div class="pb"><div>${group('coin', 'Giá', 'price', PRICE)}</div><div>${group('clock', 'Giờ mở cửa', 'time', TIME)}${group('mark', 'Khách chấm', 'stars', {'4.5':'Từ 4,5 sao', '4.0':'Từ 4 sao'})}${group('award', 'Giải thưởng', 'award', {1:'Có trong Michelin'})}</div><div>${group('bowl', 'Hợp cho', 'use', USE)}</div><div>${group('leaf', 'Không gian', 'style', STYLE, STI)}</div></div><div class="pf"><span><b id="pn"></b> quán phù hợp</span><button type="button" class="link" data-clear>Xóa lựa chọn</button><button type="button" class="amber" data-close>Xem quán</button></div>`; refresh(); p.querySelector('[data-close]').focus({preventScroll:true}); }
 }
 function luck() { const a = shown.length ? shown : picks.filter(p => p.city === S.city), p = a[Math.floor(Math.random() * a.length)]; if (p) { openPlace(p.id); toast('Hôm nay thử ' + p.name + ' nhé'); } }
 document.addEventListener('click', async e => {

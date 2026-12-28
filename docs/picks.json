@@ -41,6 +41,13 @@
 126,
 149,
 167
+],
+"fb": [
+4.4,
+4150,
+"Khách thích cà phê đặc sản và không gian rộng kiểu công nghiệp.",
+"Lối vào hơi khó tìm, giá cao.",
+"https://wanderlog.com/list/geoCategory/738/best-coffee-shops-and-best-cafes-in-ho-chi-minh-city"
 ]
 },
 {
@@ -77,46 +84,13 @@
 1,
 2,
 3
-]
-},
-{
-"id": "g-okkio-caffe-le-loi",
-"name": "Okkio Caffe Lê Lợi",
-"kind": "c",
-"cuisine": "Specialty",
-"addr": "120-122 Lê Lợi",
-"ward": "Bến Thành",
-"area": "Quận 1",
-"lat": 10.77251,
-"lng": 106.698962,
-"price": 2,
-"priceText": "45.000-95.000đ",
-"hours": "07:30-20:00",
-"use": [
-"lam",
-"banbe"
 ],
-"style": [
-"yen",
-"hiendai"
-],
-"note": "Phòng trên lầu, gần chợ Bến Thành.",
-"award": "",
-"src": [
-[
-"VietnamTour",
-"https://vietnamtour.in/coffee-shops-in-ho-chi-minh-city/"
-],
-[
-"MyPL",
-"https://hochiminh-vi.mypl.net/article/saigon-food-guide-vi/111527"
-]
-],
-"city": "hcm",
-"img": [
-127,
-152,
-168
+"fb": [
+4.4,
+827,
+"Quán lâu năm nép trong hẻm, hợp ăn sáng.",
+"",
+"https://wanderlog.com/list/geoCategory/1533040/best-spots-for-pho-in-ho-chi-minh-city"
 ]
 },
 {
@@ -153,6 +127,13 @@
 2,
 3,
 4
+],
+"fb": [
+4.2,
+1131,
+"Tô đầy đặn.",
+"Vài người thấy giá cao.",
+"https://wanderlog.com/list/geoCategory/1533040/best-spots-for-pho-in-ho-chi-minh-city"
 ]
 },
 {
@@ -263,6 +244,13 @@
 164,
 127,
 167
+],
+"fb": [
+4.4,
+1444,
+"Bữa sáng kiểu Âu no bụng, không gian hoài cổ.",
+"Vài người thấy giá cao.",
+"https://wanderlog.com/list/geoCategory/738/best-coffee-shops-and-best-cafes-in-ho-chi-minh-city"
 ]
 },
 {
@@ -304,6 +292,13 @@
 88,
 89,
 90
+],
+"fb": [
+4.5,
+11932,
+"Đồ ăn và phục vụ đều được khen.",
+"Vài người thấy hơi đắt, đông nên cần đặt bàn trước.",
+"https://wanderlog.com/list/geoCategory/1533040/best-spots-for-pho-in-ho-chi-minh-city"
 ]
 },
 {
@@ -339,6 +334,13 @@
 159,
 127,
 167
+],
+"fb": [
+4.6,
+3492,
+"Đồ uống và bánh chocolate đậm vị, chỗ ngồi ấm cúng.",
+"Vài người thấy đắt.",
+"https://wanderlog.com/list/geoCategory/738/best-coffee-shops-and-best-cafes-in-ho-chi-minh-city"
 ]
 },
 {
@@ -416,6 +418,13 @@
 128,
 155,
 169
+],
+"fb": [
+4.5,
+1397,
+"Cà phê ngon, nhân viên thân thiện.",
+"Vài người chê đắt, đồ ăn và chỗ ngồi không đều.",
+"https://wanderlog.com/list/geoCategory/738/best-coffee-shops-and-best-cafes-in-ho-chi-minh-city"
 ]
 },
 {
@@ -488,6 +497,13 @@
 129,
 148,
 170
+],
+"fb": [
+4.7,
+1072,
+"Cà phê đậm, nhân viên dễ mến, thiết kế hiện đại.",
+"Đôi khi phục vụ chậm.",
+"https://wanderlog.com/list/geoCategory/738/best-coffee-shops-and-best-cafes-in-ho-chi-minh-city"
 ]
 },
 {
@@ -675,6 +691,13 @@
 89,
 90,
 91
+],
+"fb": [
+4.3,
+4254,
+"Món Việt kiểu nhà nấu trong căn biệt thự cũ.",
+"",
+"https://wanderlog.com/list/geoCategory/1533040/best-spots-for-pho-in-ho-chi-minh-city"
 ]
 },
 {
@@ -710,6 +733,13 @@
 165,
 130,
 168
+],
+"fb": [
+4.6,
+3424,
+"Được khen món brunch kiểu Âu và phục vụ thân thiện.",
+"Giá cao, đôi lúc ra món chậm.",
+"https://wanderlog.com/list/geoCategory/738/best-coffee-shops-and-best-cafes-in-ho-chi-minh-city"
 ]
 },
 {
@@ -783,6 +813,13 @@
 150,
 133,
 169
+],
+"fb": [
+4.3,
+1701,
+"Không gian trên cao thoải mái, đồ ăn uống giá dễ chịu.",
+"",
+"https://wanderlog.com/list/geoCategory/738/best-coffee-shops-and-best-cafes-in-ho-chi-minh-city"
 ]
 },
 {
@@ -969,6 +1006,13 @@
 4,
 5,
 6
+],
+"fb": [
+4.2,
+5954,
+"Quán rộng, tô đầy đặn, bán miến gà và phở gà từ lâu.",
+"",
+"https://wanderlog.com/list/geoCategory/1533040/best-spots-for-pho-in-ho-chi-minh-city"
 ]
 },
 {
@@ -1205,6 +1249,13 @@
 5,
 6,
 7
+],
+"fb": [
+4.2,
+6098,
+"Phở kiểu Nam được nhiều người chuộng, đông từ sáng đến khuya.",
+"",
+"https://wanderlog.com/list/geoCategory/1533040/best-spots-for-pho-in-ho-chi-minh-city"
 ]
 },
 {
@@ -1860,6 +1911,13 @@
 8,
 9,
 10
+],
+"fb": [
+4.3,
+4333,
+"Phở kiểu Nam, phục vụ tốt, giá hợp lý.",
+"",
+"https://wanderlog.com/list/geoCategory/1533040/best-spots-for-pho-in-ho-chi-minh-city"
 ]
 },
 {
@@ -2080,6 +2138,13 @@
 "img": [
 58,
 59
+],
+"fb": [
+4.1,
+883,
+"Bò lá lốt mềm, là món được gọi nhiều.",
+"Có người thấy chưa đúng như kỳ vọng.",
+"https://wanderlog.com/list/geoCategory/1533040/best-spots-for-pho-in-ho-chi-minh-city"
 ]
 },
 {
@@ -2229,6 +2294,13 @@
 9,
 10,
 11
+],
+"fb": [
+4.2,
+359,
+"Đông nhưng ra món nhanh.",
+"Nước dùng khá béo.",
+"https://wanderlog.com/list/geoCategory/1533040/best-spots-for-pho-in-ho-chi-minh-city"
 ]
 },
 {
@@ -2828,6 +2900,13 @@
 94,
 95,
 96
+],
+"fb": [
+4.3,
+1520,
+"Món Việt quen thuộc được làm theo hướng sang trọng.",
+"",
+"https://wanderlog.com/list/geoCategory/1533040/best-spots-for-pho-in-ho-chi-minh-city"
 ]
 },
 {
@@ -3452,6 +3531,13 @@
 111,
 112,
 113
+],
+"fb": [
+4.1,
+2368,
+"Món đường phố làm theo kiểu cao cấp.",
+"",
+"https://wanderlog.com/list/geoCategory/1533040/best-spots-for-pho-in-ho-chi-minh-city"
 ]
 },
 {
@@ -3763,6 +3849,13 @@
 152,
 139,
 171
+],
+"fb": [
+4.7,
+1946,
+"Không gian xưa, cà phê trứng và cà phê đậu phộng được thích.",
+"Chỉ nhận tiền mặt, không có điều hòa.",
+"https://wanderlog.com/list/geoCategory/16884/best-coffee-shops-and-best-cafes-in-da-nang"
 ]
 },
 {
@@ -3882,6 +3975,13 @@
 161,
 133,
 169
+],
+"fb": [
+4.5,
+1578,
+"Không gian nhiều tầng đẹp, đồ uống ngon, nhân viên thân thiện.",
+"Ít ổ cắm, bánh bình thường.",
+"https://wanderlog.com/list/geoCategory/16884/best-coffee-shops-and-best-cafes-in-da-nang"
 ]
 },
 {
@@ -4803,6 +4903,13 @@
 154,
 139,
 171
+],
+"fb": [
+4.3,
+2551,
+"Khách thích hồ cá koi và khu vườn.",
+"Cà phê ở mức bình thường, ghế thấp.",
+"https://wanderlog.com/list/geoCategory/16884/best-coffee-shops-and-best-cafes-in-da-nang"
 ]
 },
 {
@@ -4887,6 +4994,13 @@
 90,
 91,
 92
+],
+"fb": [
+4.7,
+7693,
+"Món Việt đúng vị được khen nhiều.",
+"Đôi khi phục vụ chậm, bánh xèo hơi ít nhân.",
+"https://wanderlog.com/list/geoCategory/74003/where-to-eat-best-restaurants-in-da-nang"
 ]
 },
 {
@@ -5038,6 +5152,13 @@
 155,
 142,
 172
+],
+"fb": [
+4.1,
+10260,
+"Cà phê cốt dừa và chỗ ngồi nhìn sông được thích.",
+"Giờ cao điểm đông và chậm.",
+"https://wanderlog.com/list/geoCategory/16884/best-coffee-shops-and-best-cafes-in-da-nang"
 ]
 },
 {
@@ -5078,6 +5199,13 @@
 "img": [
 22,
 23
+],
+"fb": [
+4.3,
+10930,
+"Bánh giòn và nước chấm được yêu thích.",
+"Quán đông, khá lộn xộn.",
+"https://wanderlog.com/list/geoCategory/74003/where-to-eat-best-restaurants-in-da-nang"
 ]
 },
 {
@@ -5238,6 +5366,13 @@
 92,
 93,
 70
+],
+"fb": [
+4.4,
+1083,
+"Cơm nhà trong không gian xưa.",
+"Vài món không đều tay hoặc hơi nhiều dầu.",
+"https://wanderlog.com/list/geoCategory/74003/where-to-eat-best-restaurants-in-da-nang"
 ]
 },
 {
@@ -5353,42 +5488,6 @@
 31,
 32,
 33
-]
-},
-{
-"id": "g-dn-ikigai-garden-cafe",
-"city": "dn",
-"name": "Ikigai Garden Cafe",
-"kind": "c",
-"cuisine": "Cà phê sân vườn",
-"addr": "60 Nguyễn Chí Thanh",
-"ward": "Hải Châu",
-"area": "Hải Châu",
-"lat": 16.074022,
-"lng": 108.220639,
-"price": 2,
-"priceText": "",
-"hours": "",
-"use": [
-"lam",
-"banbe"
-],
-"style": [
-"cay",
-"yen"
-],
-"note": "Không gian vườn, nên gọi hỏi giờ trước khi đi.",
-"award": "",
-"src": [
-[
-"Roavara",
-"https://roavara.com/best-cafes-in-da-nang/"
-]
-],
-"img": [
-157,
-126,
-168
 ]
 },
 {
@@ -5631,6 +5730,13 @@
 70,
 94,
 95
+],
+"fb": [
+4.3,
+14208,
+"Chỗ ngồi ven sông, nhân viên chu đáo.",
+"Có người gặp món nguội, phục vụ không đều.",
+"https://wanderlog.com/list/geoCategory/74003/where-to-eat-best-restaurants-in-da-nang"
 ]
 },
 {
@@ -5918,6 +6024,13 @@
 103,
 104,
 105
+],
+"fb": [
+4.6,
+1921,
+"Bít tết và phục vụ được khen.",
+"Món phụ nhỏ, giá cao.",
+"https://wanderlog.com/list/geoCategory/74003/where-to-eat-best-restaurants-in-da-nang"
 ]
 },
 {
@@ -5959,6 +6072,13 @@
 109,
 110,
 111
+],
+"fb": [
+4.8,
+817,
+"Các món Ý pha Việt sáng tạo, phục vụ tốt.",
+"Vài món vị chưa đều.",
+"https://wanderlog.com/list/geoCategory/74003/where-to-eat-best-restaurants-in-da-nang"
 ]
 },
 {
@@ -6073,6 +6193,13 @@
 104,
 105,
 106
+],
+"fb": [
+3.7,
+4280,
+"Bò nướng than tại bàn được thích.",
+"Khói nhiều, thông gió kém, chưa sạch.",
+"https://wanderlog.com/list/geoCategory/74039/where-to-eat-best-restaurants-in-nha-trang"
 ]
 },
 {
@@ -6862,6 +6989,13 @@
 165,
 139,
 171
+],
+"fb": [
+4.8,
+6982,
+"Không gian ấm cúng, cà phê và brunch ngon.",
+"Vài món hơi nhạt.",
+"https://wanderlog.com/list/geoCategory/74039/where-to-eat-best-restaurants-in-nha-trang"
 ]
 },
 {
@@ -6985,7 +7119,7 @@
 "style": [
 "view"
 ],
-"note": "Tôm hùm và hải sản nướng, đối diện biển.",
+"note": "Tôm hùm và hải sản nướng, đối diện biển. Google đang ghi tạm đóng cửa, nên gọi trước.",
 "award": "",
 "src": [
 [
@@ -7001,6 +7135,13 @@
 78,
 79,
 80
+],
+"fb": [
+4.1,
+1308,
+"Hải sản tươi, nhìn ra biển.",
+"Giá cao, phục vụ không đều.",
+"https://wanderlog.com/list/geoCategory/74039/where-to-eat-best-restaurants-in-nha-trang"
 ]
 },
 {
@@ -7146,6 +7287,13 @@
 87,
 85,
 86
+],
+"fb": [
+3.9,
+273,
+"Hải sản tươi, đúng chất địa phương.",
+"Có người chê giá cao và vệ sinh.",
+"https://wanderlog.com/list/geoCategory/74039/where-to-eat-best-restaurants-in-nha-trang"
 ]
 },
 {
@@ -7321,39 +7469,6 @@
 ]
 },
 {
-"id": "g-nt-lanterns",
-"city": "nt",
-"name": "Lanterns",
-"kind": "r",
-"cuisine": "Món Việt",
-"addr": "30A Nguyễn Thiện Thuật",
-"ward": "Nha Trang",
-"area": "Trung tâm Nha Trang",
-"lat": 12.236012,
-"lng": 109.194075,
-"price": 2,
-"priceText": "",
-"hours": "07:00-22:00",
-"use": [
-"banbe",
-"giadinh"
-],
-"style": [],
-"note": "Món miền Trung, hợp gọi ăn chung.",
-"award": "",
-"src": [
-[
-"Alma Resort",
-"https://www.alma-resort.com/best-restaurants-in-nha-trang/"
-]
-],
-"img": [
-96,
-88,
-89
-]
-},
-{
 "id": "g-nt-numbersix-kohi",
 "city": "nt",
 "name": "Numbersix Kohi",
@@ -7431,6 +7546,13 @@
 88,
 89,
 90
+],
+"fb": [
+4.6,
+4483,
+"Khách thích hồ sen, tiết mục văn nghệ và giá hợp lý.",
+"Đồ ăn bị chê bình thường.",
+"https://wanderlog.com/list/geoCategory/74039/where-to-eat-best-restaurants-in-nha-trang"
 ]
 },
 {
@@ -7539,6 +7661,13 @@
 81,
 82,
 83
+],
+"fb": [
+4.4,
+466,
+"Không gian ven sông hợp gia đình.",
+"Giá cao hơn mặt bằng, vài món chưa tốt.",
+"https://wanderlog.com/list/geoCategory/74039/where-to-eat-best-restaurants-in-nha-trang"
 ]
 },
 {
@@ -7656,6 +7785,13 @@
 111,
 112,
 113
+],
+"fb": [
+4.2,
+11089,
+"Sát biển, sôi động, cocktail ngon.",
+"Đồ uống đắt, đông và phục vụ chậm.",
+"https://wanderlog.com/list/geoCategory/74039/where-to-eat-best-restaurants-in-nha-trang"
 ]
 },
 {
@@ -7927,6 +8063,13 @@
 130,
 168,
 158
+],
+"fb": [
+4.4,
+17724,
+"Cà phê trứng và nhân viên được khen.",
+"Quán đông và ồn.",
+"https://wanderlog.com/list/geoCategory/359/best-coffee-shops-and-best-cafes-in-hanoi"
 ]
 },
 {
@@ -8005,6 +8148,13 @@
 169,
 158,
 133
+],
+"fb": [
+4.6,
+4958,
+"Cà phê trứng ngon, nhìn ra hồ.",
+"Chỗ ngồi chật và ồn.",
+"https://wanderlog.com/list/geoCategory/359/best-coffee-shops-and-best-cafes-in-hanoi"
 ]
 },
 {
@@ -8084,6 +8234,13 @@
 158,
 136,
 170
+],
+"fb": [
+4.3,
+3243,
+"Tầng trên cùng nhìn hồ rất thích.",
+"Khá ồn, pha đồ uống chậm.",
+"https://wanderlog.com/list/geoCategory/359/best-coffee-shops-and-best-cafes-in-hanoi"
 ]
 },
 {
@@ -8128,6 +8285,13 @@
 90,
 91,
 92
+],
+"fb": [
+4.0,
+4306,
+"Cơm nhà kiểu Bắc và không gian được thích.",
+"Có người thấy phục vụ vội.",
+"https://wanderlog.com/list/geoCategory/354/where-to-eat-best-restaurants-in-hanoi"
 ]
 },
 {
@@ -8164,6 +8328,13 @@
 139,
 171,
 158
+],
+"fb": [
+4.7,
+1859,
+"Không gian xưa, đồ uống sáng tạo.",
+"Vài người thấy cà phê nhạt, bánh chưa giòn.",
+"https://wanderlog.com/list/geoCategory/359/best-coffee-shops-and-best-cafes-in-hanoi"
 ]
 },
 {
@@ -8246,6 +8417,13 @@
 140,
 157,
 167
+],
+"fb": [
+4.7,
+1232,
+"Cà phê đặc sản và đồ uống cốt dừa được khen.",
+"Quán nhỏ, phải leo cầu thang.",
+"https://wanderlog.com/list/geoCategory/359/best-coffee-shops-and-best-cafes-in-hanoi"
 ]
 },
 {
@@ -8797,6 +8975,13 @@
 150,
 129,
 169
+],
+"fb": [
+4.8,
+4846,
+"Trang trí bằng đồ tái chế, nhân viên thân thiện.",
+"Lối vào khó tìm.",
+"https://wanderlog.com/list/geoCategory/359/best-coffee-shops-and-best-cafes-in-hanoi"
 ]
 },
 {
@@ -8877,6 +9062,13 @@
 14,
 15,
 16
+],
+"fb": [
+4.3,
+5698,
+"Nước dùng đậm, giá mềm, ra món nhanh.",
+"Phải xếp hàng, nhân viên ít niềm nở.",
+"https://wanderlog.com/list/geoCategory/354/where-to-eat-best-restaurants-in-hanoi"
 ]
 },
 {
@@ -9247,6 +9439,13 @@
 145,
 152,
 172
+],
+"fb": [
+4.3,
+7122,
+"Tường dán đầy giấy nhớ là điểm vui nhất.",
+"Đồ ăn bình thường, tầng trên hơi tối.",
+"https://wanderlog.com/list/geoCategory/359/best-coffee-shops-and-best-cafes-in-hanoi"
 ]
 },
 {
@@ -9323,6 +9522,13 @@
 70,
 94,
 95
+],
+"fb": [
+4.3,
+1807,
+"Không gian nghệ thuật, món nấu kỹ.",
+"Giá cao, vài món chưa ấn tượng.",
+"https://wanderlog.com/list/geoCategory/354/where-to-eat-best-restaurants-in-hanoi"
 ]
 },
 {
@@ -9539,6 +9745,13 @@
 "img": [
 59,
 58
+],
+"fb": [
+4.4,
+5333,
+"Thịt nướng nhiều, nem ngon.",
+"Vài người thấy nước chấm ngọt, chỗ ngồi chưa sạch.",
+"https://wanderlog.com/list/geoCategory/354/where-to-eat-best-restaurants-in-hanoi"
 ]
 },
 {
@@ -9724,6 +9937,13 @@
 "img": [
 59,
 58
+],
+"fb": [
+4.1,
+12436,
+"Bún chả nổi tiếng, thịt nướng ngon, giá mềm.",
+"Đông khách du lịch, có người thấy bình thường.",
+"https://wanderlog.com/list/geoCategory/354/where-to-eat-best-restaurants-in-hanoi"
 ]
 },
 {
@@ -9838,6 +10058,13 @@
 109,
 110,
 111
+],
+"fb": [
+4.5,
+2112,
+"Nhân viên chu đáo, không gian riêng.",
+"Vài người thấy món bình thường so với giá, tráng miệng quá ngọt.",
+"https://wanderlog.com/list/geoCategory/354/where-to-eat-best-restaurants-in-hanoi"
 ]
 },
 {
@@ -10207,6 +10434,13 @@
 169,
 166,
 129
+],
+"fb": [
+4.6,
+7686,
+"Mở suốt ngày đêm, sân ngồi thoải mái.",
+"Khẩu phần nhỏ, vài món kết hợp hơi lạ.",
+"https://wanderlog.com/list/geoCategory/359/best-coffee-shops-and-best-cafes-in-hanoi"
 ]
 },
 {
@@ -10774,6 +11008,13 @@
 110,
 111,
 112
+],
+"fb": [
+4.4,
+1046,
+"Món chính đậm vị, nhân viên thân thiện.",
+"Một khách gần đây thấy chất lượng giảm.",
+"https://wanderlog.com/list/geoCategory/354/where-to-eat-best-restaurants-in-hanoi"
 ]
 },
 {
@@ -10980,6 +11221,13 @@
 164,
 127,
 167
+],
+"fb": [
+4.7,
+6019,
+"Khách khen không gian rộng, mát, nhân viên thân thiện, cà phê trứng và tiramisu.",
+"Lúc đông khá ồn, vài món bị chê đắt hoặc khô.",
+"https://wanderlog.com/place/details/2357874/the-running-bean-hồ-tùng-mậu-coffee-and-brunch"
 ]
 },
 {
