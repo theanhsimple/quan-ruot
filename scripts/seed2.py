@@ -6,7 +6,7 @@ SRC={'dn':{'1':['Michelin Guide','https://guide.michelin.com/kr/ko/da-nang-regio
 'nt':{'S':['Sen Spa Nha Trang','https://senspanhatrang.com/en/dinner-in-nha-trang/'],'B':['BestPrice Travel','https://www.bestpricetravel.com/travel-guide/best-restaurants-in-nha-trang-113.html'],'Y':['Seayou Travel','https://seayoutravel.vn/en/nha-trang-restaurant-vietnam/'],'L':['Alma Resort','https://www.alma-resort.com/best-restaurants-in-nha-trang/'],'W':['VinWonders','https://vinwonders.com/vi/wonderpedia/news/top-21-dia-diem-an-uong-nha-trang-ngon-nuc-tieng-gan-xa/'],'K':['VietnamSpot','https://vietnamspot.ru/en/blog/nha-trang-cafes'],'P':['Vinpearl','https://vinpearl.com/vi/diem-danh-14-quan-cafe-dep-o-nha-trang-hut-khach-nhat'],'Q':['Toplist','https://toplist.vn/top-list/cafe-yen-tinh-dep-nhat-nha-trang-32074.htm']},
 'hn':{'M':['Michelin Guide 2026','https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-guide-vietnam-2026'],'G':['CityGuide','https://cityguide.vn/en/hanoi/article/michelin-starred-restaurants-in-hanoi-the-complete-2026-guide-1a680ba2-2bc7-4d67-96db-c75f35bf6e6a'],'T':['Vietnam Trip Notes','https://vietnamtripnotes.com/blog/hanoi-michelin-starred/'],'N':['VietNamNet','https://vietnamnet.vn/5-quan-pho-ga-michelin-o-ha-noi-co-noi-bi-che-dat-van-dong-kin-khach-2528394.html'],'E':['VnExpress','https://e.vnexpress.net/news/travel/food-recipes/weekend-guide-to-hanoi-s-michelin-pho-eateries-5084977.html'],'W':['VinWonders','https://vinwonders.com/vi/bai-viet-du-lich/quan-an-ngon-ha-noi/'],'P':['Vinpearl','https://vinpearl.com/vi/quan-an-ngon-ha-noi'],'B':['BUTL','https://butl.vn/nha-hang-michelin-o-ha-noi/'],'O':['Michelin Guide Hà Nội','https://guide.michelin.com/kr/ko/ha-noi/restaurants'],'F':['Flavors of Hanoi','https://flavorsofhanoi.com/?p=9041'],'I':['Michelin Guide','https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/1946-cua-bac'],'R':['VinWonders','https://vinwonders.com/vi/wonderpedia/news/cafe-trung-ha-noi/'],'V':['VinWonders','https://vinwonders.com/vi/bai-viet-du-lich/quan-cafe-view-dep-ha-noi/'],'Y':['VinWonders','https://vinwonders.com/vi/bai-viet-du-lich/quan-cafe-yen-tinh-o-ha-noi/'],'L':['Vinpearl','https://vinpearl.com/vi/quan-cafe-lam-viec-o-ha-noi'],'S':['VietnamSpot','https://vietnamspot.ru/en/blog/hanoi-cafes'],'X':['VnExpress','https://e.vnexpress.net/photo/places/from-filter-to-pour-over-7-of-hanois-best-cafes-5063845.html'],'K':['Vietcetera','https://vietcetera.com/vn/5-quan-cafe-o-ha-noi-de-deep-work-mua-he-nay']}}
 A=json.load(open('site/picks.json'))
-A=[x for x in A if x.get('city','hcm')=='hcm']
+A=[x for x in A if x.get('city','hcm')=='hcm' and x['id']!='g-the-running-bean']
 for x in A: x['city']='hcm'
 for c,sf in(('dn','dn'),('nt','nt'),('hn','hn'),('dn','dn2')):
     b=load('base_'+c);o=[]
@@ -32,6 +32,9 @@ for x in A:
     x['img']=list(dict.fromkeys(x['img']))
 assert len({x['id'] for x in A})==len(A)
 import fixes;fixes.apply(A)
+for x in fixes.EXTRA:
+    if not x['ward']: x['ward'],x['area']=load('base_'+x['city']).ward(x['lng'],x['lat'])
+    A.append(x)
 json.dump(A,open('site/picks.json','w'),ensure_ascii=False,indent=0)
 from collections import Counter
 print(len(A),Counter((x['city'],x['kind']) for x in A),Counter((x['city'],x['area']) for x in A if x['city']!='hcm'),n)

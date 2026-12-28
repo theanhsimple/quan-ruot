@@ -71,3 +71,7 @@ def apply(A):
         for k in ('hours','priceText','addr','award','lat','lng','ward','area'):
             if k in f and (f[k] or k=='award'): x[k]=f[k]
         x['src']=x['src']+[q for q in f['src'] if q[1] not in {z[1] for z in x['src']}]
+# Quán người dùng nhắc tới, thêm sau cùng để ảnh của quán cũ không đổi
+EXTRA=[
+dict(id='g-the-running-bean',name='The Running Bean',kind='c',cuisine='Cafe và brunch',addr='115 Hồ Tùng Mậu',ward='Sài Gòn',area='Quận 1',lat=10.772886,lng=106.703302,price=2,priceText='',hours='07:30-22:00',use=['banbe','khach'],style=['hiendai'],note='Cà phê và brunch ở trung tâm. Có thêm chi nhánh ở Mạc Thị Bưởi.',award='',src=[['Funliday','https://www.funliday.com/pois/27772937'],['Toplist','https://toplist.vn/top-list/quan-ca-phe-co-menu-brunch-sang-chanh-tai-sai-gon-40656.htm']],city='hcm',img=[164,127,167]),
+dict(id='g-hn-the-running-bean',city='hn',name='The Running Bean',kind='c',cuisine='Cafe và brunch',addr='13 Ngô Thì Nhậm',ward='',area='',lat=21.017641,lng=105.853053,price=2,priceText='',hours='08:00-22:00',use=['banbe','khach'],style=['hoaico'],note='Brunch và cà phê trong nhà kiểu biệt thự Pháp.',award='',src=[['Trvlogue','https://www.trvlogue.com/en/hanoi-the-running-bean-brunch']],img=[164,127,167])]
