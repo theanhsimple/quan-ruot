@@ -198,8 +198,8 @@ const plain = m => { const o = {}; for (const k in m) if (!['src', 'award', 'fb'
 function fbBox([r, n, good, bad, u]) {
   return `<div class="box fb"><h2>Khách nói gì</h2><p><span class="rate">${STAR}${h(r.toFixed(1).replace('.', ','))}/5</span> từ ${n.toLocaleString('vi-VN')} đánh giá trên Google</p>
   ${bad ? `<div class="seg" role="group" aria-label="Lọc phản hồi"><button type="button" data-fb="" aria-pressed="true">Tất cả</button><button type="button" data-fb="good" aria-pressed="false">Khen</button><button type="button" data-fb="bad" aria-pressed="false">Chê</button></div>` : ''}
-  <div class="say2" data-say="good"><b>Khen</b><p>${h(good)}</p></div>${bad ? `<div class="say2 bad" data-say="bad"><b>Chê</b><p>${h(bad)}</p></div>` : ''}
-  <small>Tóm tắt từ nhận xét công khai, xem qua <a target="_blank" rel="noopener" href="${h(u)}">Wanderlog</a>.</small></div>`;
+  ${good ? `<div class="say2" data-say="good"><b>Khen</b><p>${h(good)}</p></div>` : ''}${bad ? `<div class="say2 bad" data-say="bad"><b>Chê</b><p>${h(bad)}</p></div>` : ''}
+  <small>${good ? 'Tóm tắt từ nhận xét công khai, xem qua' : 'Chưa có nhận xét để tóm tắt. Điểm xem qua'} <a target="_blank" rel="noopener" href="${h(u)}">Wanderlog</a>.</small></div>`;
 }
 function showDetail(id) {
   const p = find(id); if (!p) { back(); return; } seen = key(id);

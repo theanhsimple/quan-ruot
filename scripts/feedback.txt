@@ -57,3 +57,60 @@ g-nt-champa-garden|4.4|466|Không gian ven sông hợp gia đình. Giá cao hơn
 g-nt-oc-xuan-anh|3.9|273|Hải sản tươi, đúng chất địa phương. Có người chê giá cao và vệ sinh.
 g-nt-alpaca-homestyle-cafe|4.8|6982|Không gian ấm cúng, cà phê và brunch ngon. Vài món hơi nhạt.
 g-nt-costa-seafood|4.1|1308|Hải sản tươi, nhìn ra biển. Giá cao, phục vụ không đều.
+@https://wanderlog.com/list/geoCategory/747/best-places-to-eat-in-ho-chi-minh-city
+g-the-deck-saigon|4.4|3628|Ngồi sát sông ngắm hoàng hôn đẹp, nhân viên chu đáo. Món không đều tay, giá món chính cao.
+g-banh-mi-huynh-hoa|4.1|7880|Ổ bánh rất to, nhân đầy và đậm vị. Phải xếp hàng lâu, giá cao, ăn dễ ngấy.
+g-la-villa|4.5|1055|Món Pháp chỉn chu, phục vụ ấm áp, tặng nhiều món khai vị nhỏ. Vài người thấy chưa đáng giá tiền.
+g-quince-saigon|4.7|1190|Món nướng củi ngon, phục vụ chu đáo. Giá cao, có người thấy bị giục vì giới hạn giờ ngồi.
+g-hoa-tuc|4.5|2581|Quán nép trong sân đẹp, món Việt tươi, nhân viên thân thiện. Vài món hơi nhạt, có lúc phục vụ lạnh nhạt.
+g-banh-xeo-46a|3.8|2081|Bánh xèo to, giòn, đáng tiền. Hơi nhiều dầu, có người khó chịu vì tính thêm tiền bánh tráng.
+@https://wanderlog.com/list/geoCategory/755/michelin-star-restaurants-in-ho-chi-minh-city
+g-akuna|4.3|202|Món trình bày như sân khấu, nhìn ra sông, phục vụ tận tình. Có khách thấy mặn và quá đắt.
+g-long-trieu|4.4|135|Dim sum và xá xíu ngon, phục vụ chỉn chu. Vài người thấy vị hơi nhẹ so với giá.
+g-coco-dining|4.6|466|Thực đơn nếm thử có câu chuyện, trình bày đẹp, phục vụ tốt. Có khách thấy món chưa có chiều sâu.
+g-sol-kitchen-bar|4.9|5437|
+g-ciel|4.8|253|
+g-the-monkey-gallery-dining|4.6|590|
+g-rice-field|4.0|1491|Sân thượng ấm cúng, nhân viên nhiệt tình. Có người chê chỗ ngồi chưa sạch, nhầm món và nhầm hóa đơn.
+@https://wanderlog.com/place/details/4783915
+g-grandmum-cafe|4.8|328|Cà phê chất lượng, không gian hoài cổ ấm cúng, nhân viên am hiểu. Quán hơi khó tìm.
+@https://wanderlog.com/place/details/2335412
+g-the-hummingbird|4.6|754|Cà phê đậm, bánh ngon, chỗ thoáng và hợp ngồi làm việc. Phục vụ có lúc chậm, bánh hết sớm.
+@https://wanderlog.com/list/geoCategory/72219/most-popular-restaurants-in-da-nang
+g-dn-nen-danang|4.4|433|Món sáng tạo từ nguyên liệu địa phương, kể chuyện hay, phục vụ chu đáo. Chỉ có thực đơn cố định và giá khá cao.
+g-dn-bun-bo-ba-dieu|4.2|500|Nước dùng đậm, tô đầy đặn, ra món nhanh. Quán nhỏ và đông, phục vụ hơi cộc.
+g-dn-moc-quan-seafood|4.8|32137|Hải sản tươi sống, không khí vui, nhân viên bóc vỏ giúp. Rất đông, không đặt trước thì chờ lâu.
+@https://wanderlog.com/list/geoCategory/792076/best-vietnamese-foods-and-restaurants-in-da-nang
+g-dn-que-xua|4.1|1919|Mì Quảng và nước chấm được khen. Có người thấy phần ít, phục vụ chưa nhiệt tình.
+g-dn-an-thoi|4.8|8332|Tôm rang tỏi, bánh xèo ngon, nhân viên thân thiện. Thường phải chờ bàn lâu.
+@https://wanderlog.com/list/geoCategory/74003/where-to-eat-best-restaurants-in-da-nang
+g-dn-mi-quang-1a|4.0|2179|Mì đậm đà, giá dễ chịu. Có người thấy nhạt và phần hơi ít.
+@https://wanderlog.com/list/geoCategory/16920/cafes
+g-nt-jungle-coffee|4.7|540|Nhiều cây xanh, yên tĩnh, cà phê muối và đồ ngọt ngon.
+g-nt-iced-coffee-simply-original|4.3|1332|Có máy lạnh, cà phê và phục vụ tốt.
+g-nt-an-cafe|4.2|1572|Sân vườn thư giãn, có cả món Việt. Phục vụ chậm, hồ cá chưa được chăm.
+g-nt-cafe-hon-kien|4.8|2178|
+g-nt-kafe-mokuzo|4.4|494|Trên đồi, nhìn rộng, nhiều góc kiểu Nhật để chụp. Đồ uống hơi đắt.
+g-nt-cafe-culture-brunch-club|4.8|1711|Phần ăn lớn, bữa sáng kiểu Anh ngon, nhân viên thân thiện. Giá cao hơn mặt bằng.
+g-nt-k-cafe|4.9|498|Espresso đậm, có pha tay, nhân viên thân thiện, hợp ngồi làm việc.
+g-nt-ola-cafe|4.5|1306|Trang trí lên ảnh đẹp, cà phê dừa và trà ổi ngon. Có lúc đông.
+g-nt-sol-coffee-desserts|4.4|878|Rộng rãi kiểu nhà Hàn, cà phê crème brûlée và bánh ngon. Có người phàn nàn về nhân viên.
+g-nt-yen-coffee-n-more|4.5|452|Ấm cúng, giá hợp lý, cà phê dừa ngon. Vài người thấy đồ uống dưới mức mong đợi.
+g-nt-artisan-cafe-eatery|4.8|1680|Nội thất đẹp, nhân viên chu đáo, bữa sáng ngon. Vài món hơi nhạt.
+g-nt-nha-he|4.8|1316|Thoáng, thư thái, cà phê ngon, giá dễ chịu. Có khách thấy hơi bụi, chưa hợp cà phê trứng.
+@https://wanderlog.com/list/geoCategory/792112/best-vietnamese-foods-and-restaurants-in-nha-trang
+g-nt-galangal|4.2|2609|Món Việt đúng vị, giá hợp lý, hợp đi cả nhà. Có khách không hợp khẩu vị.
+g-nt-lang-ngon|4.5|3573|Không gian ngoài trời mộc mạc, có biểu diễn. Phục vụ có lúc chậm và thiếu niềm nở.
+g-nt-yen-s-restaurant|4.1|1499|Sạch sẽ, gọn gàng, món Việt dễ ăn. Có người thấy món bình thường so với giá.
+@https://wanderlog.com/list/geoCategory/1818455/best-casual-restaurants-in-nha-trang
+g-nt-hai-san-thanh-suong|4.4|5413|Hải sản chất lượng, giá tốt, nhân viên nói được tiếng Anh.
+g-nt-la-cala|4.6|2824|Pizza giòn, lasagna ngon, phục vụ nhanh và thân thiện.
+g-nt-pizza-4p-s-nha-trang|4.9|15429|
+g-nt-red-gate-bakery-cafe|4.7|325|Bánh bagel kiểu New York được ưa chuộng cho bữa sáng.
+g-nt-bun-ca-min|4.3|705|
+@https://wanderlog.com/list/geoCategory/366/best-places-to-eat-in-hanoi
+g-hn-pho-10-ly-quoc-su|4.1|12676|Nước dùng trong, ra món nhanh. Xếp hàng dài, lối vào lộn xộn.
+@https://wanderlog.com/list/geoCategory/1861409/coffee-roasters
+g-hn-tranquil-books-coffee|4.7|2228|Nhiều sách, ấm cúng, phục vụ thân thiện. Đồ uống hơi đắt, lối vào hẹp.
+@https://wanderlog.com/list/geoCategory/359/best-coffee-shops-and-best-cafes-in-hanoi
+g-hn-ca-phe-duy-tri|4.5|592|Cà phê đậm, sữa chua cà phê ngon. Chỗ chật và có khói thuốc.

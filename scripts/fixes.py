@@ -65,6 +65,15 @@ a(d+'gozar-coffee-kitchen','06:30-22:00',W+'3254558/gozar-coffee',addr='107 Hoà
 a(h+'xofa-cafe-bistro','00:00-24:00',V+'xofa-cafe-noi-tru-chan-am-ap-moi-khi-dem-ve-12170',priceText='49.000-79.000đ')
 Q=V+'quan-cafe-dep-o-da-nang-12784'
 a(d+'trinh-ca-phe','',Q,priceText='35.000-47.000đ');a(d+'wonderlust','',Q,priceText='35.000-65.000đ')
+T5=g+'nt-'
+a(g+'nom-dining','T3-CN 17:00-23:00',['Trvlogue','https://www.trvlogue.com/en/nom-dining-ho-chi-minh-review'],priceText='3.280.000đ/người, chưa thuế phí')
+a(h+'blackbird-coffee','07:00-21:00',V+'blackbird-coffee-ha-noi-21454',priceText='35.000-85.000đ')
+a(h+'lamai-garden','T2-T6 18:30-23:00',['TableCheck','https://www.tablecheck.com/lamai-garden-vietnam/reserve'])
+a(h+'press-club','07:00-23:00',W+'1077471')
+a(d+'cong-ca-phe-bach-dang','07:00-23:30',V+'cung-cong-cafe-cn-da-nang-tim-hieu-ve-mot-ha-noi-xua-cu-1841',priceText='20.000-60.000đ')
+a(d+'trinh-ca-phe','06:30-01:30',Q,['Danang Fantasticity','https://danangfantasticity.com/coffee-shop/trinh-cafe-25-pham-hong-thai-street'],priceText='35.000-47.000đ')
+a(T5+'banh-beo-be-tu','12:00-21:00',['VinWonders','https://vinwonders.com/vi/wonderpedia/news/banh-beo-nha-trang/'],priceText='10.000-22.000đ')
+a(T5+'bo-de-sao','06:30-20:00',['Spinach','https://spinach.guide/venues/am-thuc-chay-bo-e-sao-190759/'])
 def apply(A):
     B={x['id']:x for x in A}
     for i,f in H.items():
@@ -87,4 +96,5 @@ def feedback(A):
             i,r,n,t=l.split('|')
             if i in B: a=re.split(r'(?<=\.) ',t,maxsplit=1);B[i]['fb']=[float(r),int(n),a[0],a[1] if len(a)>1 else '',u]
     if 'g-nt-costa-seafood' in B: B['g-nt-costa-seafood']['note']+=' Google đang ghi tạm đóng cửa, nên gọi trước.'
+    if 'g-nt-yen-s-restaurant' in B: B['g-nt-yen-s-restaurant']['note']+=' Google đang ghi tạm đóng cửa, nên gọi trước.'
     A[:]=[x for x in A if x['id'] not in CLOSED]
