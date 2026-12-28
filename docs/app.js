@@ -47,7 +47,7 @@ function isOpen(p) {
 
 /* ---------- dữ liệu ---------- */
 const cityOf = p => p.city ?? ((p.lat != null && Object.keys(CITY).find(k => { const b = CITY[k].in; return p.lng > b[0] && p.lng < b[2] && p.lat > b[1] && p.lat < b[3]; })) || (p.lat == null ? 'hcm' : ''));
-const all = () => S.tab === 'mine' ? [...mine.keys()].map(find).filter(p => S.view === 'list' || cityOf(p) === S.city) : picks.filter(p => p.city === S.city).map(p => mine.has(p.id) ? {...p, ...mine.get(p.id)} : p);
+const all = () => S.tab === 'mine' ? [...mine.keys()].map(find).filter(p => inList(p) && (S.view === 'list' || cityOf(p) === S.city)) : picks.filter(p => p.city === S.city).map(p => mine.has(p.id) ? {...p, ...mine.get(p.id)} : p);
 const find = id => { const m = mine.get(id), p = picks.find(x => x.id === id); return m ? {...p, ...m} : p || (extra && extra.id === id ? extra : null); };
 const dist = p => { const c = map && mapReady ? map.getCenter() : {lng:CITY[S.city].at[0], lat:CITY[S.city].at[1]}; return p.lat == null ? 1e9 : Math.hypot((p.lng - c.lng) * 107, (p.lat - c.lat) * 110.6); };
 // điểm và ghi chú tách theo từng người; bản cũ chỉ có một người nên tính là của chủ trang
@@ -55,23 +55,30 @@ const rateOf = (p, w) => p.ratings?.[w] ?? (w === 'o' ? p.rating : 0) ?? 0;
 const noteOf = (p, w) => p.notes?.[w] ?? (w === 'o' ? p.myNote : '') ?? '';
 const score = p => { const a = ['o', 'g'].map(w => rateOf(p, w)).filter(Boolean); return a.length ? Math.round(a.reduce((x, y) => x + y, 0) / a.length * 10) / 10 : 0; };
 const byOf = p => p.by || 'o';
-const duo = () => me === 'g' || [...mine.values()].some(p => byOf(p) !== me);
+// mỗi người có playlist riêng trên cùng một quán: saved, at, visits, ratings, notes đều tách theo o và g
+const stOf = (p, w) => p.saved?.[w] ?? (w === byOf(p) ? p.status : '') ?? '';
+const atOf = (p, w) => p.at?.[w] ?? (w === byOf(p) ? p.savedAt : 0) ?? 0;
+const visitOf = (p, w) => p.visits?.[w] ?? (w === byOf(p) ? p.visited : '') ?? '';
+const mySt = id => { const m = mine.get(id); return m ? stOf(m, me) : ''; };
+const inList = p => S.who === 'them' ? stOf(p, other()) : S.who === 'both' ? stOf(p, me) && stOf(p, other()) : stOf(p, me);
+const theirs = p => ({want:'Bạn mình muốn thử', been:'Bạn mình đã đến'})[stOf(p, other())] || '';
+const duo = () => me === 'g' || [...mine.values()].some(p => stOf(p, other()));
 const hay = p => fold([p.name, p.cuisine, p.addr, p.ward, p.area, p.note, noteOf(p, 'o'), noteOf(p, 'g'), p.dishes].join(' '));
 const timeOk = (p, t) => (slots(p.hours) || []).some(x => p.hours && (t === 'early' ? x.a < 420 || x.b - x.a >= 1440 : x.b > 1320));
 const some = (list, vals) => !list.length || list.some(v => vals.includes(v));
 function filtered() {
   const q = fold(S.q).split(/\s+/).filter(Boolean);
   const a = all().filter(p => (!S.kind || p.kind === S.kind) && (!S.area || p.area === S.area || S.tab === 'mine' && S.view === 'list') && some(S.use, p.use || []) && some(S.price, [String(p.price)]) && some(S.style, p.style || [])
-    && (!S.time.length || S.time.some(t => timeOk(p, t))) && (!S.open || isOpen(p)) && (!S.award || p.award) && (S.tab !== 'mine' || (!S.st || p.status === S.st) && (!S.who || byOf(p) === (S.who === 'me' ? me : other()))) && q.every(w => hay(p).includes(w)));
+    && (!S.time.length || S.time.some(t => timeOk(p, t))) && (!S.open || isOpen(p)) && (!S.award || p.award) && (S.tab !== 'mine' || (!S.st || stOf(p, S.who === 'them' ? other() : me) === S.st)) && q.every(w => hay(p).includes(w)));
   if (S.sort === 'cheap') a.sort((x, y) => (x.price || 9) - (y.price || 9));
   if (S.sort === 'name') a.sort((x, y) => x.name.localeCompare(y.name, 'vi'));
   if (S.sort === 'rate') a.sort((x, y) => score(y) - score(x));
-  if (!S.sort && S.tab === 'mine') a.sort((x, y) => (y.savedAt || 0) - (x.savedAt || 0));
+  if (!S.sort && S.tab === 'mine') a.sort((x, y) => atOf(y, S.who === 'them' ? other() : me) - atOf(x, S.who === 'them' ? other() : me));
   return a;
 }
 const queue = new Map(); // ghi lần lượt cho từng quán
 const merge = (a, b) => { const o = {...a}; for (const k in b) o[k] = b[k] && typeof b[k] === 'object' && !Array.isArray(b[k]) ? merge(a?.[k] || {}, b[k]) : b[k]; return o; };
-const blocked = () => dbState === 'wait' ? 'Đang mở danh sách đã lưu, thử lại sau vài giây.' : dbState === 'off' && canWrite ? 'Bản xem này không lưu được. Mở trang trong tài khoản Claude rồi thử lại.' : !canWrite ? 'Bạn đang ở quyền chỉ xem. Nhờ chủ trang đổi quyền thành Editor để lưu.' : '';
+const blocked = () => dbState === 'wait' ? 'Đang mở danh sách đã lưu, thử lại sau vài giây.' : dbState === 'off' && canWrite ? 'Trang chưa lưu được lúc này. Tải lại trang rồi thử lại.' : !canWrite ? 'Bạn đang ở quyền chỉ xem. Nhờ chủ trang đổi quyền thành Editor để lưu.' : '';
 const line = (id, f) => { const job = (queue.get(id) || Promise.resolve()).catch(() => {}).then(f); queue.set(id, job); return job; };
 // quán đã có thì chỉ gửi phần thay đổi, để hai người sửa cùng lúc không đè nhau
 async function save(id, patch, whole) {
@@ -82,9 +89,12 @@ async function save(id, patch, whole) {
 }
 async function drop(id) {
   const no = blocked(); if (no) return toast(no);
-  const old = mine.get(id); if (!old) return;
-  try { await line(id, () => db.doc('places/' + id).delete()); } catch { toast('Chưa xóa được. Kiểm tra mạng rồi thử lại.'); return; }
-  toast('Đã bỏ ' + old.name + ' khỏi danh sách', () => { if (!mine.has(id)) save(id, old, true).then(refresh).catch(() => {}); });
+  const old = mine.get(id); if (!old || !stOf(old, me)) return;
+  const back = {saved:{[me]:stOf(old, me)}, at:{[me]:atOf(old, me)}, visits:{[me]:visitOf(old, me)}, ratings:{[me]:rateOf(old, me)}, notes:{[me]:noteOf(old, me)}};
+  // người kia còn giữ thì chỉ gỡ phần của mình, không ai giữ nữa mới xóa hẳn
+  if (stOf(old, other())) { try { await save(id, {saved:{[me]:''}, visits:{[me]:''}, ratings:{[me]:0}, notes:{[me]:''}}); } catch { return; } }
+  else try { await line(id, () => db.doc('places/' + id).delete()); } catch { toast('Chưa xóa được. Kiểm tra mạng rồi thử lại.'); return; }
+  toast('Đã bỏ ' + old.name + ' khỏi playlist của mình', () => { if (!mySt(id)) save(id, mine.has(id) ? back : old, !mine.has(id)).then(refresh).catch(() => {}); });
 }
 function toast(t, undo) {
   const e = $('toast'), b = e.querySelector('button'); e.querySelector('span').textContent = t; e.hidden = false; b.hidden = !undo;
@@ -102,32 +112,34 @@ const state = p => { const o = isOpen(p); return o == null ? '' : o ? '<span cla
 const tags = p => [...(p.use || []).map(k => [k, USE[k]]), ...(p.style || []).map(k => [k, STYLE[k]])].filter(x => x[1]);
 const tag = ([k, t]) => `<span class="t t${TINT[k]}">${h(t)}</span>`;
 function card(p) {
-  const m = mine.get(p.id), g = imgs(p)[0], o = isOpen(p), pr = short(p), md = medal(p), tg = tags(p), sc = m ? score(m) : 0, say = m && (noteOf(m, me) || noteOf(m, other())) || p.note;
+  const m = mine.get(p.id), g = imgs(p)[0], o = isOpen(p), pr = short(p), md = medal(p), tg = tags(p), sc = m ? score(m) : 0, say = m && (S.who === 'them' && noteOf(m, other()) || noteOf(m, me) || noteOf(m, other())) || p.note, st = m ? stOf(m, me) : '';
   const mix = [tg.find(x => STYLE[x[0]]), ...tg.filter(x => USE[x[0]])].filter(Boolean).slice(0, 3), area = S.tab === 'mine' ? CITY[cityOf(p)]?.name || p.area : p.area;
   return `<li class="card"><button type="button" class="go" data-id="${h(p.id)}"><span class="pic">${g ? `<img src="img/${g}.webp" alt="" loading="lazy" decoding="async">` : none(p)}${pr ? `<span class="price">${h(pr)}</span>` : ''}${area ? `<span class="at">${ic('pin')}<span>${h(near(area))}</span></span>` : ''}${o ? '<span class="now"><span class="dot"></span>Đang mở</span>' : ''}${say ? `<span class="say">${h(say)}</span>` : ''}</span>
-  <span class="body"><span class="l1"><span class="nm">${h(p.name)}</span>${sc ? `<span class="rate">${STAR}${sc}/5</span>` : md ? `<span class="rate">${STAR}${md}</span>` : ''}</span><span class="l2">${[h(p.cuisine), state(p), S.tab === 'mine' && duo() ? (byOf(p) === me ? 'Mình lưu' : 'Bạn mình lưu') : ''].filter(Boolean).join(' &nbsp; ')}</span><span class="l3">${mix.map(tag).join('') || `<span class="t">${h(p.cuisine || KIND[p.kind] || '')}</span>`}${area ? `<span class="t loc">${ic('pin')}${h(near(area))}</span>` : ''}</span></span></button>
-  <button type="button" class="bm${m?.status === 'been' ? ' been' : ''}" data-bm="${h(p.id)}" aria-pressed="${!!m}" aria-label="${m ? (m.status === 'been' ? 'Đã đến ' : 'Bỏ lưu ') : 'Lưu '}${h(p.name)}">${ic(m?.status === 'been' ? 'check' : 'mark')}</button></li>`;
+  <span class="body"><span class="l1"><span class="nm">${h(p.name)}</span>${sc ? `<span class="rate">${STAR}${sc}/5</span>` : md ? `<span class="rate">${STAR}${md}</span>` : ''}</span><span class="l2">${[h(p.cuisine), state(p), m ? theirs(m) : ''].filter(Boolean).join(' &nbsp; ')}</span><span class="l3">${mix.map(tag).join('') || `<span class="t">${h(p.cuisine || KIND[p.kind] || '')}</span>`}${area ? `<span class="t loc">${ic('pin')}${h(near(area))}</span>` : ''}</span></span></button>
+  <button type="button" class="bm${st === 'been' ? ' been' : ''}" data-bm="${h(p.id)}" aria-pressed="${!!st}" aria-label="${st ? (st === 'been' ? 'Đã đến ' : 'Bỏ lưu ') : 'Lưu '}${h(p.name)}">${ic(st === 'been' ? 'check' : 'mark')}</button></li>`;
 }
 const row = p => `<li><button type="button" class="row" data-id="${h(p.id)}"><b>${h(p.name)}</b><span>${h([p.addr, p.area].filter(Boolean).join(', ') || KIND[p.kind])}</span></button></li>`;
 const nFilter = () => S.use.length + S.price.length + S.style.length + S.time.length + (S.award ? 1 : 0);
 const press = (sel, k, v) => document.querySelectorAll(sel).forEach(b => b.setAttribute('aria-pressed', b.dataset[k] === v));
 function refresh() {
   const mineTab = S.tab === 'mine', isMap = S.view === 'map';
-  document.querySelectorAll('.nmine').forEach(e => { e.textContent = mine.size || ''; });
+  document.querySelectorAll('.nmine').forEach(e => { e.textContent = [...mine.values()].filter(p => stOf(p, me)).length || ''; });
   const cur = screen === 'form' ? 'add' : isMap ? 'map' : mineTab ? 'mine' : 'home';
   document.querySelectorAll('[data-nav]').forEach(b => { if (b.closest('nav')) b.setAttribute('aria-current', b.dataset.nav === cur || (cur === 'map' && b.closest('.links') && b.dataset.nav === (mineTab ? 'mine' : 'home'))); });
+  if (S.who && !duo()) S.who = '';
   press('[data-kind]', 'kind', S.kind); press('[data-st]', 'st', S.st); press('[data-who]', 'who', S.who); $('whos').hidden = !mineTab || !duo(); $('states').hidden = !mineTab;
-  $('h1').textContent = mineTab ? 'Quán đã lưu' : 'Tìm quán phù hợp hôm nay';
-  $('sub').textContent = mineTab ? (duo() ? 'Danh sách chung của hai bạn, ai sửa thì người kia thấy ngay.' : 'Những quán bạn đã lưu, đã đến và tự thêm.') : 'Lọc theo món, khu vực, mức giá và giờ mở cửa.';
+  $('send').hidden = !mineTab || !db?.all || S.who === 'them';
+  $('h1').textContent = mineTab ? (S.who === 'them' ? 'Playlist của bạn mình' : S.who === 'both' ? 'Quán cả hai cùng lưu' : duo() ? 'Playlist của mình' : 'Quán đã lưu') : 'Tìm quán phù hợp hôm nay';
+  $('sub').textContent = mineTab ? (db?.all ? (S.who === 'them' ? 'Bản bạn mình gửi gần nhất. Muốn cập nhật thì nhờ gửi lại link.' : 'Lưu trong trình duyệt này. Bấm Gửi playlist để bạn mình xem.') : duo() ? 'Mỗi người một playlist riêng, xem được của nhau.' : 'Những quán bạn đã lưu, đã đến và tự thêm.') : 'Lọc theo món, khu vực, mức giá và giờ mở cửa.';
   $('mode').innerHTML = isMap ? ic('list') + 'Danh sách' : ic('map') + 'Bản đồ';
   $('city').closest('label').hidden = mineTab && !isMap; $('area').disabled = mineTab && !isMap;
   $('f-open').setAttribute('aria-pressed', S.open); const n = nFilter(); $('foldt').textContent = n ? 'Bộ lọc (' + n + ')' : 'Bộ lọc';
   document.querySelectorAll('#quick [data-v],#panel [data-v]').forEach(b => b.setAttribute('aria-pressed', b.dataset.g === 'award' ? S.award : S[b.dataset.g].includes(b.dataset.v)));
   shown = filtered(); $('count').innerHTML = `<b>${shown.length}</b> quán`; if ($('pn')) $('pn').textContent = shown.length;
   const miss = S.open || S.time.length ? all().filter(p => !p.hours || isOpen(p) == null).length : 0; $('hint').hidden = !miss; $('hint').textContent = miss + ' quán chưa rõ giờ mở cửa nên không hiện ở đây.';
-  const none = mineTab && !mine.size;
+  const none = mineTab && ![...mine.values()].some(inList);
   $('list').innerHTML = shown.length ? shown.slice(0, limit).map(card).join('') : none
-    ? (dbState === 'wait' ? '<li class="empty">Đang mở danh sách đã lưu</li>' : '<li class="empty"><h2>Chưa lưu quán nào</h2>Bấm dấu lưu trên thẻ quán, hoặc tự thêm quán bạn hay ghé.<br><button type="button" class="btn" data-nav="home">Xem gợi ý</button><button type="button" class="btn pri" data-nav="add">Thêm quán</button></li>')
+    ? (dbState === 'wait' ? '<li class="empty">Đang mở danh sách đã lưu</li>' : S.who === 'them' ? '<li class="empty"><h2>Bạn mình chưa lưu quán nào</h2>Khi bạn ấy lưu quán, quán sẽ hiện ở đây.</li>' : S.who === 'both' ? '<li class="empty"><h2>Chưa có quán nào cả hai cùng lưu</h2>Mở playlist của bạn mình và lưu quán bạn cũng thích.</li>' : '<li class="empty"><h2>Chưa lưu quán nào</h2>Bấm dấu lưu trên thẻ quán, hoặc tự thêm quán bạn hay ghé.<br><button type="button" class="btn" data-nav="home">Xem gợi ý</button><button type="button" class="btn pri" data-nav="add">Thêm quán</button></li>')
     : '<li class="empty"><h2>Không có quán khớp</h2>Bỏ bớt bộ lọc hoặc thử từ khóa khác.<br><button type="button" class="btn" data-clear>Xóa bộ lọc</button></li>';
   $('page').innerHTML = shown.length > limit ? `<p>Đang hiện ${limit} trong ${shown.length} quán</p><button type="button" class="pill" id="next">Xem thêm quán</button>` : '';
   moreResults(); pins(); setTimeout(size, 0);
@@ -177,37 +189,38 @@ function openPlace(id) {
 }
 function back() { S.sel = null; const v = S.view; go('browse'); refresh(); if (v === 'list') scrollTo(0, listTop); }
 let seen = '';
-const key = id => { const m = mine.get(id); return id + '|' + (m ? [m.status, rateOf(m, 'o'), rateOf(m, 'g'), noteOf(m, other()), m.dishes, m.visited, m.hours, m.addr, m.name].join('|') : ''); };
+const friend = m => { const r = rateOf(m, other()), n = noteOf(m, other()); return r || n ? `<div class="theirs">${r ? `<b>Bạn mình chấm ${r}/5</b>` : '<b>Bạn mình ghi</b>'}${n ? `<p>${h(n)}</p>` : ''}</div>` : ''; };
+const key = id => { const m = mine.get(id); return id + '|' + (m ? [stOf(m, 'o'), stOf(m, 'g'), rateOf(m, 'o'), rateOf(m, 'g'), noteOf(m, other()), m.dishes, visitOf(m, me), m.hours, m.addr, m.name].join('|') : ''); };
 const picBig = n => `<img src="img/${n}.webp" alt="${h(credits[n - 1][3])}, ảnh minh họa"><small>Ảnh minh họa, không chụp tại quán. Ảnh: ${h(credits[n - 1][1])}</small>`;
 function showDetail(id) {
   const p = find(id); if (!p) { back(); return; } seen = key(id);
-  const m = mine.get(id), o = isOpen(p), g = imgs(p), city = CITY[cityOf(p)], hoursT = p.hours ? p.hours.replace(/,/g, ', ').replace(/-(?=\d)/g, ' - ').replace('00:00 - 24:00', 'Cả ngày') : '';
+  const m = mine.get(id), st = m ? stOf(m, me) : '', o = isOpen(p), g = imgs(p), city = CITY[cityOf(p)], hoursT = p.hours ? p.hours.replace(/,/g, ', ').replace(/-(?=\d)/g, ' - ').replace('00:00 - 24:00', 'Cả ngày') : '';
   const gm = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent([p.name, p.addr, city?.full].filter(Boolean).join(', '));
   const dir = p.lat != null && 'https://www.google.com/maps/dir/?api=1&destination=' + p.lat + ',' + p.lng;
   const t = (o, l) => (l || []).filter(k => o[k]).map(k => tag([k, o[k]])).join('');
   const vibe = [['Hợp cho', t(USE, p.use)], ['Không gian', t(STYLE, p.style)], ['Mức giá', h([PRICE[p.price], p.priceText].filter(Boolean).join('. '))]].filter(r => r[1]);
   $('detail').innerHTML = `<button type="button" class="pill back" data-act="back">${ic('left')}Quay lại</button>
   ${g.length ? `<div class="gal"><div class="big" id="big">${picBig(g[0])}</div>${g.length > 1 ? `<div class="th">${g.map((n, i) => `<button type="button" data-pic="${n}" aria-current="${!i}" aria-label="Ảnh ${i + 1}"><img src="img/${n}.webp" alt=""></button>`).join('')}</div>` : ''}</div>` : ''}
-  <div class="info"><h1>${h(p.name)}</h1><div class="chips">${o != null ? `<span class="chip${o ? ' on' : ''}">${o ? '<span class="dot"></span>Đang mở' : 'Đang đóng'}, ${h(hoursT)}</span>` : `<span class="chip">${ic('clock')}${h(hoursT || 'Chưa rõ giờ mở cửa')}</span>`}${p.award ? `<span class="chip">${ic('award')}${h(p.award)}${p.award.includes('Michelin') ? ' 2026' : ', Michelin 2026'}</span>` : ''}${m && score(m) ? `<span class="rate">${STAR}${score(m)}/5</span>` : ''}${m && duo() ? `<span class="chip">${byOf(m) === me ? 'Mình lưu' : 'Bạn mình lưu'}</span>` : ''}</div>
+  <div class="info"><h1>${h(p.name)}</h1><div class="chips">${o != null ? `<span class="chip${o ? ' on' : ''}">${o ? '<span class="dot"></span>Đang mở' : 'Đang đóng'}, ${h(hoursT)}</span>` : `<span class="chip">${ic('clock')}${h(hoursT || 'Chưa rõ giờ mở cửa')}</span>`}${p.award ? `<span class="chip">${ic('award')}${h(p.award)}${p.award.includes('Michelin') ? ' 2026' : ', Michelin 2026'}</span>` : ''}${m && score(m) ? `<span class="rate">${STAR}${score(m)}/5</span>` : ''}${m && theirs(m) ? `<span class="chip">${theirs(m)}</span>` : ''}</div>
   <p class="addr">${ic('pin')}<span>${h([p.addr, where(p), city?.name].filter(Boolean).join(', ')) || 'Chưa có địa chỉ'}</span></p>
-  <div class="acts">${dir ? `<a class="btn pri" target="_blank" rel="noopener" href="${h(dir)}">${ic('nav')}Chỉ đường</a>` : ''}<button type="button" class="btn" data-act="want" aria-pressed="${m?.status === 'want'}">${ic('mark')}Muốn thử</button><button type="button" class="btn" data-act="been" aria-pressed="${m?.status === 'been'}">${ic('check')}Đã đến</button><a class="btn" target="_blank" rel="noopener" href="${h(gm)}">${ic('ext')}Google Maps</a></div>
+  <div class="acts">${dir ? `<a class="btn pri" target="_blank" rel="noopener" href="${h(dir)}">${ic('nav')}Chỉ đường</a>` : ''}<button type="button" class="btn" data-act="want" aria-pressed="${st === 'want'}">${ic('mark')}Muốn thử</button><button type="button" class="btn" data-act="been" aria-pressed="${st === 'been'}">${ic('check')}Đã đến</button><a class="btn" target="_blank" rel="noopener" href="${h(gm)}">${ic('ext')}Google Maps</a></div>
   ${vibe.length ? `<dl class="vibe">${vibe.map(r => `<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl>` : ''}
   ${p.note ? `<div class="box"><h2>Đôi nét về quán</h2><p>${h(p.note)}</p></div>` : ''}
   ${p.cuisine ? `<div class="box sig">${ic(p.kind === 'c' ? 'cup' : 'bowl')}<div><small>${p.kind === 'c' ? 'Kiểu quán' : 'Món chính'}</small><b>${h(p.cuisine)}</b></div></div>` : ''}
-  ${m ? `<div class="box"><h2>Ghi chép</h2><div class="f">
-    ${m.status === 'been' ? `<div><b class="lb">Điểm của mình</b><div class="stars" role="group" aria-label="Điểm của mình, trên 5">${[1,2,3,4,5].map(i => `<button type="button" class="star" data-rate="${i}" aria-pressed="${rateOf(m, me) >= i}" aria-label="${i} điểm">${STAR}</button>`).join('')}</div>${rateOf(m, other()) ? `<p class="hint">Bạn mình chấm ${rateOf(m, other())}/5</p>` : ''}</div>
-    <label for="d-visited">Ngày ghé gần nhất<input type="date" id="d-visited" value="${h(m.visited)}"></label>` : ''}
-    <label for="d-dishes">Món nên gọi<input id="d-dishes" value="${h(m.dishes)}"></label>
-    <label for="d-mynote">Ghi chú của mình<textarea id="d-mynote">${h(noteOf(m, me))}</textarea></label>${noteOf(m, other()) ? `<div class="theirs"><b>Bạn mình ghi</b><p>${h(noteOf(m, other()))}</p></div>` : ''}</div>
-    <div class="acts"><button type="button" class="btn" data-act="edit">${ic('pen')}Sửa thông tin</button><button type="button" class="btn del" data-act="drop">Bỏ khỏi danh sách</button></div></div>` : ''}
+  ${st ? `<div class="box"><h2>Ghi chép</h2><div class="f">
+    ${st === 'been' ? `<div><b class="lb">Điểm của mình</b><div class="stars" role="group" aria-label="Điểm của mình, trên 5">${[1,2,3,4,5].map(i => `<button type="button" class="star" data-rate="${i}" aria-pressed="${rateOf(m, me) >= i}" aria-label="${i} điểm">${STAR}</button>`).join('')}</div></div>
+    <label for="d-visited">Ngày ghé gần nhất<input type="date" id="d-visited" value="${h(visitOf(m, me))}"></label>` : ''}
+    <label for="d-dishes">Món nên gọi${duo() ? ', chung cho hai bạn' : ''}<input id="d-dishes" value="${h(m.dishes)}"></label>
+    <label for="d-mynote">Ghi chú của mình<textarea id="d-mynote">${h(noteOf(m, me))}</textarea></label>${friend(m)}</div>
+    <div class="acts"><button type="button" class="btn" data-act="edit">${ic('pen')}Sửa thông tin</button><button type="button" class="btn del" data-act="drop">Bỏ khỏi playlist</button></div></div>` : m && friend(m) ? `<div class="box"><h2>Ghi chép của bạn mình</h2><div class="f">${friend(m)}${m.dishes ? `<p>Món nên gọi: ${h(m.dishes)}</p>` : ''}</div></div>` : ''}
   <div class="acts">${p.lat != null && city ? `<button type="button" class="btn" data-act="onmap">${ic('map')}Xem trên bản đồ</button>` : ''}</div>
   ${p.src ? `<p class="srcs">Tổng hợp tháng 12/2026 từ ${p.src.map(s => `<a target="_blank" rel="noopener" href="${h(/^https:\/\//.test(s[1]) ? s[1] : '#')}">${h(s[0])}</a>`).join(', ')}. Giờ và giá có thể đã đổi, nên xem lại trước khi đi.</p>` : String(id).startsWith('o-') ? '<p class="srcs">Quán từ dữ liệu mở Overture Maps, chưa kiểm chứng còn hoạt động hay không.</p>' : ''}</div>`;
 }
 let noteT = 0, pend = null;
 function flush() {
-  if (!pend) return; const {id, k, v} = pend; pend = null; clearTimeout(noteT); const m = mine.get(id); if (!m) return;
-  if ((k === 'note' ? noteOf(m, me) : m[k] || '') === v) return; const no = blocked(); if (no) return toast(no);
-  save(id, k === 'note' ? {notes:{[me]:v}} : {[k]:v}).then(() => toast('Đã lưu')).catch(() => {}); if (S.sel === id) seen = key(id);
+  if (!pend) return; const {id, k, v} = pend; pend = null; clearTimeout(noteT); const m = mine.get(id); if (!m || !stOf(m, me)) return;
+  if ((k === 'note' ? noteOf(m, me) : k === 'visited' ? visitOf(m, me) : m[k] || '') === v) return; const no = blocked(); if (no) return toast(no);
+  save(id, k === 'note' ? {notes:{[me]:v}} : k === 'visited' ? {visits:{[me]:v}} : {[k]:v}).then(() => toast('Đã lưu')).catch(() => {}); if (S.sel === id) seen = key(id);
 }
 document.addEventListener('visibilitychange', () => { if (document.hidden) flush(); });
 $('detail').addEventListener('input', e => {
@@ -218,19 +231,19 @@ $('detail').addEventListener('focusout', () => { flush(); setTimeout(() => { if 
 let marking = false;
 async function mark(id, act) {
   const no = blocked(); if (no) { toast(no); return null; } if (marking) return null;
-  id = known(id); const p = find(id), m = mine.get(id); if (!p) return null; if (m && m.status === act) return id;
+  id = known(id); const p = find(id), m = mine.get(id); if (!p) return null; if (m && stOf(m, me) === act) return id;
   const d = new Date(), today = [d.getFullYear(), String(d.getMonth() + 1).padStart(2, '0'), String(d.getDate()).padStart(2, '0')].join('-');
-  const seenOn = act === 'been' && !m?.visited ? {visited:today} : {}; marking = true;
-  try { if (m) await save(id, {status:act, ...seenOn}); else { if (id.startsWith('o-')) id = newId(); await save(id, {...p, status:act, by:me, savedAt:Date.now(), ...seenOn}); } } catch { return null; } finally { marking = false; }
+  const seenOn = act === 'been' && !(m && visitOf(m, me)) ? {visits:{[me]:today}} : {}, put = {saved:{[me]:act}, ...(m && stOf(m, me) ? {} : {at:{[me]:Date.now()}}), ...seenOn}; marking = true;
+  try { if (m) await save(id, put); else { if (id.startsWith('o-')) id = newId(); await save(id, {...p, by:me, ...put}); } } catch { return null; } finally { marking = false; }
   toast(act === 'been' ? 'Đã lưu vào Đã đến' : 'Đã lưu vào Muốn thử'); return id;
 }
 $('detail').addEventListener('click', async e => {
   const b = e.target.closest('button'); if (!b) return; flush(); const act = b.dataset.act, p = find(S.sel);
   if (act === 'back') return back();
   if (b.dataset.pic) { $('big').innerHTML = picBig(+b.dataset.pic); document.querySelectorAll('.th button').forEach(x => x.setAttribute('aria-current', x === b)); return; }
-  if (b.dataset.rate) { const id = S.sel, m = mine.get(id), r = +b.dataset.rate, no = blocked(); if (no) return toast(no); if (!m) return; await save(id, {ratings:{[me]:rateOf(m, me) === r ? 0 : r}}).catch(() => {}); if (S.sel === id && screen === 'detail') showDetail(id); return; }
+  if (b.dataset.rate) { const id = S.sel, m = mine.get(id), r = +b.dataset.rate, no = blocked(); if (no) return toast(no); if (!m || !stOf(m, me)) return; await save(id, {ratings:{[me]:rateOf(m, me) === r ? 0 : r}}).catch(() => {}); if (S.sel === id && screen === 'detail') showDetail(id); return; }
   if (act === 'want' || act === 'been') { const id = await mark(S.sel, act); if (id) { S.sel = id; setTimeout(() => { if (S.sel === id && screen === 'detail' && find(id)) { showDetail(id); refresh(); } }, 60); } }
-  if (act === 'edit') showForm({...p});
+  if (act === 'edit') showForm({...p, status:stOf(p, me) || 'want'});
   if (act === 'drop') { const id = S.sel; back(); drop(id); }
   if (act === 'onmap') { const c = cityOf(p); setCity(c); S.view = 'map'; S.sel = p.id; go('browse'); refresh(); peek(p); whenMap(() => map.jumpTo({center:[p.lng, p.lat], zoom:16})); }
 });
@@ -291,9 +304,10 @@ $('formbox').addEventListener('submit', async e => {
   if (!draft.name) { err.textContent = 'Nhập tên quán để lưu.'; $('x-name').focus(); return; }
   if (draft.hours && !slots(draft.hours)) { err.textContent = 'Giờ mở cửa cần viết như 08:00-22:00 hoặc T2-T6 08:00-22:00.'; $('x-hours').focus(); return; }
   const no = blocked(); if (no) { err.textContent = no; return; }
-  const {fromOpen:_f, noteMine, ...d} = draft, had = d.id && mine.has(d.id), p = {...d, id:d.id || newId(), notes:{...d.notes, [me]:noteMine || ''}}; p.savedAt ||= Date.now(); p.by ||= me;
-  const FORM = ['name', 'kind', 'status', 'city', 'cuisine', 'addr', 'hours', 'price', 'priceText', 'use', 'style', 'lat', 'lng', 'ward', 'area'];
-  const part = had ? {...Object.fromEntries(FORM.filter(k => p[k] !== undefined).map(k => [k, p[k]])), notes:{[me]:noteMine || ''}} : p; const b = e.submitter; if (b) b.disabled = true;
+  const {fromOpen:_f, noteMine, ...d} = draft, had = d.id && mine.has(d.id), p = {...d, id:d.id || newId(), notes:{...d.notes, [me]:noteMine || ''}}; p.by ||= me; p.saved = {...p.saved, [me]:p.status}; if (!had) p.at = {[me]:Date.now()};
+  const st = p.saved[me]; delete p.status;
+  const FORM = ['name', 'kind', 'city', 'cuisine', 'addr', 'hours', 'price', 'priceText', 'use', 'style', 'lat', 'lng', 'ward', 'area'];
+  const part = had ? {...Object.fromEntries(FORM.filter(k => p[k] !== undefined).map(k => [k, p[k]])), saved:{[me]:st}, notes:{[me]:noteMine || ''}} : p; const b = e.submitter; if (b) b.disabled = true;
   try { await save(p.id, part); if (screen !== 'form') { draft = null; toast('Đã lưu ' + p.name); refresh(); return; } draft = null; S.tab = 'mine'; S.view = 'list'; toast('Đã lưu ' + p.name); setTimeout(() => find(p.id) ? openPlace(p.id) : back(), 60); } catch { err.textContent = 'Chưa lưu được. Nội dung vẫn còn ở đây, thử lại sau.'; if (b) b.disabled = false; }
 });
 function endPick() { picking = false; $('picking').hidden = true; if (map) map.getCanvas().style.cursor = ''; go('form'); $('x-pos')?.scrollIntoView({block:'center'}); }
@@ -332,7 +346,7 @@ function style(d) {
     {id:'cln', type:'symbol', source:'pins', filter:['has', 'point_count'], layout:{'text-field':['to-string', ['get', 'point_count']], 'text-font':B, 'text-size':14, 'text-allow-overlap':true}, paint:{'text-color':'#fff', 'text-halo-color':'#fff', 'text-halo-width':.4}},
     {id:'one', type:'symbol', source:'one', layout:{'icon-image':['get', 'img'], 'icon-size':1.3, 'icon-allow-overlap':true}}]};
 }
-const pinImg = p => { const g = imgs(p)[0]; return (g ? 'p' + g : 'k' + (KIND[p.kind] ? p.kind : 'r')) + (mine.has(p.id) ? '-s' : ''); };
+const pinImg = p => { const g = imgs(p)[0]; return (g ? 'p' + g : 'k' + (KIND[p.kind] ? p.kind : 'r')) + (mySt(p.id) ? '-s' : ''); };
 const busy = new Set();
 async function drawPin(id) {
   if (!map || map.hasImage(id) || busy.has(id)) return; busy.add(id);
@@ -414,7 +428,7 @@ document.addEventListener('click', async e => {
   if (b.id === 'fold') return panel($('panel').hidden); if ('close' in d) { panel(false); $('fold').focus({preventScroll:true}); return; } if ('clear' in d) return clear();
   if (b.id === 'theme') { document.documentElement.dataset.theme = dark() ? 'light' : 'dark'; return; }
   if (b.id === 'next') { limit += 24; refresh(); return; }
-  if (d.bm) { const m = mine.get(d.bm); if (!m) await mark(d.bm, 'want'); else if (m.status === 'been') openPlace(d.bm); else await drop(d.bm); refresh(); return; }
+  if (d.bm) { const st = mySt(d.bm); if (!st) await mark(d.bm, 'want'); else if (st === 'been') openPlace(d.bm); else await drop(d.bm); refresh(); return; }
   if (d.id && b.closest('#browse')) return openPlace(d.id);
   if (d.g) { if (d.g === 'award') S.award = !S.award; else S[d.g] = S[d.g].includes(d.v) ? S[d.g].filter(x => x !== d.v) : [...S[d.g], d.v]; }
   else if (b.id === 'f-open') S.open = !S.open; else if ('kind' in d) S.kind = d.kind; else if ('st' in d) S.st = d.st; else if ('who' in d) S.who = d.who; else return;
@@ -432,12 +446,56 @@ new ResizeObserver(size).observe($('head')); addEventListener('resize', size);
 
 /* ---------- lưu trữ ---------- */
 function warn(t) { $('warn').textContent = t; $('warn').hidden = !t; }
+// bản web công khai chạy ngoài Claude: playlist nằm trong trình duyệt của từng người
+const KEY = 'quan-ruot';
+function localDb() {
+  let cb; const load = () => new Map(JSON.parse(localStorage.getItem(KEY) || '[]')), tell = () => cb && cb({docs:[...load()].map(([id, b]) => ({id, data:() => b})), metadata:{fromCache:false}});
+  const put = m => { localStorage.setItem(KEY, JSON.stringify([...m])); tell(); }; localStorage.setItem(KEY + '-t', '1'); load(); addEventListener('storage', e => { if (e.key === KEY) tell(); });
+  return {collection:() => ({onSnapshot(f) { cb = f; tell(); }}), all:put, doc:path => { const id = path.slice(7); return {
+    async set(d) { put(load().set(id, d)); }, async update(d) { const m = load(); if (!m.has(id)) throw Error('missing'); put(m.set(id, merge(m.get(id), d))); }, async delete() { const m = load(); m.delete(id); put(m); }}; }};
+}
+// gửi playlist qua link: quán gợi ý chỉ cần mã, quán tự thêm thì kèm thông tin
+const OWN = ['name', 'kind', 'city', 'cuisine', 'addr', 'hours', 'price', 'priceText', 'use', 'style', 'lat', 'lng', 'ward', 'area'];
+function packList() {
+  const a = [...mine.values()].filter(p => stOf(p, me)).map(p => { const o = {i:p.id, s:stOf(p, me) === 'been' ? 1 : 0, r:rateOf(p, me) || undefined, n:noteOf(p, me) || undefined}; if (!picks.some(x => x.id === p.id)) o.p = Object.fromEntries(OWN.filter(k => p[k] != null && p[k] !== '').map(k => [k, p[k]])); return o; });
+  let b = ''; for (const c of new TextEncoder().encode(JSON.stringify(a))) b += String.fromCharCode(c);
+  return location.href.split('#')[0] + '#p=' + btoa(b).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+function readList(t) {
+  const a = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(t.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0)))), out = new Map(), str = (v, n) => typeof v === 'string' ? v.slice(0, n) : '';
+  if (!Array.isArray(a)) throw Error('bad');
+  for (const x of a.slice(0, 1000)) {
+    if (!x || !/^[gm]-[a-z0-9-]{1,80}$/.test(x.i)) continue; let b = picks.find(p => p.id === x.i);
+    if (!b) { const p = x.p; if (!p || !str(p.name, 120)) continue; const at = Number.isFinite(p.lat) && Number.isFinite(p.lng) && Math.abs(p.lat) <= 90 && Math.abs(p.lng) <= 180;
+      b = {name:str(p.name, 120), kind:KIND[p.kind] ? p.kind : 'r', city:CITY[p.city] ? p.city : '', price:PRICE[p.price] ? p.price : null, use:Array.isArray(p.use) ? p.use.filter(k => USE[k]) : [], style:Array.isArray(p.style) ? p.style.filter(k => STYLE[k]) : [], lat:at ? p.lat : null, lng:at ? p.lng : null};
+      for (const k of ['cuisine', 'addr', 'hours', 'priceText', 'ward', 'area']) b[k] = str(p[k], 200); if (b.hours && !slots(b.hours)) b.hours = ''; }
+    const {id: _i, ...body} = b; out.set(x.i, {body, s:x.s ? 'been' : 'want', r:[1, 2, 3, 4, 5].includes(x.r) ? x.r : 0, n:str(x.n, 2000)});
+  }
+  return out;
+}
+function takeList() {
+  const t = location.hash.match(/^#p=([\w-]+)$/); if (!t || !db?.all) return; let got; history.replaceState(null, '', location.pathname + location.search);
+  try { got = readList(t[1]); } catch { return toast('Link playlist bị thiếu hoặc hỏng. Nhờ bạn mình gửi lại.'); }
+  const w = other(), m = new Map([...mine].map(([id, {id: _i, ...p}]) => [id, p]));
+  for (const [id, p] of m) if (!got.has(id) && stOf(p, w)) { if (stOf(p, me)) m.set(id, merge(p, {saved:{[w]:''}, ratings:{[w]:0}, notes:{[w]:''}})); else m.delete(id); }
+  let n = got.size; for (const [id, x] of got) m.set(id, merge(m.get(id) || {...x.body, by:w}, {saved:{[w]:x.s}, at:{[w]:Date.now() + n--}, ratings:{[w]:x.r}, notes:{[w]:x.n}}));
+  try { db.all(m); } catch { return toast('Trình duyệt không cho lưu playlist này.'); }
+  draft = null; S.sel = null; S.tab = 'mine'; S.who = got.size ? 'them' : ''; S.st = ''; setView('list'); toast(got.size ? 'Đã nhận playlist của bạn mình, ' + got.size + ' quán' : 'Playlist này chưa có quán nào.');
+}
+addEventListener('hashchange', takeList);
+$('send').onclick = async () => {
+  if (![...mine.values()].some(p => stOf(p, me))) return toast('Lưu ít nhất một quán rồi mới gửi được playlist.'); const url = packList();
+  if (navigator.share && matchMedia('(pointer:coarse)').matches) { try { await navigator.share({title:'Playlist Quán Ruột', url}); return; } catch (e) { if (e.name === 'AbortError') return; } }
+  try { await navigator.clipboard.writeText(url); toast('Đã chép link playlist, gồm cả điểm và ghi chú. Dán gửi cho bạn mình.'); } catch { prompt('Chép link này gửi cho bạn mình', url); }
+};
 async function startDb() {
+  if (!window.claude) try { db = localDb(); } catch { db = null; warn('Trình duyệt đang chặn lưu dữ liệu nên chưa lưu được quán. Tắt chế độ ẩn danh rồi mở lại.'); dbState = 'off'; refreshView(); return; }
+  if (db) { db.collection().onSnapshot(s => { mine = new Map(s.docs.map(d => [d.id, {...d.data(), id:d.id}])); dbState = 'on'; refreshView(); }); takeList(); return; }
   try { db = window.claude?.use ? await window.claude.use('db') : null; } catch { db = null; }
   try { const u = db && await window.claude.use('user'); if (u) { me = await u.isOwner() ? 'o' : 'g'; canWrite = me === 'o' || await u.canEdit(); } } catch {}
   if (!db) { dbState = 'off'; warn('Bản xem này không lưu được. Đăng nhập Claude rồi mở lại trang để lưu quán.'); refreshView(); return; }
   const slow = setTimeout(() => { if (dbState === 'wait') warn('Chưa kết nối được danh sách đã lưu. Trang vẫn đang thử lại.'); }, 10000);
-  if (!canWrite) { dbState = 'off'; warn('Bạn đang ở quyền chỉ xem nên chưa thấy và chưa lưu được danh sách chung. Nhờ chủ trang mời lại với quyền Editor.'); refreshView(); return; }
+  if (!canWrite) { dbState = 'off'; warn('Bạn đang ở quyền chỉ xem nên chưa có playlist riêng và chưa lưu được quán. Nhờ chủ trang mời lại với quyền Editor.'); refreshView(); return; }
   db.collection('places').onSnapshot(s => {
     if (s.metadata.fromCache && !s.docs.length) return;
     mine = new Map(s.docs.map(d => [d.id, {...d.data(), id:d.id}])); dbState = 'on'; clearTimeout(slow); warn(''); refreshView();

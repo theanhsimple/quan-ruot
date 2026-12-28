@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Quán Ruột</title>
-<meta name="claude:search" content="Bản đồ quán ăn và cafe riêng tư cho hai người ở TP.HCM, Hà Nội, Đà Nẵng và Nha Trang. Người dùng chọn thành phố, lọc quán theo khu vực, dịp, giá, không gian và giờ mở cửa, xem dạng thẻ ảnh hoặc bản đồ, lưu quán muốn thử hoặc đã đến vào danh sách chung, mỗi người tự chấm điểm và ghi chú, và thêm quán riêng. Tông kem và hổ phách, thẻ ảnh bo tròn. Tên gọi khác: cafe map, food map, restaurant tracker.">
+<meta name="claude:search" content="Bản đồ quán ăn và cafe riêng tư cho hai người ở TP.HCM, Hà Nội, Đà Nẵng và Nha Trang. Người dùng chọn thành phố, lọc quán theo khu vực, dịp, giá, không gian và giờ mở cửa, xem dạng thẻ ảnh hoặc bản đồ, lưu quán muốn thử hoặc đã đến vào playlist riêng của mỗi người, xem được playlist của nhau và quán cả hai cùng lưu, tự chấm điểm và ghi chú, và thêm quán riêng. Tông kem và hổ phách, thẻ ảnh bo tròn. Tên gọi khác: cafe map, food map, restaurant tracker.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="maplibre-gl.css">
@@ -37,8 +37,8 @@
   <section id="browse" aria-label="Danh sách quán">
     <div id="result"><span id="count" role="status"></span>
       <div class="seg" role="group" aria-label="Loại quán"><button type="button" data-kind="">Tất cả</button><button type="button" data-kind="r">Quán ăn</button><button type="button" data-kind="c">Cafe</button></div>
-      <div class="seg" id="states" role="group" aria-label="Trạng thái" hidden><button type="button" data-st="">Tất cả</button><button type="button" data-st="want">Muốn thử</button><button type="button" data-st="been">Đã đến</button></div>
-      <div class="seg" id="whos" role="group" aria-label="Người lưu" hidden><button type="button" data-who="">Cả hai</button><button type="button" data-who="me">Mình</button><button type="button" data-who="them">Bạn mình</button></div>
+      <button type="button" id="send" class="btn" hidden><i data-i="ext"></i>Gửi playlist</button><div class="seg" id="states" role="group" aria-label="Trạng thái" hidden><button type="button" data-st="">Tất cả</button><button type="button" data-st="want">Muốn thử</button><button type="button" data-st="been">Đã đến</button></div>
+      <div class="seg" id="whos" role="group" aria-label="Playlist của ai" hidden><button type="button" data-who="">Của mình</button><button type="button" data-who="them">Bạn mình</button><button type="button" data-who="both">Cùng lưu</button></div>
       <label class="pill sort"><span class="sr">Sắp xếp</span><select id="sort"><option value="">Thứ tự gợi ý</option><option value="cheap">Giá thấp trước</option><option value="name">Tên A đến Z</option><option value="rate">Điểm cao trước</option></select><i data-i="down"></i></label></div>
     <p id="hint" class="hint" hidden></p><p id="warn" class="hint" role="status" hidden></p>
     <ul id="list" class="cards"></ul>
