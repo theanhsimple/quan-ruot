@@ -114,3 +114,64 @@ g-hn-pho-10-ly-quoc-su|4.1|12676|Nước dùng trong, ra món nhanh. Xếp hàng
 g-hn-tranquil-books-coffee|4.7|2228|Nhiều sách, ấm cúng, phục vụ thân thiện. Đồ uống hơi đắt, lối vào hẹp.
 @https://wanderlog.com/list/geoCategory/359/best-coffee-shops-and-best-cafes-in-hanoi
 g-hn-ca-phe-duy-tri|4.5|592|Cà phê đậm, sữa chua cà phê ngon. Chỗ chật và có khói thuốc.
+@https://wanderlog.com/list/geoCategory/368/nice-restaurants-and-fine-dining-in-hanoi
+g-hn-gia|4.4|511|
+g-hn-uu-dam-chay|4.4|2672|
+@https://wanderlog.com/list/geoCategory/1539353/best-spots-for-egg-coffee-in-hanoi
+g-hn-all-day-coffee|4.7|3349|Hợp ngồi làm việc và gặp gỡ. Giá hơi cao, có khách khó chịu vì bị nhờ đánh giá.
+g-hn-cong-ca-phe-nha-tho|4.2|1887|
+@https://wanderlog.com/list/geoCategory/1533038/best-spots-for-pho-in-hanoi
+g-hn-pho-khoi-hoi|4.2|1567|Nước dùng đậm, thịt bò chín tới. Quán nhỏ, chờ lâu, chưa sạch lắm.
+@https://wanderlog.com/list/geoCategory/1843911/best-spots-for-chicken-in-hanoi
+g-hn-pho-ga-huyen-huong|4.7|5522|Nước dùng trong, quán gọn gàng có máy lạnh. Giá hơi cao, có người gặp thịt gà dai.
+g-hn-pho-ga-nguyet|4.4|3620|Nước dùng thanh ngọt, gà ngon, có cả phở trộn. Quán nhỏ, đông, giá hơi cao.
+g-hn-pho-tien|4.4|615|Nước dùng nhẹ, quẩy ngon, ra món nhanh. Đông, có người thấy gà hơi dai.
+@https://wanderlog.com/list/geoCategory/1536442/best-places-for-bun-cha-in-hanoi
+g-hn-bun-cha-dac-kim|3.9|8499|Đậm đà, nem rán ngon. Đông, chật, có người chê vệ sinh.
+g-hn-bun-cha-74-hang-quat|4.3|806|Thịt nướng thơm khói, nước chấm nhẹ, chủ quán thân thiện. Đông, phần lớn là khách du lịch.
+g-hn-bun-cha-chan|4.1|66|Thịt nướng mềm, phần nhiều, giá rẻ. Hơi nhiều mỡ, ghế thấp chật, chưa gọn gàng.
+@https://wanderlog.com/list/geoCategory/1789288/best-noodle-spots-in-da-nang
+g-dn-my-quang-sua-hong-van|4.4|304|Sứa giòn, ra món nhanh, giá rẻ. Vài người thấy vị chưa hòa quyện.
+g-dn-my-quang-co-sau|4.5|1867|Mì ngon, nhân viên thân thiện, gần sông. Phần hơi ít, có người thấy đắt.
+g-dn-bun-cha-ca-ba-hoa|4.2|684|Nhanh, rẻ, nước dùng đậm đà. Quán cũ, nhân viên không nói tiếng Anh.
+g-dn-bun-bo-ba-roi|4.5|568|Nước dùng đậm, tô đầy, quán sạch. Chỉ nhận tiền mặt, ngồi ngoài có ruồi.
+@https://wanderlog.com/list/geoCategory/93637/best-vegetarian-restaurants-in-da-nang
+g-dn-quan-chay-ngoc-chi|4.6|1491|Món đậm vị, giá hợp lý, rau từ vườn nhà. Lúc nào cũng đông.
+g-dn-shamballa|4.8|1243|Nhiều cây xanh, món lành mạnh, thực đơn có hình.
+@https://wanderlog.com/list/geoCategory/1861446/best-coffee-roasters-in-da-nang
+g-dn-trinh-ca-phe|4.8|7886|Sân vườn xanh, cà phê bơ và cà phê phin được ưa chuộng. Trong nhà không có máy lạnh, bánh chưa nổi bật.
+@https://wanderlog.com/place/details/3254558/gozar-coffee
+g-dn-gozar-coffee-kitchen|4.4|671|Ghế êm, nhân viên thân thiện, giá dễ chịu, cà phê dừa ngon. Có lúc ồn, mạng chập chờn, ít món ăn.
+@https://wanderlog.com/list/geoCategory/1808749/best-foods-to-try-in-nha-trang
+g-nt-nguyen-loan|4.0|1579|Nước dùng nhẹ mà đậm, chả cá tươi. Đông, hơi bừa, có ruồi.
+g-nt-nem-nuong-dang-van-quyen|4.0|1630|Rộng, có máy lạnh, ra món nhanh. Ram hơi nhiều dầu, có người thấy vị kém hơn trước.
+g-nt-bun-ca-co-ba|4.4|642|Sạch, cá tươi, rẻ, mở cửa sớm. Trưa rất đông, có lần nhầm món.
+@https://wanderlog.com/list/geoCategory/27630/best-diners-to-try-in-nha-trang
+g-nt-hai-san-thanh-suong|4.4|5455|Hải sản tươi, giá phải chăng, gần biển. Đông, ồn, trả thẻ bị tính thêm phí.
+@https://wanderlog.com/place/details/4118325
+g-bonjour-cafe-the-art|4.2|850|Trang trí bay bổng, nhạc Pháp, nhân viên thân thiện. Món ăn không đều, bánh có hôm hết.
+@https://wanderlog.com/place/details/4710758
+g-hoff-coffee-brewers|4.8|365|Yên tĩnh, ấm cúng, matcha êm, nhân viên thân thiện. Đồ uống hơi nhiều sữa, quán khó tìm.
+@https://wanderlog.com/place/details/1082374
+g-little-hanoi-egg-coffee|4.8|5781|Cà phê trứng ngon, không gian hoài cổ, nhân viên thân thiện. Nằm trong hẻm khó tìm, ít chỗ ngồi.
+@https://wanderlog.com/list/geoCategory/747/best-places-to-eat-in-ho-chi-minh-city
+g-sol-kitchen-bar|4.9|5466|Món đậm vị, không khí sôi động, phục vụ chu đáo. Giá cao, nên đặt bàn trước.
+@https://wanderlog.com/list/geoCategory/772/best-asian-food-in-ho-chi-minh-city
+g-hoi-an-sense|4.4|350|
+g-an-s-saigon|4.5|377|
+@https://wanderlog.com/list/geoCategory/740/best-seafood-restaurants-in-ho-chi-minh-city
+g-oc-dao|4.2|2423|Ốc và sò tươi, nhiều món, phần đầy đặn. Có người thấy giá cao, chất lượng không đều.
+g-oc-oanh|3.7|3540|Ốc tươi, cua rang me ngon, giá hợp lý. Đông, ồn, chỗ ngồi hơi bừa.
+@https://wanderlog.com/list/geoCategory/780/best-vegetarian-restaurants-in-ho-chi-minh-city
+g-chay-garden|4.7|2353|Sân vườn rộng, giá phải chăng, thực đơn đa dạng.
+g-vi-que-kitchen|4.7|1333|Nhiều món nấm ngon, giá hợp lý. Có khách thấy phục vụ chưa để ý.
+@https://wanderlog.com/list/geoCategory/753/best-new-restaurants-to-visit-in-ho-chi-minh-city
+g-madame-lam|4.8|1765|Hương vị tinh tế, phục vụ chu đáo.
+@https://wanderlog.com/place/details/1256196/ph%E1%BB%9F-h%C6%B0%C6%A1ng-b%C3%ACnh
+g-pho-huong-binh|4.0|942|Nước dùng đậm, nhiều thịt, nhân viên thân thiện. Giá hơi cao, có phần thịt dai.
+@https://wanderlog.com/place/details/8453975/s%C3%B3no
+g-sono|4.8|213|Thực đơn lấy cảm hứng dân gian, món cân vị, phục vụ chu đáo. Không gian khá tối, ít lựa chọn vang và cocktail, tráng miệng có người thấy đẹp hơn ngon.
+@https://wanderlog.com/place/details/14780253/upstairs-tasting-room
+g-upstairs|4.8|181|Món Việt hiện đại sáng tạo, hợp với sake, nhân viên am hiểu. Nhịp ra món có lúc chậm, vài đồ uống không cồn vị hơi gắt.
+@https://wanderlog.com/place/details/1082735/x%C3%B4i-g%C3%A0-number-one-ch%C3%ADnh-g%E1%BB%91c
+g-xoi-ga-number-one|4.5|939|Hành phi thơm, dầu ớt ngon, giá rẻ, đúng chất vỉa hè. Phần hơi nhỏ, đồ ăn không nóng, ít chỗ ngồi.
