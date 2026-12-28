@@ -291,3 +291,47 @@ g-nt-bo-de-sao|4.2|1117|Món chay nhiều lựa chọn, giá phải chăng, khô
 g-nt-coffee-baka-hon-chong|4.0|1530|Ngồi nhìn ra biển, thư giãn, phục vụ nhanh. Cà phê bị chê nhạt, trải nghiệm chưa đều.
 @https://wanderlog.com/place/details/1507103/gu-coffee--more
 g-nt-gu-coffee-more|4.4|162|Cà phê dừa ngon, nhân viên thân thiện, phòng lạnh ấm cúng. Không phục vụ đồ ăn.
+@https://wanderlog.com/place/details/8736058/la-fontaine-french-bistrot
+g-la-fontaine|4.7|392|Món Pháp cổ điển, không gian ấm kiểu Paris, phục vụ chu đáo, ốc sên và steak được khen. Có khách thấy chưa có món đặc sắc riêng, đùi cừu chưa đủ mềm.
+@https://wanderlog.com/place/details/1468809/b%C3%A1nh-tr%C3%A1ng-k%E1%BA%B9p-d%C3%AC-hoa
+g-dn-banh-trang-kep-di-hoa|4.0|431|Bánh tráng kẹp ngon, giá rẻ, có gỏi mít, người bán thân thiện. Vài khách chưa hài lòng về món hoặc thái độ.
+@https://wanderlog.com/place/details/5033699/qu%C3%A1n-phu-h%C3%B4ng
+g-dn-phu-hong|4.8|1590|Thịt nướng đậm vị, tự cuốn thú vị, nhân viên chỉ cách cuốn tận tình. Giờ cao điểm chờ lâu, ít chỗ ngồi.
+@https://wanderlog.com/place/details/9827101/rang-michelin-bib-gourmand-awarded-indian-restaurant
+g-dn-rang|4.9|4283|Món đậm đà, trình bày đẹp, phục vụ chu đáo, không khí dễ chịu.
+@https://wanderlog.com/place/details/4136416/the-wiselands-coffee
+g-hn-the-wiselands|4.6|845|Yên tĩnh, nhiều sách, nhiều tầng, nhân viên thân thiện. Có người chưa thích cà phê robusta, có lúc đông.
+@https://wanderlog.com/place/details/423127/hoa10gi%E1%BB%9D-hoa-t%C6%B0%C6%A1i-phong-c%C3%A1ch-vintage
+g-hn-hoa-10-gio|4.6|555|Trang trí hoài cổ, yên tĩnh để làm việc hoặc đọc sách, nhân viên thân thiện. Muốn trả thẻ phải xuống tầng dưới.
+@https://wanderlog.com/place/details/5811156/ti%E1%BB%87m-c%C6%A1m-th%E1%BB%91-chuy%C3%AAn-k%C3%BD
+g-tiem-com-tho-chuyen-ky|3.9|534|Cơm thố kiểu Quảng Đông nấu như ở nhà, chủ quán thân thiện. Giá cao, chỗ chật, có người thấy chất lượng giảm.
+@https://wanderlog.com/place/details/1531214/b%C3%BAn-ch%E1%BA%A3-c%C3%A1-109
+g-dn-bun-cha-ca-109|4.2|2123|Nước dùng đậm, chả cá tươi, phần nhiều, nhân viên thân thiện. Chỉ nhận tiền mặt, có lúc đông.
+@https://wanderlog.com/place/details/4643201/lermalermer
+g-hn-lermalermer|4.7|1119|Cà phê muối và cà phê trứng ngon, không gian xưa ấm cúng, cocktail giá mềm, nhân viên thân thiện.
+@https://wanderlog.com/place/details/431088/b%C3%A1nh-c%C4%83n-51
+g-nt-banh-can-51|3.3|2378|Tôm mực tươi, nước chấm ngon, đúng vị địa phương. Giờ cao điểm đông, phục vụ bị chê nhiều.
+@https://wanderlog.com/place/details/1392206/sam-lor-thai-restaurant-nha-trang
+g-nt-sam-lor-thai|4.5|1711|Món Thái đậm vị, quán sạch, ấm cúng, nhân viên thân thiện. Vài món chưa ấn tượng, phòng có lúc ồn.
+@https://wanderlog.com/place/details/5823449/b%C3%A1nh-b%C3%A8o-b%C3%A9-t%C6%B0
+g-nt-banh-beo-be-tu|4.4|693|Bánh tươi, hấp vừa tới, topping ngon, ra món nhanh, giá rẻ. Quán nhỏ, mùa hè hơi nóng.
+@https://wanderlog.com/place/details/14971326/numbersix-kohi
+g-nt-numbersix-kohi|4.7|44|Không gian hiện đại, thư thả, cà phê dừa ngon, chủ quán thân thiện. Dùng ly nhựa cả khi ngồi lại, vài món hơi ngọt.
+@https://wanderlog.com/place/details/14971325/rio-cafe
+g-nt-rio-cafe|4.5|87|Cà phê giá mềm, tầng trên sáng thoáng nhiều cây, nhạc dễ chịu. Bàn ghế kê chưa tiện, thiếu người thì phục vụ chậm.
+@https://wanderlog.com/place/details/8764693/ph%E1%BB%9F-th%C3%ACn
+g-hn-pho-thin-lo-duc|4.1|1723|Phở bò tái lăn đặc trưng, phục vụ thân thiện, không khí quán lâu năm. Chỉ có một món, có khách thấy thịt dai và vệ sinh chưa tốt.
+@https://wanderlog.com/place/details/1279405/x%C3%B4i-b%C3%BAn-m%C4%83ng-g%C3%A0-b%C3%A0-vui
+g-dn-ba-vui|4.6|312|Xôi gà và bún măng ngon, rẻ, ra món nhanh, nhân viên thân thiện. Có người thấy nước dùng nhạt.
+@https://wanderlog.com/place/details/9458082/h%C3%A0-th%C3%A0nh-mansion-vietnamese-restaurant
+g-hn-ha-thanh-mansion|4.8|1242|Món truyền thống, nhân viên am hiểu giúp chọn món, biệt thự Pháp cổ sang trọng.
+@https://wanderlog.com/place/details/4641294/ph%E1%BB%9F-b%C3%B2-l%C3%A2m
+g-hn-pho-bo-lam|4.6|452|Nước dùng đậm, thịt bò mềm, bánh phở tươi, chủ quán thân thiện. Xếp hàng lâu, có hôm hết sớm.
+@https://wanderlog.com/place/details/4728707/qu%C3%A1n-b%C3%A1nh-%C4%91%C3%BAc-n%C3%B3ng
+g-hn-banh-duc-nong-le-ngoc-han|4.3|1097|Bánh đúc đúng vị, đậm đà. Phục vụ chậm, chỗ ngồi hơi bừa.
+@https://wanderlog.com/list/geoCategory/388/best-cheap-eats-in-hanoi
+g-hn-xoi-yen|4.0|4619|Xôi rẻ, no bụng, thịt ba chỉ ngon. Có món nhiều dầu, hơi nhạt, phần nhỏ.
+@https://wanderlog.com/list/geoCategory/45444/best-french-restaurants-and-bistros-in-da-nang
+g-dn-le-comptoir|4.9|2459|Đồ ăn đậm vị, phục vụ chu đáo, không gian ấm cúng. Vài nhân viên còn thiếu kinh nghiệm, nhạc chưa hay.
+@https://wanderlog.com/place/details/4917114/h%E1%BB%A7-ti%E1%BA%BFu-h%E1%BB%93ng-ph%C3%A1t
+g-hu-tieu-hong-phat|4.6|3972|Hủ tiếu ngon, chế biến kỹ, phần đầy đặn. Giá hơi cao, phục vụ có lúc chậm.

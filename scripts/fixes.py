@@ -78,6 +78,8 @@ a(g+'every-half-tu-xuong','T2 07:00-21:00,T3-CN 07:00-21:30',W+'4916541/every-ha
 a(d+'bun-cha-ca-ba-hoa','06:00-21:00',W+'1279384/b%C3%BAn-ch%E1%BA%A3-c%C3%A1-b%C3%A0-hoa')
 a(d+'son-tra-marina','07:30-21:00',W+'4309605/s%C6%A1n-tr%C3%A0-marina')
 a(h+'refined','09:00-19:00',W+'6704599/refined-specialty-coffee-no-concept')
+a(T5+'sam-lor-thai','11:00-21:30',W+'1392206/sam-lor-thai-restaurant-nha-trang')
+a(T5+'nguyen-loan','05:00-22:00',W+'4386825/fish-noodle-soup-nguyen-loan')
 def apply(A):
     B={x['id']:x for x in A}
     for i,f in H.items():
@@ -90,7 +92,7 @@ EXTRA=[
 dict(id='g-the-running-bean',name='The Running Bean',kind='c',cuisine='Cafe và brunch',addr='115 Hồ Tùng Mậu',ward='Sài Gòn',area='Quận 1',lat=10.772886,lng=106.703302,price=2,priceText='',hours='07:30-22:00',use=['banbe','khach'],style=['hiendai'],note='Cà phê và brunch ở trung tâm. Có thêm chi nhánh ở Mạc Thị Bưởi.',award='',src=[['Funliday','https://www.funliday.com/pois/27772937'],['Toplist','https://toplist.vn/top-list/quan-ca-phe-co-menu-brunch-sang-chanh-tai-sai-gon-40656.htm']],city='hcm',img=[164,127,167]),
 dict(id='g-hn-the-running-bean',city='hn',name='The Running Bean',kind='c',cuisine='Cafe và brunch',addr='13 Ngô Thì Nhậm',ward='',area='',lat=21.017641,lng=105.853053,price=2,priceText='',hours='08:00-22:00',use=['banbe','khach'],style=['hoaico'],note='Brunch và cà phê trong nhà kiểu biệt thự Pháp.',award='',src=[['Trvlogue','https://www.trvlogue.com/en/hanoi-the-running-bean-brunch']],img=[164,127,167])]
 # Google ghi đã đóng cửa hẳn (xem qua Wanderlog, bản lưu 11-12/2026)
-CLOSED={'g-okkio-caffe-le-loi','g-dn-ikigai-garden-cafe','g-nt-lanterns'}
+CLOSED={'g-okkio-caffe-le-loi','g-dn-ikigai-garden-cafe','g-nt-lanterns','g-nt-rainforest'}
 def feedback(A):
     B={x['id']:x for x in A};u=''
     for l in open('/root/work/feedback.txt',encoding='utf8'):
@@ -104,4 +106,6 @@ def feedback(A):
     for i in ('g-hn-hanoi-roastery','g-nt-gu-coffee-more'):
         if i in B: B[i]['note']+=' Google đang ghi tạm đóng cửa, nên gọi trước.'
     if 'g-nt-banh-xeo-chao' in B: B['g-nt-banh-xeo-chao']['note']+=' Google đang ghi địa chỉ 101 Trần Nhật Duật, nên xem bản đồ trước khi đi.'
+    for i,t in {'g-nt-nem-nuong-ngoc-tien':' Có một trang ít đánh giá trên Google ghi đã đóng cửa, nên gọi trước.','g-nt-banh-can-51':' Google đang ghi địa chỉ mới ở 9 Thái Nguyên, nên xem bản đồ trước khi đi.','g-hn-bun-dau-hang-khay':' Có nhận xét trên Google nói quán đã dời đi, nên hỏi trước.'}.items():
+        if i in B: B[i]['note']+=t
     A[:]=[x for x in A if x['id'] not in CLOSED]

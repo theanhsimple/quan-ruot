@@ -212,6 +212,13 @@
 123,
 124,
 125
+],
+"fb": [
+3.9,
+534,
+"Cơm thố kiểu Quảng Đông nấu như ở nhà, chủ quán thân thiện.",
+"Giá cao, chỗ chật, có người thấy chất lượng giảm.",
+"https://wanderlog.com/place/details/5811156/ti%E1%BB%87m-c%C6%A1m-th%E1%BB%91-chuy%C3%AAn-k%C3%BD"
 ]
 },
 {
@@ -1142,6 +1149,13 @@
 34,
 35,
 36
+],
+"fb": [
+4.6,
+3972,
+"Hủ tiếu ngon, chế biến kỹ, phần đầy đặn.",
+"Giá hơi cao, phục vụ có lúc chậm.",
+"https://wanderlog.com/place/details/4917114/h%E1%BB%A7-ti%E1%BA%BFu-h%E1%BB%93ng-ph%C3%A1t"
 ]
 },
 {
@@ -3453,6 +3467,13 @@
 103,
 114,
 108
+],
+"fb": [
+4.7,
+392,
+"Món Pháp cổ điển, không gian ấm kiểu Paris, phục vụ chu đáo, ốc sên và steak được khen.",
+"Có khách thấy chưa có món đặc sắc riêng, đùi cừu chưa đủ mềm.",
+"https://wanderlog.com/place/details/8736058/la-fontaine-french-bistrot"
 ]
 },
 {
@@ -4273,6 +4294,13 @@
 67,
 68,
 66
+],
+"fb": [
+4.6,
+312,
+"Xôi gà và bún măng ngon, rẻ, ra món nhanh, nhân viên thân thiện.",
+"Có người thấy nước dùng nhạt.",
+"https://wanderlog.com/place/details/1279405/x%C3%B4i-b%C3%BAn-m%C4%83ng-g%C3%A0-b%C3%A0-vui"
 ]
 },
 {
@@ -4751,6 +4779,13 @@
 27,
 28,
 29
+],
+"fb": [
+4.2,
+2123,
+"Nước dùng đậm, chả cá tươi, phần nhiều, nhân viên thân thiện.",
+"Chỉ nhận tiền mặt, có lúc đông.",
+"https://wanderlog.com/place/details/1531214/b%C3%BAn-ch%E1%BA%A3-c%C3%A1-109"
 ]
 },
 {
@@ -5169,6 +5204,13 @@
 40,
 41,
 42
+],
+"fb": [
+4.8,
+1590,
+"Thịt nướng đậm vị, tự cuốn thú vị, nhân viên chỉ cách cuốn tận tình.",
+"Giờ cao điểm chờ lâu, ít chỗ ngồi.",
+"https://wanderlog.com/place/details/5033699/qu%C3%A1n-phu-h%C3%B4ng"
 ]
 },
 {
@@ -5293,6 +5335,13 @@
 119,
 120,
 118
+],
+"fb": [
+4.9,
+4283,
+"Món đậm đà, trình bày đẹp, phục vụ chu đáo, không khí dễ chịu.",
+"",
+"https://wanderlog.com/place/details/9827101/rang-michelin-bib-gourmand-awarded-indian-restaurant"
 ]
 },
 {
@@ -6105,6 +6154,13 @@
 "img": [
 60,
 61
+],
+"fb": [
+4.0,
+431,
+"Bánh tráng kẹp ngon, giá rẻ, có gỏi mít, người bán thân thiện.",
+"Vài khách chưa hài lòng về món hoặc thái độ.",
+"https://wanderlog.com/place/details/1468809/b%C3%A1nh-tr%C3%A1ng-k%E1%BA%B9p-d%C3%AC-hoa"
 ]
 },
 {
@@ -6146,6 +6202,13 @@
 108,
 109,
 110
+],
+"fb": [
+4.9,
+2459,
+"Đồ ăn đậm vị, phục vụ chu đáo, không gian ấm cúng.",
+"Vài nhân viên còn thiếu kinh nghiệm, nhạc chưa hay.",
+"https://wanderlog.com/list/geoCategory/45444/best-french-restaurants-and-bistros-in-da-nang"
 ]
 },
 {
@@ -6900,7 +6963,7 @@
 "banbe"
 ],
 "style": [],
-"note": "Nem lụi và nem nướng cuốn rau.",
+"note": "Nem lụi và nem nướng cuốn rau. Có một trang ít đánh giá trên Google ghi đã đóng cửa, nên gọi trước.",
 "award": "",
 "src": [
 [
@@ -7198,7 +7261,7 @@
 "lng": 109.188324,
 "price": 1,
 "priceText": "20.000-40.000đ",
-"hours": "",
+"hours": "05:00-22:00",
 "use": [
 "nhanh"
 ],
@@ -7209,6 +7272,10 @@
 [
 "Alma Resort",
 "https://www.alma-resort.com/best-restaurants-in-nha-trang/"
+],
+[
+"Wanderlog",
+"https://wanderlog.com/place/details/4386825/fish-noodle-soup-nguyen-loan"
 ]
 ],
 "img": [
@@ -7436,7 +7503,7 @@
 "banbe"
 ],
 "style": [],
-"note": "Bánh căn mực, bán từ chiều.",
+"note": "Bánh căn mực, bán từ chiều. Google đang ghi địa chỉ mới ở 9 Thái Nguyên, nên xem bản đồ trước khi đi.",
 "award": "",
 "src": [
 [
@@ -7447,6 +7514,13 @@
 "img": [
 23,
 22
+],
+"fb": [
+3.3,
+2378,
+"Tôm mực tươi, nước chấm ngon, đúng vị địa phương.",
+"Giờ cao điểm đông, phục vụ bị chê nhiều.",
+"https://wanderlog.com/place/details/431088/b%C3%A1nh-c%C4%83n-51"
 ]
 },
 {
@@ -7518,41 +7592,6 @@
 "img": [
 22,
 23
-]
-},
-{
-"id": "g-nt-rainforest",
-"city": "nt",
-"name": "Rainforest",
-"kind": "c",
-"cuisine": "Cà phê rừng nhiệt đới",
-"addr": "146 Võ Trứ",
-"ward": "Nha Trang",
-"area": "Trung tâm Nha Trang",
-"lat": 12.240846,
-"lng": 109.191969,
-"price": 2,
-"priceText": "45.000-70.000đ",
-"hours": "07:00-22:30",
-"use": [
-"chup",
-"giadinh"
-],
-"style": [
-"cay"
-],
-"note": "Trang trí như khu rừng, cuối tuần đông.",
-"award": "",
-"src": [
-[
-"Vinpearl",
-"https://vinpearl.com/vi/diem-danh-14-quan-cafe-dep-o-nha-trang-hut-khach-nhat"
-]
-],
-"img": [
-154,
-141,
-167
 ]
 },
 {
@@ -7671,6 +7710,13 @@
 "img": [
 61,
 60
+],
+"fb": [
+4.4,
+693,
+"Bánh tươi, hấp vừa tới, topping ngon, ra món nhanh, giá rẻ.",
+"Quán nhỏ, mùa hè hơi nóng.",
+"https://wanderlog.com/place/details/5823449/b%C3%A1nh-b%C3%A8o-b%C3%A9-t%C6%B0"
 ]
 },
 {
@@ -8112,6 +8158,13 @@
 137,
 148,
 170
+],
+"fb": [
+4.5,
+87,
+"Cà phê giá mềm, tầng trên sáng thoáng nhiều cây, nhạc dễ chịu.",
+"Bàn ghế kê chưa tiện, thiếu người thì phục vụ chậm.",
+"https://wanderlog.com/place/details/14971325/rio-cafe"
 ]
 },
 {
@@ -8188,6 +8241,13 @@
 138,
 151,
 171
+],
+"fb": [
+4.7,
+44,
+"Không gian hiện đại, thư thả, cà phê dừa ngon, chủ quán thân thiện.",
+"Dùng ly nhựa cả khi ngồi lại, vài món hơi ngọt.",
+"https://wanderlog.com/place/details/14971326/numbersix-kohi"
 ]
 },
 {
@@ -8521,7 +8581,7 @@
 "lng": 109.192118,
 "price": 2,
 "priceText": "100.000-300.000đ/người",
-"hours": "",
+"hours": "11:00-21:30",
 "use": [
 "banbe"
 ],
@@ -8532,11 +8592,22 @@
 [
 "Sen Spa Nha Trang",
 "https://senspanhatrang.com/en/dinner-in-nha-trang/"
+],
+[
+"Wanderlog",
+"https://wanderlog.com/place/details/1392206/sam-lor-thai-restaurant-nha-trang"
 ]
 ],
 "img": [
 121,
 122
+],
+"fb": [
+4.5,
+1711,
+"Món Thái đậm vị, quán sạch, ấm cúng, nhân viên thân thiện.",
+"Vài món chưa ấn tượng, phòng có lúc ồn.",
+"https://wanderlog.com/place/details/1392206/sam-lor-thai-restaurant-nha-trang"
 ]
 },
 {
@@ -9581,6 +9652,13 @@
 12,
 13,
 14
+],
+"fb": [
+4.6,
+452,
+"Nước dùng đậm, thịt bò mềm, bánh phở tươi, chủ quán thân thiện.",
+"Xếp hàng lâu, có hôm hết sớm.",
+"https://wanderlog.com/place/details/4641294/ph%E1%BB%9F-b%C3%B2-l%C3%A2m"
 ]
 },
 {
@@ -10153,6 +10231,13 @@
 92,
 93,
 70
+],
+"fb": [
+4.8,
+1242,
+"Món truyền thống, nhân viên am hiểu giúp chọn món, biệt thự Pháp cổ sang trọng.",
+"",
+"https://wanderlog.com/place/details/9458082/h%C3%A0-th%C3%A0nh-mansion-vietnamese-restaurant"
 ]
 },
 {
@@ -10827,6 +10912,13 @@
 146,
 155,
 167
+],
+"fb": [
+4.6,
+845,
+"Yên tĩnh, nhiều sách, nhiều tầng, nhân viên thân thiện.",
+"Có người chưa thích cà phê robusta, có lúc đông.",
+"https://wanderlog.com/place/details/4136416/the-wiselands-coffee"
 ]
 },
 {
@@ -10948,6 +11040,13 @@
 147,
 148,
 168
+],
+"fb": [
+4.7,
+1119,
+"Cà phê muối và cà phê trứng ngon, không gian xưa ấm cúng, cocktail giá mềm, nhân viên thân thiện.",
+"",
+"https://wanderlog.com/place/details/4643201/lermalermer"
 ]
 },
 {
@@ -11030,6 +11129,13 @@
 2,
 3,
 4
+],
+"fb": [
+4.1,
+1723,
+"Phở bò tái lăn đặc trưng, phục vụ thân thiện, không khí quán lâu năm.",
+"Chỉ có một món, có khách thấy thịt dai và vệ sinh chưa tốt.",
+"https://wanderlog.com/place/details/8764693/ph%E1%BB%9F-th%C3%ACn"
 ]
 },
 {
@@ -11066,6 +11172,13 @@
 126,
 151,
 169
+],
+"fb": [
+4.6,
+555,
+"Trang trí hoài cổ, yên tĩnh để làm việc hoặc đọc sách, nhân viên thân thiện.",
+"Muốn trả thẻ phải xuống tầng dưới.",
+"https://wanderlog.com/place/details/423127/hoa10gi%E1%BB%9D-hoa-t%C6%B0%C6%A1i-phong-c%C3%A1ch-vintage"
 ]
 },
 {
@@ -11435,6 +11548,13 @@
 68,
 66,
 67
+],
+"fb": [
+4.0,
+4619,
+"Xôi rẻ, no bụng, thịt ba chỉ ngon.",
+"Có món nhiều dầu, hơi nhạt, phần nhỏ.",
+"https://wanderlog.com/list/geoCategory/388/best-cheap-eats-in-hanoi"
 ]
 },
 {
@@ -11678,6 +11798,13 @@
 "img": [
 60,
 61
+],
+"fb": [
+4.3,
+1097,
+"Bánh đúc đúng vị, đậm đà.",
+"Phục vụ chậm, chỗ ngồi hơi bừa.",
+"https://wanderlog.com/place/details/4728707/qu%C3%A1n-b%C3%A1nh-%C4%91%C3%BAc-n%C3%B3ng"
 ]
 },
 {
@@ -11872,7 +11999,7 @@
 "nhanh"
 ],
 "style": [],
-"note": "Bún đậu mắm tôm ngay cạnh hồ Hoàn Kiếm.",
+"note": "Bún đậu mắm tôm ngay cạnh hồ Hoàn Kiếm. Có nhận xét trên Google nói quán đã dời đi, nên hỏi trước.",
 "award": "",
 "src": [
 [
