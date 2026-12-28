@@ -55,7 +55,7 @@
 "lng": 106.700369,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "06:30-10:30",
 "use": [
 "nhanh"
 ],
@@ -66,6 +66,10 @@
 [
 "Miss Saigon Tours",
 "https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-minh"
 ]
 ],
 "city": "hcm",
@@ -127,7 +131,7 @@
 "lng": 106.70451,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "T2 05:30-14:00,T3-CN 05:30-20:30",
 "use": [
 "nhanh"
 ],
@@ -138,6 +142,10 @@
 [
 "Miss Saigon Tours",
 "https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-phuong"
 ]
 ],
 "city": "hcm",
@@ -230,7 +238,7 @@
 "lng": 106.699244,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "CN 07:00-21:00,T2 07:00-18:00,T3-T6 07:00-21:00,T7 07:00-18:00",
 "use": [
 "hen",
 "banbe"
@@ -244,6 +252,10 @@
 [
 "VietnamTour",
 "https://vietnamtour.in/coffee-shops-in-ho-chi-minh-city/"
+],
+[
+"Wanderlog",
+"https://wanderlog.com/place/details/410079/the-vintage-emporium-a-kao"
 ]
 ],
 "city": "hcm",
@@ -341,7 +353,7 @@
 "lng": 106.697628,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "10:30-23:00",
 "use": [
 "hen",
 "banbe"
@@ -353,6 +365,14 @@
 [
 "Miss Saigon Tours",
 "https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Foodle",
+"https://foodle.pro/restaurants/ho-chi-minh-city/la-lola-saigon"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/la-lola"
 ]
 ],
 "city": "hcm",
@@ -518,7 +538,7 @@
 "lng": 106.696122,
 "price": 1,
 "priceText": "25.000-65.000đ",
-"hours": "",
+"hours": "07:00-21:30",
 "use": [
 "banbe"
 ],
@@ -531,6 +551,10 @@
 [
 "VietnamTour",
 "https://vietnamtour.in/coffee-shops-in-ho-chi-minh-city/"
+],
+[
+"Wanderlog",
+"https://wanderlog.com/place/details/1082374/little-hanoi-egg-coffee-yersin"
 ]
 ],
 "city": "hcm",
@@ -848,7 +872,7 @@
 "lng": 106.691065,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "06:30-21:00",
 "use": [
 "nhanh"
 ],
@@ -859,6 +883,10 @@
 [
 "Miss Saigon Tours",
 "https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-huong-binh"
 ]
 ],
 "city": "hcm",
@@ -912,14 +940,14 @@
 "name": "Phở Miến Gà Kỳ Đồng",
 "kind": "r",
 "cuisine": "Phở và miến gà",
-"addr": "Hẻm 14 Kỳ Đồng",
+"addr": "14/5 Bis Kỳ Đồng",
 "ward": "Nhiêu Lộc",
 "area": "Quận 3",
 "lat": 10.783927,
 "lng": 106.681981,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "05:30-22:30",
 "use": [
 "nhanh"
 ],
@@ -930,6 +958,10 @@
 [
 "Miss Saigon Tours",
 "https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-mien-ga-ky-%C4%91ong"
 ]
 ],
 "city": "hcm",
@@ -1023,7 +1055,7 @@
 "lat": 10.781511,
 "lng": 106.686895,
 "price": 2,
-"priceText": "",
+"priceText": "40.000-105.000đ",
 "hours": "",
 "use": [
 "chup",
@@ -1039,6 +1071,10 @@
 [
 "Thông Tin Địa Điểm",
 "https://thongtindiadiem.com/top-10-quan-ca-phe-dep-nhat-tp-hcm-de-song-ao-cuoi-tuan/"
+],
+[
+"MIA.vn",
+"https://mia.vn/cam-nang-du-lich/da-bao-concept-co-gi-19884"
 ]
 ],
 "city": "hcm",
@@ -1103,8 +1139,8 @@
 "lat": 10.808332,
 "lng": 106.73325,
 "price": 2,
-"priceText": "",
-"hours": "",
+"priceText": "30.000-50.000đ",
+"hours": "T2-T6 07:00-22:00,T7-CN 07:00-22:30",
 "use": [
 "chup",
 "hen"
@@ -1118,6 +1154,14 @@
 [
 "Thông Tin Địa Điểm",
 "https://thongtindiadiem.com/top-10-quan-ca-phe-dep-nhat-tp-hcm-de-song-ao-cuoi-tuan/"
+],
+[
+"Wanderlog",
+"https://wanderlog.com/place/details/4118325/bonjour-cafe-the-art"
+],
+[
+"MIA.vn",
+"https://mia.vn/cam-nang-du-lich/bonjour-cafe-the-art-21645"
 ]
 ],
 "city": "hcm",
@@ -1175,7 +1219,7 @@
 "lng": 106.744447,
 "price": 3,
 "priceText": "",
-"hours": "",
+"hours": "08:00-24:00",
 "use": [
 "hen",
 "khach"
@@ -1189,6 +1233,10 @@
 [
 "Thông Tin Địa Điểm",
 "https://thongtindiadiem.com/top-10-quan-ca-phe-dep-nhat-tp-hcm-de-song-ao-cuoi-tuan/"
+],
+[
+"Wanderlog",
+"https://wanderlog.com/place/details/1082289/the-deck-saigon"
 ]
 ],
 "city": "hcm",
@@ -1245,7 +1293,7 @@
 "lat": 10.855966,
 "lng": 106.74898,
 "price": 1,
-"priceText": "",
+"priceText": "40.000-80.000đ",
 "hours": "",
 "use": [
 "chup",
@@ -1260,6 +1308,10 @@
 [
 "Thông Tin Địa Điểm",
 "https://thongtindiadiem.com/top-10-quan-ca-phe-dep-nhat-tp-hcm-de-song-ao-cuoi-tuan/"
+],
+[
+"MIA.vn",
+"https://mia.vn/cam-nang-du-lich/tiem-ca-phe-noong-oi-sai-gon-21325"
 ]
 ],
 "city": "hcm",
@@ -1571,7 +1623,7 @@
 "lng": 106.71,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "06:30-21:00",
 "use": [
 "nhanh"
 ],
@@ -1582,6 +1634,10 @@
 [
 "Miss Saigon Tours",
 "https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-chao"
 ]
 ],
 "city": "hcm",
@@ -1637,18 +1693,22 @@
 "lng": 106.688548,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "09:00-22:30",
 "use": [
 "giadinh",
 "banbe"
 ],
 "style": [],
 "note": "Món Việt, có trong danh sách Bib Gourmand 2026.",
-"award": "Bib Gourmand",
+"award": "",
 "src": [
 [
 "The Viet Media",
 "https://en.thevietmedia.net/vietnam-michelin-guide/"
+],
+[
+"MIA.vn",
+"https://mia.vn/cam-nang-du-lich/vi-que-kitchen-tphcm-16064"
 ]
 ],
 "city": "hcm",
@@ -1705,7 +1765,7 @@
 "lng": 106.699236,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "06:30-20:30",
 "use": [
 "nhanh"
 ],
@@ -1716,6 +1776,10 @@
 [
 "Miss Saigon Tours",
 "https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/xoi-ga-number-one"
 ]
 ],
 "city": "hcm",
@@ -1773,7 +1837,7 @@
 "lng": 106.68767,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "06:00-01:00",
 "use": [
 "nhanh",
 "giadinh"
@@ -1785,6 +1849,10 @@
 [
 "Miss Saigon Tours",
 "https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-hung"
 ]
 ],
 "city": "hcm",
@@ -1806,7 +1874,7 @@
 "lng": 106.693611,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "07:00-22:00",
 "use": [
 "lam",
 "banbe"
@@ -1820,6 +1888,10 @@
 [
 "Brew Atlas",
 "https://brewatlas.co/ho-chi-minh-city/district-3"
+],
+[
+"Laptop Friendly Cafe",
+"https://laptopfriendlycafe.com/cafes/ho-chi-minh-city/la-viet-coffee-saigon-hai-ba-trung"
 ]
 ],
 "city": "hcm",
@@ -1841,7 +1913,7 @@
 "lng": 106.684646,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "11:00-22:15",
 "use": [
 "banbe"
 ],
@@ -1852,6 +1924,10 @@
 [
 "Miss Saigon Tours",
 "https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/oc-%C4%91ao"
 ]
 ],
 "city": "hcm",
@@ -1872,8 +1948,8 @@
 "lat": 10.788101,
 "lng": 106.687565,
 "price": 1,
-"priceText": "",
-"hours": "",
+"priceText": "50.000-80.000đ",
+"hours": "T3-CN 07:00-19:00",
 "use": [
 "lam"
 ],
@@ -1886,6 +1962,10 @@
 [
 "Brew Atlas",
 "https://brewatlas.co/ho-chi-minh-city/district-3"
+],
+[
+"MIA.vn",
+"https://mia.vn/cam-nang-du-lich/ghe-cafe-slow-sai-gon-13171"
 ]
 ],
 "city": "hcm",
@@ -1978,7 +2058,7 @@
 "lng": 106.685764,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "09:30-21:30",
 "use": [
 "nhanh",
 "banbe"
@@ -1990,6 +2070,10 @@
 [
 "Miss Saigon Tours",
 "https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/co-lieng"
 ]
 ],
 "city": "hcm",
@@ -2010,7 +2094,7 @@
 "lng": 106.690923,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "08:00-19:00",
 "use": [
 "lam"
 ],
@@ -2023,6 +2107,14 @@
 [
 "Brew Atlas",
 "https://brewatlas.co/ho-chi-minh-city/district-3"
+],
+[
+"Wanderlog",
+"https://wanderlog.com/place/details/2335412/the-hummingbird-caf--roastery"
+],
+[
+"MIA.vn",
+"https://mia.vn/cam-nang-du-lich/hummingbird-cafe-saigon-17312"
 ]
 ],
 "city": "hcm",
@@ -2037,14 +2129,14 @@
 "name": "Bếp Người Hội An",
 "kind": "r",
 "cuisine": "Món Hội An",
-"addr": "Khu Võ Thị Sáu, Trần Quốc Toản",
+"addr": "22 Trần Quốc Toản",
 "ward": "Xuân Hòa",
 "area": "Quận 3",
 "lat": 10.788548,
 "lng": 106.688889,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "09:00-15:00,16:00-21:00",
 "use": [
 "nhanh",
 "giadinh"
@@ -2056,6 +2148,10 @@
 [
 "Miss Saigon Tours",
 "https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/bep-nguoi-hoi-an"
 ]
 ],
 "city": "hcm",
@@ -2111,7 +2207,7 @@
 "lng": 106.684517,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "06:00-11:00,17:00-21:00",
 "use": [
 "nhanh"
 ],
@@ -2122,6 +2218,10 @@
 [
 "Miss Saigon Tours",
 "https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-bo-phu-gia"
 ]
 ],
 "city": "hcm",
@@ -2177,7 +2277,7 @@
 "lng": 106.682072,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "15:00-20:00",
 "use": [
 "giadinh",
 "banbe"
@@ -2189,6 +2289,10 @@
 [
 "Miss Saigon Tours",
 "https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/quan-an-ngu-binh"
 ]
 ],
 "city": "hcm",
@@ -2210,7 +2314,7 @@
 "lng": 106.689325,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "08:00-17:00",
 "use": [
 "hen"
 ],
@@ -2227,6 +2331,10 @@
 [
 "Saucefish",
 "https://saucefish.com/7-best-specialty-cafe-ho-chi-minh-saigon-coffee/"
+],
+[
+"Saigon Hot Takes",
+"https://saigonhottakes.substack.com/p/cafes-for-coffee-nerds"
 ]
 ],
 "city": "hcm",
@@ -2248,7 +2356,7 @@
 "lng": 106.66244,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "07:00-20:30",
 "use": [
 "nhanh"
 ],
@@ -2259,6 +2367,10 @@
 [
 "Miss Saigon Tours",
 "https://misssaigontours.com/michelin-guide-ho-chi-minh-city/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/bun-thit-nuong-hoang-van"
 ]
 ],
 "city": "hcm",
@@ -2280,7 +2392,7 @@
 "lng": 106.700843,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "08:00-16:00",
 "use": [
 "banbe"
 ],
@@ -2293,6 +2405,10 @@
 [
 "Saucefish",
 "https://saucefish.com/7-best-specialty-cafe-ho-chi-minh-saigon-coffee/"
+],
+[
+"Saigon Hot Takes",
+"https://saigonhottakes.substack.com/p/cafes-for-coffee-nerds"
 ]
 ],
 "city": "hcm",
@@ -2314,7 +2430,7 @@
 "lng": 106.696955,
 "price": 4,
 "priceText": "",
-"hours": "",
+"hours": "T4-T2 19:00-23:00",
 "use": [
 "hen"
 ],
@@ -2329,6 +2445,10 @@
 [
 "The Viet Media",
 "https://en.thevietmedia.net/vietnam-michelin-guide/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/tales-by-chapter"
 ]
 ],
 "city": "hcm",
@@ -2350,7 +2470,7 @@
 "lng": 106.691669,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "T2 10:00-17:00,T3 10:00-16:00,T4-T6 10:00-17:00,T7-CN 08:30-17:00",
 "use": [
 "lam",
 "hen"
@@ -2365,6 +2485,10 @@
 [
 "Saucefish",
 "https://saucefish.com/7-best-specialty-cafe-ho-chi-minh-saigon-coffee/"
+],
+[
+"Wanderlog",
+"https://wanderlog.com/place/details/4783915/grandmum-cafe"
 ]
 ],
 "city": "hcm",
@@ -2457,7 +2581,7 @@
 "lng": 106.703972,
 "price": 4,
 "priceText": "",
-"hours": "",
+"hours": "T5-T3 17:30-20:45,T7-CN 11:30-13:30",
 "use": [
 "hen"
 ],
@@ -2472,6 +2596,10 @@
 [
 "The Viet Media",
 "https://en.thevietmedia.net/vietnam-michelin-guide/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/the-monkey-gallery-dining"
 ]
 ],
 "city": "hcm",
@@ -2528,7 +2656,7 @@
 "lng": 106.731923,
 "price": 4,
 "priceText": "",
-"hours": "",
+"hours": "T3-CN 17:00-23:00",
 "use": [
 "hen",
 "khach"
@@ -2544,6 +2672,10 @@
 [
 "The Viet Media",
 "https://en.thevietmedia.net/vietnam-michelin-guide/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/sono"
 ]
 ],
 "city": "hcm",
@@ -3084,7 +3216,7 @@
 "lng": 106.732902,
 "price": 4,
 "priceText": "4.990.000đ/người (8 món)",
-"hours": "",
+"hours": "T3-CN 18:00-21:00,T5-CN 11:45-13:00",
 "use": [
 "hen",
 "khach"
@@ -3100,6 +3232,10 @@
 [
 "The Viet Media",
 "https://en.thevietmedia.net/vietnam-michelin-guide/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/la-villa-1201811"
 ]
 ],
 "city": "hcm",
@@ -3219,8 +3355,8 @@
 "lat": 10.771474,
 "lng": 106.692387,
 "price": 1,
-"priceText": "Khoảng 78.000đ/ổ",
-"hours": "",
+"priceText": "38.000-78.000đ",
+"hours": "06:00-22:00",
 "use": [
 "nhanh"
 ],
@@ -3231,6 +3367,10 @@
 [
 "Saigon Go Where",
 "https://saigongowhere.com/en/what-to-eat-ho-chi-minh-city/"
+],
+[
+"MIA.vn",
+"https://mia.vn/cam-nang-du-lich/banh-mi-huynh-hoa-20296"
 ]
 ],
 "city": "hcm",
@@ -3437,7 +3577,7 @@
 "lng": 106.729172,
 "price": 4,
 "priceText": "",
-"hours": "",
+"hours": "T6-T3 18:00-23:00,CN-T2 12:00-15:00",
 "use": [
 "hen",
 "khach"
@@ -3453,6 +3593,10 @@
 [
 "Vietnam Gift",
 "https://vietnam-gift.com/en/travel-guide/hcm-michelin-restaurants/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ho-chi-minh/ho-chi-minh_2978179/restaurant/upstairs"
 ]
 ],
 "city": "hcm",
@@ -3554,7 +3698,7 @@
 "lng": 108.239574,
 "price": 4,
 "priceText": "",
-"hours": "",
+"hours": "17:30-20:45,T2 10:30-14:00,T4 10:30-14:00,T6 10:30-14:00",
 "use": [
 "hen",
 "khach"
@@ -3570,6 +3714,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/nen-danang"
 ]
 ],
 "img": [
@@ -3623,14 +3771,14 @@
 "name": "Bún Mắm Bà Đông",
 "kind": "r",
 "cuisine": "Bún mắm",
-"addr": "141-145 Huỳnh Thúc Kháng",
+"addr": "145 Huỳnh Thúc Kháng",
 "ward": "Hải Châu",
 "area": "Hải Châu",
 "lat": 16.058987,
 "lng": 108.217975,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "06:00-19:00",
 "use": [
 "nhanh"
 ],
@@ -3645,6 +3793,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/ba-%C4%91ong"
 ]
 ],
 "img": [
@@ -3666,7 +3818,7 @@
 "lng": 108.220689,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "04:00-21:00",
 "use": [
 "nhanh"
 ],
@@ -3681,6 +3833,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/ba-vui"
 ]
 ],
 "img": [
@@ -3701,7 +3857,7 @@
 "lat": 16.069144,
 "lng": 108.223876,
 "price": 2,
-"priceText": "",
+"priceText": "35.000-65.000đ",
 "hours": "08:00-21:00",
 "use": [
 "lam",
@@ -3716,6 +3872,10 @@
 [
 "Roavara",
 "https://roavara.com/best-cafes-in-da-nang/"
+],
+[
+"MIA.vn",
+"https://mia.vn/cam-nang-du-lich/quan-cafe-dep-o-da-nang-12784"
 ]
 ],
 "img": [
@@ -3737,7 +3897,7 @@
 "lng": 108.219536,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "16:00-20:00",
 "use": [
 "nhanh",
 "banbe"
@@ -3753,6 +3913,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/banh-beo-banh-%C4%91ap"
 ]
 ],
 "img": [
@@ -3773,7 +3937,7 @@
 "lng": 108.240083,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "T5-T2 10:00-21:00",
 "use": [
 "banbe",
 "giadinh"
@@ -3789,6 +3953,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/banh-xeo-76"
 ]
 ],
 "img": [
@@ -3808,7 +3976,7 @@
 "lat": 16.067383,
 "lng": 108.22174,
 "price": 1,
-"priceText": "",
+"priceText": "35.000-47.000đ",
 "hours": "",
 "use": [
 "banbe",
@@ -3824,6 +3992,10 @@
 [
 "Da Nang Hotel Guide",
 "https://www.dananghotelguide.com/best-cafes-da-nang.html"
+],
+[
+"MIA.vn",
+"https://mia.vn/cam-nang-du-lich/quan-cafe-dep-o-da-nang-12784"
 ]
 ],
 "img": [
@@ -3845,7 +4017,7 @@
 "lng": 108.219796,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "09:00-21:00",
 "use": [
 "banbe",
 "giadinh"
@@ -3861,6 +4033,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/banh-xeo-tom-nhay-co-ba"
 ]
 ],
 "img": [
@@ -3952,7 +4128,7 @@
 "lng": 108.221433,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "06:00-21:00",
 "use": [
 "nhanh"
 ],
@@ -3967,6 +4143,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Funliday",
+"https://www.funliday.com/posts/danang-michelin/"
 ]
 ],
 "img": [
@@ -3988,7 +4168,7 @@
 "lng": 108.223062,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "06:00-10:00",
 "use": [
 "nhanh"
 ],
@@ -4003,6 +4183,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/bun-bo-hue-ba-thuong"
 ]
 ],
 "img": [
@@ -4059,7 +4243,7 @@
 "lng": 108.220694,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "06:00-22:00",
 "use": [
 "nhanh"
 ],
@@ -4074,6 +4258,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/bun-cha-ca-109"
 ]
 ],
 "img": [
@@ -4095,7 +4283,7 @@
 "lng": 108.22082,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "06:00-21:00",
 "use": [
 "nhanh"
 ],
@@ -4110,6 +4298,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/bun-cha-ca-hon"
 ]
 ],
 "img": [
@@ -4165,7 +4357,7 @@
 "lng": 108.2452,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "10:00-23:00",
 "use": [
 "nhanh",
 "giadinh"
@@ -4181,6 +4373,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/co-chu-nho"
 ]
 ],
 "img": [
@@ -4201,7 +4397,7 @@
 "lng": 108.237049,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "T5-T3 11:30-23:30,T4 11:30-21:30",
 "use": [
 "banbe",
 "giadinh"
@@ -4217,6 +4413,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/indian-aroma-restaurant"
 ]
 ],
 "img": [
@@ -4309,7 +4509,7 @@
 "lng": 108.207963,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "09:30-22:15",
 "use": [
 "banbe",
 "giadinh"
@@ -4325,6 +4525,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/nam-hien-phan-thanh-street"
 ]
 ],
 "img": [
@@ -4380,7 +4584,7 @@
 "lng": 108.217525,
 "price": 1,
 "priceText": "Món từ khoảng 2,3 USD",
-"hours": "",
+"hours": "09:00-21:00",
 "use": [
 "giadinh"
 ],
@@ -4397,6 +4601,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/ngoc-chi"
 ]
 ],
 "img": [
@@ -4418,7 +4626,7 @@
 "lng": 108.222914,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "T3-CN 10:30-14:00,16:00-21:30",
 "use": [
 "nhanh"
 ],
@@ -4433,6 +4641,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/phu-hong"
 ]
 ],
 "img": [
@@ -4489,7 +4701,7 @@
 "lng": 108.221193,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "06:00-22:30",
 "use": [
 "giadinh",
 "banbe"
@@ -4505,6 +4717,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/que-xua"
 ]
 ],
 "img": [
@@ -4526,7 +4742,7 @@
 "lng": 108.247962,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "11:30-15:00,17:30-22:30",
 "use": [
 "banbe",
 "hen"
@@ -4542,6 +4758,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/rang"
 ]
 ],
 "img": [
@@ -4598,7 +4818,7 @@
 "lng": 108.228995,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "10:00-22:00",
 "use": [
 "giadinh",
 "hen"
@@ -4616,6 +4836,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/shamballa"
 ]
 ],
 "img": [
@@ -4637,7 +4861,7 @@
 "lng": 108.24164,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "10:00-22:00",
 "use": [
 "banbe",
 "giadinh"
@@ -4653,6 +4877,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/thia-go%C2%A0"
 ]
 ],
 "img": [
@@ -4709,7 +4937,7 @@
 "lng": 108.224888,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "10:30-21:30",
 "use": [
 "giadinh",
 "banbe"
@@ -4725,6 +4953,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/an-thoi"
 ]
 ],
 "img": [
@@ -4746,7 +4978,7 @@
 "lng": 108.2133,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "06:00-22:00",
 "use": [
 "nhanh"
 ],
@@ -4761,6 +4993,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/banh-canh-yen"
 ]
 ],
 "img": [
@@ -4817,7 +5053,7 @@
 "lng": 108.216219,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "09:30-21:30",
 "use": [
 "banbe",
 "giadinh"
@@ -4833,6 +5069,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/banh-xeo-ba-duong"
 ]
 ],
 "img": [
@@ -4853,7 +5093,7 @@
 "lng": 108.246516,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "09:00-24:00",
 "use": [
 "banbe",
 "giadinh"
@@ -4871,6 +5111,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/be-man"
 ]
 ],
 "img": [
@@ -4927,7 +5171,7 @@
 "lng": 108.24516,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "10:30-21:00",
 "use": [
 "banbe",
 "giadinh"
@@ -4943,6 +5187,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/bep-cuon"
 ]
 ],
 "img": [
@@ -4964,7 +5212,7 @@
 "lng": 108.221043,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "10:00-15:00",
 "use": [
 "giadinh",
 "banbe"
@@ -4980,6 +5228,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/bep-hen"
 ]
 ],
 "img": [
@@ -4994,14 +5246,14 @@
 "name": "Gozar Coffee & Kitchen",
 "kind": "c",
 "cuisine": "Cà phê và brunch",
-"addr": "Hoàng Kế Viêm",
+"addr": "107 Hoàng Kế Viêm",
 "ward": "Ngũ Hành Sơn",
 "area": "Ngũ Hành Sơn",
 "lat": 16.049497,
 "lng": 108.245819,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "06:30-22:00",
 "use": [
 "banbe",
 "lam"
@@ -5015,6 +5267,10 @@
 [
 "Da Nang Hotel Guide",
 "https://www.dananghotelguide.com/best-cafes-da-nang.html"
+],
+[
+"Wanderlog",
+"https://wanderlog.com/place/details/3254558/gozar-coffee"
 ]
 ],
 "img": [
@@ -5036,7 +5292,7 @@
 "lng": 108.210992,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "13:00-20:00",
 "use": [
 "nhanh"
 ],
@@ -5051,6 +5307,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/ba-dieu-tran-tong-street"
 ]
 ],
 "img": [
@@ -5180,7 +5440,7 @@
 "lng": 108.213246,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "09:00-20:30",
 "use": [
 "nhanh",
 "giadinh"
@@ -5196,6 +5456,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/com-ga-lan"
 ]
 ],
 "img": [
@@ -5217,7 +5481,7 @@
 "lng": 108.220056,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "T2-T7 14:00-21:30",
 "use": [
 "banbe",
 "nhanh"
@@ -5233,6 +5497,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/di-hoa-hoa-cuong"
 ]
 ],
 "img": [
@@ -5253,7 +5521,7 @@
 "lng": 108.245452,
 "price": 4,
 "priceText": "",
-"hours": "",
+"hours": "17:00-21:00",
 "use": [
 "hen",
 "khach"
@@ -5269,6 +5537,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Funliday",
+"https://www.funliday.com/posts/danang-michelin/"
 ]
 ],
 "img": [
@@ -5290,7 +5562,7 @@
 "lng": 108.223788,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "07:00-22:30",
 "use": [
 "giadinh",
 "khach"
@@ -5308,6 +5580,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Funliday",
+"https://www.funliday.com/posts/danang-michelin/"
 ]
 ],
 "img": [
@@ -5329,7 +5605,7 @@
 "lng": 108.223323,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "06:30-21:30",
 "use": [
 "giadinh",
 "khach"
@@ -5345,6 +5621,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/madame-lan"
 ]
 ],
 "img": [
@@ -5366,7 +5646,7 @@
 "lng": 108.219138,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "06:00-21:00",
 "use": [
 "nhanh"
 ],
@@ -5381,6 +5661,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/mi-quang-1a"
 ]
 ],
 "img": [
@@ -5402,7 +5686,7 @@
 "lng": 108.229624,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "06:30-22:00",
 "use": [
 "nhanh"
 ],
@@ -5417,6 +5701,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/my-quang-co-sau"
 ]
 ],
 "img": [
@@ -5438,7 +5726,7 @@
 "lng": 108.241584,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "10:30-22:30",
 "use": [
 "banbe",
 "giadinh"
@@ -5454,6 +5742,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/moc"
 ]
 ],
 "img": [
@@ -5475,7 +5767,7 @@
 "lng": 108.245958,
 "price": 3,
 "priceText": "",
-"hours": "",
+"hours": "09:00-23:00",
 "use": [
 "giadinh",
 "khach"
@@ -5493,6 +5785,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/my-hanh-seafood"
 ]
 ],
 "img": [
@@ -5514,7 +5810,7 @@
 "lng": 108.253438,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "10:00-22:30",
 "use": [
 "banbe",
 "giadinh"
@@ -5530,6 +5826,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/nam-%C4%91anh"
 ]
 ],
 "img": [
@@ -5551,7 +5851,7 @@
 "lng": 108.245357,
 "price": 1,
 "priceText": "",
-"hours": "",
+"hours": "T2-T7 09:00-16:00",
 "use": [
 "banbe",
 "giadinh"
@@ -5567,6 +5867,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/nu-%C4%91o-kitchen"
 ]
 ],
 "img": [
@@ -5588,7 +5892,7 @@
 "lng": 108.224226,
 "price": 4,
 "priceText": "",
-"hours": "",
+"hours": "11:00-22:00",
 "use": [
 "hen",
 "khach"
@@ -5604,6 +5908,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/olivia-s-prime"
 ]
 ],
 "img": [
@@ -5625,7 +5933,7 @@
 "lng": 108.238003,
 "price": 4,
 "priceText": "",
-"hours": "",
+"hours": "17:30-21:30",
 "use": [
 "hen",
 "khach"
@@ -5641,6 +5949,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/si-dining"
 ]
 ],
 "img": [
@@ -5662,7 +5974,7 @@
 "lng": 108.243144,
 "price": 4,
 "priceText": "",
-"hours": "",
+"hours": "T3-CN 11:00-14:00,18:00-22:00",
 "use": [
 "hen",
 "khach"
@@ -5678,6 +5990,10 @@
 [
 "Visit Da Nang",
 "https://visitdanang.org/michelin-star-restaurants-in-da-nang/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/the-temptation"
 ]
 ],
 "img": [
@@ -7626,7 +7942,7 @@
 "lng": 105.8369,
 "price": 4,
 "priceText": "Thực đơn tối khoảng 3.500.000đ/người",
-"hours": "",
+"hours": "T3-T7 18:00-21:00,T6-T7 11:30-13:30",
 "use": [
 "hen",
 "khach"
@@ -7644,6 +7960,10 @@
 [
 "CityGuide",
 "https://cityguide.vn/en/hanoi/article/michelin-starred-restaurants-in-hanoi-the-complete-2026-guide-1a680ba2-2bc7-4d67-96db-c75f35bf6e6a"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ha-noi/ha-noi_2974158/restaurant/gia-1202148"
 ]
 ],
 "img": [
@@ -7700,7 +8020,7 @@
 "lng": 105.85664,
 "price": 4,
 "priceText": "Set khoảng 5.500.000-8.500.000đ/người",
-"hours": "",
+"hours": "T3-T7 11:30-13:30,18:00-22:00",
 "use": [
 "hen",
 "khach"
@@ -7718,6 +8038,10 @@
 [
 "CityGuide",
 "https://cityguide.vn/en/hanoi/article/michelin-starred-restaurants-in-hanoi-the-complete-2026-guide-1a680ba2-2bc7-4d67-96db-c75f35bf6e6a"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ha-noi/ha-noi_2974158/restaurant/hibana-by-koki"
 ]
 ],
 "img": [
@@ -7775,7 +8099,7 @@
 "lng": 105.839499,
 "price": 2,
 "priceText": "",
-"hours": "",
+"hours": "11:00-14:30",
 "use": [
 "giadinh",
 "khach",
@@ -7794,6 +8118,10 @@
 [
 "CityGuide",
 "https://cityguide.vn/en/hanoi/article/michelin-starred-restaurants-in-hanoi-the-complete-2026-guide-1a680ba2-2bc7-4d67-96db-c75f35bf6e6a"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ha-noi/ha-noi_2974158/restaurant/tam-vi"
 ]
 ],
 "img": [
@@ -7851,7 +8179,7 @@
 "lng": 105.796833,
 "price": 4,
 "priceText": "",
-"hours": "",
+"hours": "T2-T7 11:45-12:30,18:00-20:30",
 "use": [
 "hen",
 "khach"
@@ -7869,6 +8197,10 @@
 [
 "CityGuide",
 "https://cityguide.vn/en/hanoi/article/michelin-starred-restaurants-in-hanoi-the-complete-2026-guide-1a680ba2-2bc7-4d67-96db-c75f35bf6e6a"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ha-noi/ha-noi_2974158/restaurant/onvit"
 ]
 ],
 "img": [
@@ -9293,7 +9625,7 @@
 "lng": 105.84356,
 "price": 1,
 "priceText": "60.000-100.000đ",
-"hours": "",
+"hours": "06:00-13:00",
 "use": [
 "nhanh"
 ],
@@ -9312,6 +9644,10 @@
 [
 "VnExpress",
 "https://e.vnexpress.net/news/travel/food-recipes/weekend-guide-to-hanoi-s-michelin-pho-eateries-5084977.html"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ha-noi/ha-noi_2974158/restaurant/pho-tien"
 ]
 ],
 "img": [
@@ -9474,7 +9810,7 @@
 "lng": 105.843132,
 "price": 3,
 "priceText": "",
-"hours": "",
+"hours": "T2-T7 11:30-13:30,18:00-21:30",
 "use": [
 "hen",
 "khach"
@@ -9492,6 +9828,10 @@
 [
 "BUTL",
 "https://butl.vn/nha-hang-michelin-o-ha-noi/"
+],
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/ha-noi/ha-noi_2974158/restaurant/la-badiane-1202147"
 ]
 ],
 "img": [
@@ -9843,8 +10183,8 @@
 "lat": 21.02936,
 "lng": 105.843587,
 "price": 1,
-"priceText": "35.000-50.000đ",
-"hours": "",
+"priceText": "49.000-79.000đ",
+"hours": "00:00-24:00",
 "use": [
 "lam",
 "banbe",
@@ -9857,6 +10197,10 @@
 [
 "VinWonders",
 "https://vinwonders.com/vi/bai-viet-du-lich/quan-cafe-view-dep-ha-noi/"
+],
+[
+"MIA.vn",
+"https://mia.vn/cam-nang-du-lich/xofa-cafe-noi-tru-chan-am-ap-moi-khi-dem-ve-12170"
 ]
 ],
 "img": [
@@ -10533,6 +10877,70 @@
 125,
 123,
 124
+]
+},
+{
+"id": "g-dn-quan-nhan",
+"city": "dn",
+"name": "Quán Nhân",
+"kind": "r",
+"cuisine": "Cháo vịt",
+"addr": "83 Phan Tứ",
+"ward": "Ngũ Hành Sơn",
+"area": "Ngũ Hành Sơn",
+"lat": 16.04642,
+"lng": 108.24555,
+"price": 1,
+"priceText": "",
+"hours": "",
+"use": [
+"nhanh",
+"banbe"
+],
+"style": [],
+"note": "Cháo vịt nấu gạo, đậu xanh và ý dĩ; có cả vịt luộc và gỏi vịt.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/quan-nhan"
+]
+],
+"img": [
+72,
+71
+]
+},
+{
+"id": "g-dn-le-gia-khang",
+"city": "dn",
+"name": "Lê Gia Khang",
+"kind": "r",
+"cuisine": "Bún bò Huế",
+"addr": "19 Lê Quang Đạo",
+"ward": "Ngũ Hành Sơn",
+"area": "Ngũ Hành Sơn",
+"lat": 16.0547,
+"lng": 108.2442,
+"price": 1,
+"priceText": "",
+"hours": "06:30-13:00,16:30-21:00",
+"use": [
+"nhanh"
+],
+"style": [],
+"note": "Bún bò nước dùng nấu mỗi ngày. Xí quách có hạn, nên đến sớm.",
+"award": "Bib Gourmand",
+"src": [
+[
+"Michelin Guide",
+"https://guide.michelin.com/kr/ko/da-nang-region/da-nang_2984390/restaurant/le-gia-khang-ngu-hanh-son"
+]
+],
+"img": [
+20,
+21,
+17
 ]
 }
 ]
