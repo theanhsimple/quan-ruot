@@ -74,6 +74,10 @@ a(d+'cong-ca-phe-bach-dang','07:00-23:30',V+'cung-cong-cafe-cn-da-nang-tim-hieu-
 a(d+'trinh-ca-phe','06:30-01:30',Q,['Danang Fantasticity','https://danangfantasticity.com/coffee-shop/trinh-cafe-25-pham-hong-thai-street'],priceText='35.000-47.000đ')
 a(T5+'banh-beo-be-tu','12:00-21:00',['VinWonders','https://vinwonders.com/vi/wonderpedia/news/banh-beo-nha-trang/'],priceText='10.000-22.000đ')
 a(T5+'bo-de-sao','06:30-20:00',['Spinach','https://spinach.guide/venues/am-thuc-chay-bo-e-sao-190759/'])
+a(g+'every-half-tu-xuong','T2 07:00-21:00,T3-CN 07:00-21:30',W+'4916541/every-half-coffee-roasters-tu-xuong')
+a(d+'bun-cha-ca-ba-hoa','06:00-21:00',W+'1279384/b%C3%BAn-ch%E1%BA%A3-c%C3%A1-b%C3%A0-hoa')
+a(d+'son-tra-marina','07:30-21:00',W+'4309605/s%C6%A1n-tr%C3%A0-marina')
+a(h+'refined','09:00-19:00',W+'6704599/refined-specialty-coffee-no-concept')
 def apply(A):
     B={x['id']:x for x in A}
     for i,f in H.items():
@@ -97,4 +101,7 @@ def feedback(A):
             if i in B: a=re.split(r'(?<=\.) ',t,maxsplit=1);B[i]['fb']=[float(r),int(n),a[0],a[1] if len(a)>1 else '',u]
     if 'g-nt-costa-seafood' in B: B['g-nt-costa-seafood']['note']+=' Google đang ghi tạm đóng cửa, nên gọi trước.'
     if 'g-nt-yen-s-restaurant' in B: B['g-nt-yen-s-restaurant']['note']+=' Google đang ghi tạm đóng cửa, nên gọi trước.'
+    for i in ('g-hn-hanoi-roastery','g-nt-gu-coffee-more'):
+        if i in B: B[i]['note']+=' Google đang ghi tạm đóng cửa, nên gọi trước.'
+    if 'g-nt-banh-xeo-chao' in B: B['g-nt-banh-xeo-chao']['note']+=' Google đang ghi địa chỉ 101 Trần Nhật Duật, nên xem bản đồ trước khi đi.'
     A[:]=[x for x in A if x['id'] not in CLOSED]
